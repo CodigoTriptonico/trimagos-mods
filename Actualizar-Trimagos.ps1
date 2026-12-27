@@ -82,8 +82,8 @@ if ($null -ne $manifest -and $null -ne $manifest.files) {
         Write-Host "[2/3] Cambios detectados: $($toDownload.Count) por descargar, $removedCount viejos eliminados." -ForegroundColor Cyan
 
         if ($toDownload.Count -gt 0) {
-            # Descarga en paralelo con hasta 6 hilos para que sea rapido
-            $pool = [runspacefactory]::CreateRunspacePool(1, 6)
+            # Descarga en paralelo con hasta 3 hilos y reintentos ante 503
+            $pool = [runspacefactory]::CreateRunspacePool(1, 3)
             $pool.Open()
             $jobs = @()
 
@@ -103,16 +103,30 @@ if ($null -ne $manifest -and $null -ne $manifest.files) {
                     }
 
                     $tmpPath = "$destPath.tmp"
-                    $wc = New-Object System.Net.WebClient
-                    $wc.DownloadFile($fileUrl, $tmpPath)
+                    $maxRetries = 4
+                    $lastErr = $null
+                    for ($attempt = 1; $attempt -le $maxRetries; $attempt++) {
+                        try {
+                            $wc = New-Object System.Net.WebClient
+                            $wc.Headers.Add("User-Agent", "TrimagosUpdater/1.0")
+                            $wc.DownloadFile($fileUrl, $tmpPath)
 
-                    $dlHash = (Get-FileHash -Path $tmpPath -Algorithm SHA256).Hash.ToLowerInvariant()
-                    if ($dlHash -ne $ExpectedSha.ToLowerInvariant()) {
-                        Remove-Item $tmpPath -Force -ErrorAction SilentlyContinue
-                        throw "SHA-256 no coincide para $RelPath"
+                            $dlHash = (Get-FileHash -Path $tmpPath -Algorithm SHA256).Hash.ToLowerInvariant()
+                            if ($dlHash -ne $ExpectedSha.ToLowerInvariant()) {
+                                Remove-Item $tmpPath -Force -ErrorAction SilentlyContinue
+                                throw "SHA-256 no coincide para $RelPath"
+                            }
+                            Move-Item -Path $tmpPath -Destination $destPath -Force
+                            return $RelPath
+                        } catch {
+                            $lastErr = $_
+                            Remove-Item $tmpPath -Force -ErrorAction SilentlyContinue
+                            if ($attempt -lt $maxRetries) {
+                                Start-Sleep -Seconds ($attempt * 2)
+                            }
+                        }
                     }
-                    Move-Item -Path $tmpPath -Destination $destPath -Force
-                    return $RelPath
+                    throw $lastErr
                 })
                 [void]$ps.AddArgument($RepoRawBase)
                 [void]$ps.AddArgument($item.path)
