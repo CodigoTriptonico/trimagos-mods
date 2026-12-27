@@ -1,8 +1,8 @@
 {
-    "version":  "2026-12-27T14:33:32",
+    "version":  "2026-12-27T14:35:10",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
-    "fileCount":  197,
+    "fileCount":  198,
     "files":  [
                   {
                       "path":  "mods/absorption-hopper-fit-26.3.jar",
@@ -948,6 +948,11 @@
                       "path":  "config/healthbars-client.toml",
                       "sha256":  "1241eadd944de14f99536a659736e560a8c7fff037471c80bf4fa1ca5a168e3c",
                       "size":  10467
+                  },
+                  {
+                      "path":  "config/jade/hide-entities.json",
+                      "sha256":  "1e9ade920ea16f5de93e636f9dcfc909d8707718f53066d35178cc80ba1fa9d2",
+                      "size":  268
                   },
                   {
                       "path":  "config/jade/jade.json",
