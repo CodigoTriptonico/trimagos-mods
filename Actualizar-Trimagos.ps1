@@ -32,13 +32,20 @@ $cacheBust = [DateTimeOffset]::UtcNow.ToUnixTimeSeconds()
 $manifestUrl = "$RepoRawBase/manifest.json?t=$cacheBust"
 Write-Host "[1/3] Revisando actualizaciones en GitHub..." -ForegroundColor Yellow
 
-try {
-    $manifest = Invoke-RestMethod -Uri $manifestUrl -TimeoutSec 20
-} catch {
-    Write-Host "No se pudo conectar a GitHub para revisar actualizaciones." -ForegroundColor Red
-    Write-Host "Detalle: $($_.Exception.Message)" -ForegroundColor DarkGray
-    Write-Host "Se abrira el launcher con los mods actuales..." -ForegroundColor Yellow
-    $manifest = $null
+$manifest = $null
+for ($mTry = 1; $mTry -le 3; $mTry++) {
+    try {
+        $manifest = Invoke-RestMethod -Uri $manifestUrl -TimeoutSec 20
+        break
+    } catch {
+        if ($mTry -lt 3) {
+            Start-Sleep -Seconds 2
+        } else {
+            Write-Host "No se pudo conectar a GitHub para revisar actualizaciones." -ForegroundColor Red
+            Write-Host "Detalle: $($_.Exception.Message)" -ForegroundColor DarkGray
+            Write-Host "Se abrira el launcher con los mods actuales..." -ForegroundColor Yellow
+        }
+    }
 }
 
 if ($null -ne $manifest -and $null -ne $manifest.files) {
@@ -103,7 +110,7 @@ if ($null -ne $manifest -and $null -ne $manifest.files) {
                     }
 
                     $tmpPath = "$destPath.tmp"
-                    $maxRetries = 4
+                    $maxRetries = 5
                     $lastErr = $null
                     for ($attempt = 1; $attempt -le $maxRetries; $attempt++) {
                         try {
@@ -122,7 +129,8 @@ if ($null -ne $manifest -and $null -ne $manifest.files) {
                             $lastErr = $_
                             Remove-Item $tmpPath -Force -ErrorAction SilentlyContinue
                             if ($attempt -lt $maxRetries) {
-                                Start-Sleep -Seconds ($attempt * 2)
+                                $waitMs = $attempt * (Get-Random -Minimum 900 -Maximum 2000)
+                                Start-Sleep -Milliseconds $waitMs
                             }
                         }
                     }
