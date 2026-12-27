@@ -82,17 +82,9 @@ if (Test-Path $AppCfgFile) {
             </StackPanel>
         </Border>
 
-        <!-- Buttons & Progress -->
+        <!-- Button & Progress -->
         <StackPanel Grid.Row="2" Margin="0,0,0,14">
-            <Grid>
-                <Grid.ColumnDefinitions>
-                    <ColumnDefinition Width="*"/>
-                    <ColumnDefinition Width="12"/>
-                    <ColumnDefinition Width="*"/>
-                </Grid.ColumnDefinitions>
-                <Button x:Name="UpdateBtn" Grid.Column="0" Style="{StaticResource RoundedBtn}" Content="Actualizar Mods" Height="44" FontSize="14" Background="#3B82F6"/>
-                <Button x:Name="UpdatePlayBtn" Grid.Column="2" Style="{StaticResource RoundedBtn}" Content="Actualizar y Jugar" Height="44" FontSize="14" Background="#10B981"/>
-            </Grid>
+            <Button x:Name="UpdateBtn" Style="{StaticResource RoundedBtn}" Content="Actualizar Mods" Height="46" FontSize="15" Background="#3B82F6"/>
             <ProgressBar x:Name="Progress" Height="10" Margin="0,10,0,0" Background="#1E293B" Foreground="#F472B6" BorderThickness="0" Minimum="0" Maximum="100" Value="0"/>
         </StackPanel>
 
@@ -133,7 +125,6 @@ try {
 $StatusTitle   = $window.FindName("StatusTitle")
 $StatusDetail  = $window.FindName("StatusDetail")
 $UpdateBtn     = $window.FindName("UpdateBtn")
-$UpdatePlayBtn = $window.FindName("UpdatePlayBtn")
 $Progress      = $window.FindName("Progress")
 $LogBox        = $window.FindName("LogBox")
 $PathText      = $window.FindName("PathText")
@@ -193,7 +184,6 @@ function Start-Sync([bool]$launchAfter) {
     if ($script:isRunning) { return }
     $script:isRunning = $true
     $UpdateBtn.IsEnabled = $false
-    $UpdatePlayBtn.IsEnabled = $false
     $Progress.Value = 0
     $Progress.IsIndeterminate = $true
     $LogBox.Clear()
@@ -406,7 +396,6 @@ function Start-Sync([bool]$launchAfter) {
                 $StatusTitle.Foreground = "#F87171"
             }
             $UpdateBtn.IsEnabled = $true
-            $UpdatePlayBtn.IsEnabled = $true
             $script:isRunning = $false
         }
     })
@@ -414,6 +403,5 @@ function Start-Sync([bool]$launchAfter) {
 }
 
 $UpdateBtn.Add_Click({ Start-Sync -launchAfter $false })
-$UpdatePlayBtn.Add_Click({ Start-Sync -launchAfter $true })
 
 [void]$window.ShowDialog()
