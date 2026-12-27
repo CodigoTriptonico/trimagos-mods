@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-26T20:23:13",
+    "version":  "2026-12-26T20:34:16",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
     "fileCount":  194,
@@ -261,8 +261,8 @@
                   },
                   {
                       "path":  "mods/escudo-energia-26.3.jar",
-                      "sha256":  "cbab33524a3f0978ae78627c5ccc0aa1b9002c3395db33c91a9bce6289d9c635",
-                      "size":  29495
+                      "sha256":  "7f0b4530eee08aaf587fe592b1b7e33ac4f7ec6699953c7917c673e77ac00394",
+                      "size":  29494
                   },
                   {
                       "path":  "mods/exploradores-26.3.jar",

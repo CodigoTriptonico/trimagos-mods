@@ -1,14 +1,24 @@
 ﻿# Actualizar-Trimagos-UI.ps1
 # Interfaz grafica (WPF) para que los amigos actualicen sus mods con un clic.
 
-Add-Type -AssemblyName PresentationFramework, PresentationCore, WindowsBase
+Add-Type -AssemblyName PresentationFramework, PresentationCore, WindowsBase, System.Windows.Forms
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 
 $RepoRawBase = "https://raw.githubusercontent.com/CodigoTriptonico/trimagos-mods/main"
 $McDir       = Join-Path $env:APPDATA ".minecraft"
-$ProfileDir  = Join-Path $McDir "versions\Modsitos"
-$ModsDir     = Join-Path $ProfileDir "mods"
-$ConfigDir   = Join-Path $ProfileDir "config"
+$DefaultDir  = Join-Path $McDir "versions\Modsitos"
+$AppCfgDir   = Join-Path $env:LOCALAPPDATA "TrimagosUpdater"
+$AppCfgFile  = Join-Path $AppCfgDir "config.json"
+
+$script:ProfileDir = $DefaultDir
+if (Test-Path $AppCfgFile) {
+    try {
+        $savedCfg = Get-Content $AppCfgFile -Raw -Encoding UTF8 | ConvertFrom-Json
+        if ($savedCfg -and -not [string]::IsNullOrWhiteSpace($savedCfg.profileDir)) {
+            $script:ProfileDir = $savedCfg.profileDir
+        }
+    } catch {}
+}
 
 [xml]$xaml = @"
 <Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
@@ -93,8 +103,15 @@ $ConfigDir   = Join-Path $ProfileDir "config"
                      FontFamily="Consolas" FontSize="11.5"/>
         </Border>
 
-        <!-- Footer -->
-        <TextBlock x:Name="PathText" Grid.Row="4" Text="" FontSize="11" Foreground="#64748B" Margin="0,10,0,0"/>
+        <!-- Footer / Folder Picker -->
+        <Grid Grid.Row="4" Margin="0,10,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+            <TextBlock x:Name="PathText" Grid.Column="0" Text="" FontSize="11" Foreground="#94A3B8" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" Margin="0,0,10,0"/>
+            <Button x:Name="BrowseBtn" Grid.Column="1" Style="{StaticResource RoundedBtn}" Content="Cambiar carpeta" Padding="10,5" FontSize="11" Background="#334155"/>
+        </Grid>
     </Grid>
 </Window>
 "@
@@ -120,7 +137,31 @@ $UpdatePlayBtn = $window.FindName("UpdatePlayBtn")
 $Progress      = $window.FindName("Progress")
 $LogBox        = $window.FindName("LogBox")
 $PathText      = $window.FindName("PathText")
-$PathText.Text = "Carpeta: $ProfileDir"
+$BrowseBtn     = $window.FindName("BrowseBtn")
+$PathText.Text = "Carpeta: $($script:ProfileDir)"
+
+$BrowseBtn.Add_Click({
+    if ($script:isRunning) { return }
+    $dlg = New-Object System.Windows.Forms.FolderBrowserDialog
+    $dlg.Description = "Selecciona tu carpeta del perfil (ej. .minecraft\versions\Modsitos o .minecraft)"
+    if (Test-Path $script:ProfileDir) {
+        $dlg.SelectedPath = $script:ProfileDir
+    } elseif (Test-Path $McDir) {
+        $dlg.SelectedPath = $McDir
+    }
+    if ($dlg.ShowDialog() -eq [System.Windows.Forms.DialogResult]::OK) {
+        $chosen = $dlg.SelectedPath.TrimEnd('\')
+        if ((Split-Path $chosen -Leaf) -ieq "mods") {
+            $chosen = Split-Path $chosen -Parent
+        }
+        $script:ProfileDir = $chosen
+        $PathText.Text = "Carpeta: $($script:ProfileDir)"
+        if (-not (Test-Path $AppCfgDir)) { New-Item -ItemType Directory -Path $AppCfgDir -Force | Out-Null }
+        $utf8NoBom = New-Object System.Text.UTF8Encoding($false)
+        $cfgJson = ([ordered]@{ profileDir = $script:ProfileDir } | ConvertTo-Json)
+        [System.IO.File]::WriteAllText($AppCfgFile, $cfgJson, $utf8NoBom)
+    }
+})
 
 function Append-Log([string]$msg) {
     $LogBox.AppendText("$msg`r`n")
@@ -324,11 +365,14 @@ function Start-Sync([bool]$launchAfter) {
             $State.Done = $true
         }
     })
+    $targetProfile = $script:ProfileDir
+    $targetMods    = Join-Path $targetProfile "mods"
+    $targetConfig  = Join-Path $targetProfile "config"
     [void]$ps.AddArgument($syncState)
     [void]$ps.AddArgument($RepoRawBase)
-    [void]$ps.AddArgument($ProfileDir)
-    [void]$ps.AddArgument($ModsDir)
-    [void]$ps.AddArgument($ConfigDir)
+    [void]$ps.AddArgument($targetProfile)
+    [void]$ps.AddArgument($targetMods)
+    [void]$ps.AddArgument($targetConfig)
     $handle = $ps.BeginInvoke()
 
     $timer = New-Object System.Windows.Threading.DispatcherTimer
