@@ -70,7 +70,7 @@ if (Test-Path $AppCfgFile) {
             </Border>
             <StackPanel VerticalAlignment="Center">
                 <TextBlock Text="Trimagos · Actualizar Mods" FontSize="22" FontWeight="Bold" Foreground="#F8FAFC"/>
-                <TextBlock Text="Minecraft 26.3 Fabric · Actualizador v1.2" FontSize="12" Foreground="#94A3B8" Margin="0,2,0,0"/>
+                <TextBlock Text="Minecraft 26.3 Fabric · Actualizador v1.3" FontSize="12" Foreground="#94A3B8" Margin="0,2,0,0"/>
             </StackPanel>
         </StackPanel>
 
@@ -78,7 +78,7 @@ if (Test-Path $AppCfgFile) {
         <Border Grid.Row="1" Background="#1E293B" BorderBrush="#334155" BorderThickness="1" CornerRadius="10" Padding="14" Margin="0,0,0,14">
             <StackPanel>
                 <TextBlock x:Name="StatusTitle" Text="Presiona 'Actualizar Mods' para buscar cambios." FontSize="14" FontWeight="SemiBold" Foreground="#E2E8F0"/>
-                <TextBlock x:Name="StatusDetail" Text="Solo descarga los mods nuevos o modificados y respeta tus shaders y partidas." FontSize="12" Foreground="#94A3B8" Margin="0,4,0,0"/>
+                <TextBlock x:Name="StatusDetail" TextWrapping="Wrap" MaxHeight="50" Text="Solo descarga los mods nuevos o modificados y respeta tus shaders y partidas." FontSize="12" Foreground="#94A3B8" Margin="0,4,0,0"/>
             </StackPanel>
         </Border>
 
@@ -102,7 +102,10 @@ if (Test-Path $AppCfgFile) {
                 <ColumnDefinition Width="Auto"/>
             </Grid.ColumnDefinitions>
             <TextBlock x:Name="PathText" Grid.Column="0" Text="" FontSize="11" Foreground="#94A3B8" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" Margin="0,0,10,0"/>
-            <Button x:Name="BrowseBtn" Grid.Column="1" Style="{StaticResource RoundedBtn}" Content="Cambiar carpeta" Padding="10,5" FontSize="11" Background="#334155"/>
+            <StackPanel Grid.Column="1" Orientation="Horizontal">
+                <Button x:Name="CopyBtn" Style="{StaticResource RoundedBtn}" Content="Copiar error" Visibility="Collapsed" Padding="12,5" Margin="0,0,8,0" FontSize="12" Background="#BE185D"/>
+                <Button x:Name="BrowseBtn" Style="{StaticResource RoundedBtn}" Content="Cambiar carpeta" Padding="10,5" FontSize="11" Background="#334155"/>
+            </StackPanel>
         </Grid>
     </Grid>
 </Window>
@@ -153,6 +156,28 @@ $LogBox        = $window.FindName("LogBox")
 $PathText      = $window.FindName("PathText")
 $BrowseBtn     = $window.FindName("BrowseBtn")
 $PathText.Text = "Carpeta: $($script:ProfileDir)"
+
+$CopyBtn = $window.FindName("CopyBtn")
+function Show-UpdateErrors([string[]]$Messages) {
+    $StatusTitle.Foreground = "#F87171"
+    $StatusDetail.Text = $Messages[0]
+    $script:errorReport = "Trimagos v1.3 | Minecraft 26.3 | $($StatusTitle.Text)`r`n" + ($Messages -join "`r`n")
+    $script:errorReport = $script:errorReport.Replace($env:USERPROFILE, '%USERPROFILE%')
+    $LogBox.Text = $script:errorReport + "`r`n`r`n" + $LogBox.Text
+    $LogBox.ScrollToHome()
+    $CopyBtn.Content = if ($Messages.Count -gt 1) { "Copiar errores" } else { "Copiar error" }
+    $CopyBtn.Visibility = "Visible"
+}
+$CopyBtn.Add_Click({
+    try {
+        [Windows.Forms.Clipboard]::SetDataObject($script:errorReport, $true, 5, 100)
+        $CopyBtn.Content = "¡Copiado!"
+    } catch {
+        $LogBox.Focus()
+        $LogBox.Select(0, $script:errorReport.Length)
+        $CopyBtn.Content = "Usa Ctrl+C"
+    }
+})
 
 $BrowseBtn.Add_Click({
     if ($script:isRunning) { return }
@@ -210,12 +235,15 @@ function Start-Sync([bool]$launchAfter) {
     $Progress.Value = 0
     $Progress.IsIndeterminate = $true
     $LogBox.Clear()
+    $CopyBtn.Visibility = "Collapsed"
+    $script:errorReport = $null
     $StatusTitle.Text = "Revisando actualizaciones en GitHub..."
     $StatusTitle.Foreground = "#FBBF24"
     $StatusDetail.Text = "Conectando con el repositorio..."
 
     $script:syncState = [hashtable]::Synchronized(@{
         Logs        = New-Object System.Collections.Concurrent.ConcurrentQueue[string]
+        Failures    = @()
         Done        = $false
         Success     = $false
         Percent     = 0
@@ -230,6 +258,8 @@ function Start-Sync([bool]$launchAfter) {
     $script:syncPs.Runspace = $script:syncRs
     [void]$script:syncPs.AddScript({
         param($State, $RepoRawBase, $ProfileDir, $ModsDir, $ConfigDir)
+        $ErrorActionPreference = "Stop"
+        $phase = "Preparar carpeta"
         try {
             [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
             if (-not (Test-Path $ProfileDir)) { New-Item -ItemType Directory -Path $ProfileDir -Force | Out-Null }
@@ -238,6 +268,7 @@ function Start-Sync([bool]$launchAfter) {
 
             $State.Logs.Enqueue("Conectando con GitHub...")
             $cacheBust = [DateTimeOffset]::UtcNow.ToUnixTimeSeconds()
+            $phase = "Descargar manifest.json"
             $manifest = $null
             $mSources = @(
                 @{ u = "https://api.github.com/repos/CodigoTriptonico/trimagos-mods/contents/manifest.json"; h = @{ Accept = "application/vnd.github.raw"; "User-Agent" = "TrimagosUpdater/1.0" } },
@@ -263,6 +294,7 @@ function Start-Sync([bool]$launchAfter) {
 
             foreach ($entry in $manifest.files) {
                 $relPath = $entry.path
+                $phase = "Verificar $relPath"
                 $expectedPaths[$relPath.ToLowerInvariant()] = $true
                 $localPath = Join-Path $ProfileDir ($relPath.Replace('/', '\'))
                 $needsDownload = $true
@@ -280,7 +312,8 @@ function Start-Sync([bool]$launchAfter) {
                 Get-ChildItem -Path $ModsDir -File | ForEach-Object {
                     $rel = ("mods/" + $_.Name).ToLowerInvariant()
                     if (-not $expectedPaths.ContainsKey($rel)) {
-                        Remove-Item -Path $_.FullName -Force
+                        $phase = "Eliminar $rel"
+                        Remove-Item -LiteralPath $_.FullName -Force
                         $removedCount++
                         $State.Logs.Enqueue("- Eliminado obsoleto: $($_.Name)")
                     }
@@ -298,6 +331,7 @@ function Start-Sync([bool]$launchAfter) {
                 $State.Detail = "Eliminados: $removedCount | Por bajar: $($toDownload.Count)"
 
                 if ($toDownload.Count -gt 0) {
+                    $phase = "Descargar archivos"
                     $pool = [runspacefactory]::CreateRunspacePool(1, 3)
                     $pool.Open()
                     $jobs = @()
@@ -306,6 +340,7 @@ function Start-Sync([bool]$launchAfter) {
                         $subPs.RunspacePool = $pool
                         [void]$subPs.AddScript({
                             param($BaseUrl, $RelPath, $ExpectedSha, $TargetRoot)
+                            $ErrorActionPreference = "Stop"
                             [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
                             $segments = $RelPath.Split('/') | ForEach-Object { [System.Uri]::EscapeDataString($_) }
                             $fileUrl = "$BaseUrl/" + ($segments -join '/')
@@ -318,7 +353,14 @@ function Start-Sync([bool]$launchAfter) {
                                 try {
                                     $wc = New-Object System.Net.WebClient
                                     $wc.Headers.Add("User-Agent", "TrimagosUpdater/1.0")
-                                    $wc.DownloadFile($fileUrl, $tmpPath)
+                                    $url = $fileUrl
+                                    if ($attempt -eq 3 -or $attempt -eq 5) {
+                                        $wc.Headers.Add("Accept", "application/vnd.github.raw")
+                                        $url = "https://api.github.com/repos/CodigoTriptonico/trimagos-mods/contents/" + ($segments -join '/')
+                                    } elseif ($attempt -gt 1) {
+                                        $url = "$fileUrl?v=$ExpectedSha"
+                                    }
+                                    try { $wc.DownloadFile($url, $tmpPath) } finally { $wc.Dispose() }
                                     $dlHash = (Get-FileHash -Path $tmpPath -Algorithm SHA256).Hash.ToLowerInvariant()
                                     if ($dlHash -ne $ExpectedSha.ToLowerInvariant()) {
                                         Remove-Item $tmpPath -Force -ErrorAction SilentlyContinue
@@ -327,11 +369,13 @@ function Start-Sync([bool]$launchAfter) {
                                     Move-Item -Path $tmpPath -Destination $destPath -Force
                                     return $RelPath
                                 } catch {
-                                    $lastErr = $_
+                                    $lastErr = $_.Exception.GetBaseException().Message
+                                    if ($attempt -eq 1) { $firstErr = $lastErr }
                                     Remove-Item $tmpPath -Force -ErrorAction SilentlyContinue
                                     if ($attempt -lt 5) { Start-Sleep -Milliseconds ($attempt * (Get-Random -Minimum 900 -Maximum 2000)) }
                                 }
                             }
+                            if ($firstErr -ne $lastErr) { throw "$firstErr | Último intento: $lastErr" }
                             throw $lastErr
                         })
                         [void]$subPs.AddArgument($RepoRawBase)
@@ -352,7 +396,7 @@ function Start-Sync([bool]$launchAfter) {
                             $State.Detail = "Descargado $doneCount de $totalCount..."
                             $State.Logs.Enqueue("+ Actualizado: $($job.Path)")
                         } catch {
-                            $errs += "$($job.Path): $($_.Exception.Message)"
+                            $errs += "$($job.Path): $($_.Exception.GetBaseException().Message)"
                             $State.Logs.Enqueue("ERROR $($job.Path): $($_.Exception.Message)")
                         } finally {
                             $job.Pipe.Dispose()
@@ -363,7 +407,8 @@ function Start-Sync([bool]$launchAfter) {
 
                     if ($errs.Count -gt 0) {
                         $State.Title = "Actualizacion con errores ($($errs.Count))"
-                        $State.Detail = "Revisa el registro e intenta de nuevo."
+                        $State.Failures = $errs
+                        $State.Detail = $errs[0]
                         $State.Success = $false
                     } else {
                         $State.Percent = 100
@@ -379,7 +424,8 @@ function Start-Sync([bool]$launchAfter) {
                 }
             }
         } catch {
-            $State.Title = "Error de conexion con GitHub"
+            $State.Title = "Error al actualizar"
+            $State.Failures = @("${phase}: $($_.Exception.Message)")
             $State.Detail = $_.Exception.Message
             $State.Logs.Enqueue("ERROR: $($_.Exception.Message)")
             $State.Success = $false
@@ -421,7 +467,7 @@ function Start-Sync([bool]$launchAfter) {
                 if ($script:syncState.Success) {
                     $StatusTitle.Foreground = "#34D399"
                 } else {
-                    $StatusTitle.Foreground = "#F87171"
+                    Show-UpdateErrors $script:syncState.Failures
                 }
                 $UpdateBtn.IsEnabled = $true
                 $script:isRunning = $false
@@ -429,8 +475,8 @@ function Start-Sync([bool]$launchAfter) {
         } catch {
             if ($script:syncTimer) { $script:syncTimer.Stop() }
             $Progress.IsIndeterminate = $false
-            $StatusTitle.Text = "Error interno: $($_.Exception.Message)"
-            $StatusTitle.Foreground = "#F87171"
+            $StatusTitle.Text = "Error interno"
+            Show-UpdateErrors @($_.Exception.Message)
             $UpdateBtn.IsEnabled = $true
             $script:isRunning = $false
         }
