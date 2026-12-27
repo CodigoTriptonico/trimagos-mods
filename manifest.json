@@ -1,8 +1,8 @@
 {
-    "version":  "2026-12-27T14:19:25",
+    "version":  "2026-12-27T14:21:12",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
-    "fileCount":  194,
+    "fileCount":  197,
     "files":  [
                   {
                       "path":  "mods/absorption-hopper-fit-26.3.jar",
@@ -945,6 +945,16 @@
                       "size":  4671
                   },
                   {
+                      "path":  "config/healthbars-client.toml",
+                      "sha256":  "1241eadd944de14f99536a659736e560a8c7fff037471c80bf4fa1ca5a168e3c",
+                      "size":  10467
+                  },
+                  {
+                      "path":  "config/jade/jade.json",
+                      "sha256":  "8c4f4f77a23d5cb5b4851ac6175175c376ee5213f37f5e442171ce31445ddbf0",
+                      "size":  4136
+                  },
+                  {
                       "path":  "config/litematica.json",
                       "sha256":  "f02cda3bb982f44a7f6fa4b8b654bd75dad371aa07ec8c99d833cb8526983768",
                       "size":  33442
@@ -973,6 +983,11 @@
                       "path":  "config/subtle_effects/items.toml",
                       "sha256":  "d22b4bab087a04a60d6ff0b8a9103f39a4afb223a47e4f181562451c9fab8f89",
                       "size":  1120
+                  },
+                  {
+                      "path":  "config/xaerohud.txt",
+                      "sha256":  "58c9270f258d0b224bb7d0f7c927544d5fbe5f1b8027c820e1e14ecbf48fb88c",
+                      "size":  123
                   }
               ]
 }
