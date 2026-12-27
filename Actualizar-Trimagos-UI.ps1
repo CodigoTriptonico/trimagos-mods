@@ -222,16 +222,20 @@ function Start-Sync([bool]$launchAfter) {
             if (-not (Test-Path $ConfigDir))  { New-Item -ItemType Directory -Path $ConfigDir -Force | Out-Null }
 
             $cacheBust = [DateTimeOffset]::UtcNow.ToUnixTimeSeconds()
-            $manifestUrl = "$RepoRawBase/manifest.json?t=$cacheBust"
             $manifest = $null
-            for ($mTry = 1; $mTry -le 3; $mTry++) {
+            $mSources = @(
+                @{ u = "https://api.github.com/repos/CodigoTriptonico/trimagos-mods/contents/manifest.json"; h = @{ Accept = "application/vnd.github.raw"; "User-Agent" = "TrimagosUpdater/1.0" } },
+                @{ u = "$RepoRawBase/manifest.json?t=$cacheBust"; h = @{ "User-Agent" = "TrimagosUpdater/1.0" } }
+            )
+            foreach ($ms in $mSources) {
                 try {
-                    $manifest = Invoke-RestMethod -Uri $manifestUrl -TimeoutSec 20
-                    break
+                    $manifest = Invoke-RestMethod -Uri $ms.u -Headers $ms.h -TimeoutSec 20
+                    if ($null -ne $manifest -and $null -ne $manifest.files) { break }
                 } catch {
-                    if ($mTry -lt 3) { Start-Sleep -Seconds 2 } else { throw }
+                    $lastManifestErr = $_
                 }
             }
+            if ($null -eq $manifest -or $null -eq $manifest.files) { throw $lastManifestErr }
 
             $State.Logs.Enqueue("Manifiesto v$($manifest.version) ($($manifest.fileCount) archivos)")
             $expectedPaths = @{}
