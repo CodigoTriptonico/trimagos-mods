@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-26T21:28:21",
+    "version":  "2026-12-26T22:16:45",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
     "fileCount":  194,
@@ -876,8 +876,8 @@
                   },
                   {
                       "path":  "mods/trinkets-slots-fix-26.3.jar",
-                      "sha256":  "afa0b6388d2073199c300dbf26ab614731c00989020a3005ce5a2d30f4897a6a",
-                      "size":  50671
+                      "sha256":  "8bc131004113850c4907324bacb2391c35f509d20f6f6496f97c13ece60b8ec3",
+                      "size":  50745
                   },
                   {
                       "path":  "mods/tunneling-26.3.jar",
