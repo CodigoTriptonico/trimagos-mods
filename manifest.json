@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-27T13:40:20",
+    "version":  "2026-12-27T13:53:46",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
     "fileCount":  194,
@@ -341,8 +341,8 @@
                   },
                   {
                       "path":  "mods/guia-controles-26.3.jar",
-                      "sha256":  "248849959d025370c7e76842b000edd99d602d18c2ebb407d26644a880da02fb",
-                      "size":  124154
+                      "sha256":  "3a0f72b20375d905a1a298ad5ac236eae44f1f030084def138aaeff1a2c26ba4",
+                      "size":  127777
                   },
                   {
                       "path":  "mods/hangglider-elytra-slot-26.3.jar",
@@ -461,8 +461,8 @@
                   },
                   {
                       "path":  "mods/jei-favoritos-servidor-26.3.jar",
-                      "sha256":  "e2846bd351ee1c669279e30651135c16f787b6b455fbd1ee67fc00b5574e08f4",
-                      "size":  56212
+                      "sha256":  "b484a177159f56085fe7a9c156f03ec20e2f42979460e2e7d6338f81745d56f4",
+                      "size":  59395
                   },
                   {
                       "path":  "mods/jukeboxgroove-1.0.0.jar",
