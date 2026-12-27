@@ -114,12 +114,27 @@ $window = [Windows.Markup.XamlReader]::Load($reader)
 $HeaderIcon = $window.FindName("HeaderIcon")
 try {
     $iconCache = Join-Path $env:TEMP "trimagos-server-icon.png"
-    if (-not (Test-Path $iconCache)) {
-        $wcIcon = New-Object System.Net.WebClient
-        $wcIcon.Headers.Add("User-Agent", "TrimagosUpdater/1.0")
-        $wcIcon.DownloadFile("$RepoRawBase/server-icon.png", $iconCache)
+    $hasValidIcon = (Test-Path $iconCache) -and ((Get-Item $iconCache).Length -gt 100)
+    if (-not $hasValidIcon) {
+        $iconTmp = "$iconCache.tmp"
+        $iconUrls = @(
+            @{ u = "https://api.github.com/repos/CodigoTriptonico/trimagos-mods/contents/server-icon.png"; h = @{ Accept = "application/vnd.github.raw"; "User-Agent" = "TrimagosUpdater/1.0" } },
+            @{ u = "$RepoRawBase/server-icon.png"; h = @{ "User-Agent" = "TrimagosUpdater/1.0" } }
+        )
+        foreach ($iu in $iconUrls) {
+            try {
+                Invoke-WebRequest -Uri $iu.u -Headers $iu.h -OutFile $iconTmp -UseBasicParsing -TimeoutSec 10
+                if ((Test-Path $iconTmp) -and ((Get-Item $iconTmp).Length -gt 100)) {
+                    Move-Item -Path $iconTmp -Destination $iconCache -Force
+                    $hasValidIcon = $true
+                    break
+                }
+            } catch {
+                Remove-Item $iconTmp -Force -ErrorAction SilentlyContinue
+            }
+        }
     }
-    if (Test-Path $iconCache) {
+    if ($hasValidIcon) {
         $bmp = New-Object System.Windows.Media.Imaging.BitmapImage
         $bmp.BeginInit()
         $bmp.UriSource = [Uri]$iconCache
@@ -230,6 +245,7 @@ function Start-Sync([bool]$launchAfter) {
             foreach ($ms in $mSources) {
                 try {
                     $manifest = Invoke-RestMethod -Uri $ms.u -Headers $ms.h -TimeoutSec 20
+                    if ($manifest -is [string]) { $manifest = $manifest | ConvertFrom-Json }
                     if ($null -ne $manifest -and $null -ne $manifest.files) { break }
                 } catch {
                     $lastManifestErr = $_
