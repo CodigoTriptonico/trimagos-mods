@@ -214,7 +214,7 @@ function Start-Sync([bool]$launchAfter) {
     $StatusTitle.Foreground = "#FBBF24"
     $StatusDetail.Text = "Conectando con el repositorio..."
 
-    $syncState = [hashtable]::Synchronized(@{
+    $script:syncState = [hashtable]::Synchronized(@{
         Logs        = New-Object System.Collections.Concurrent.ConcurrentQueue[string]
         Done        = $false
         Success     = $false
@@ -224,11 +224,11 @@ function Start-Sync([bool]$launchAfter) {
         LaunchAfter = $launchAfter
     })
 
-    $rs = [runspacefactory]::CreateRunspace()
-    $rs.Open()
-    $ps = [powershell]::Create()
-    $ps.Runspace = $rs
-    [void]$ps.AddScript({
+    $script:syncRs = [runspacefactory]::CreateRunspace()
+    $script:syncRs.Open()
+    $script:syncPs = [powershell]::Create()
+    $script:syncPs.Runspace = $script:syncRs
+    [void]$script:syncPs.AddScript({
         param($State, $RepoRawBase, $ProfileDir, $ModsDir, $ConfigDir)
         try {
             [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
@@ -386,48 +386,52 @@ function Start-Sync([bool]$launchAfter) {
     $targetProfile = $script:ProfileDir
     $targetMods    = Join-Path $targetProfile "mods"
     $targetConfig  = Join-Path $targetProfile "config"
-    [void]$ps.AddArgument($syncState)
-    [void]$ps.AddArgument($RepoRawBase)
-    [void]$ps.AddArgument($targetProfile)
-    [void]$ps.AddArgument($targetMods)
-    [void]$ps.AddArgument($targetConfig)
-    $handle = $ps.BeginInvoke()
+    [void]$script:syncPs.AddArgument($script:syncState)
+    [void]$script:syncPs.AddArgument($RepoRawBase)
+    [void]$script:syncPs.AddArgument($targetProfile)
+    [void]$script:syncPs.AddArgument($targetMods)
+    [void]$script:syncPs.AddArgument($targetConfig)
+    $script:syncHandle = $script:syncPs.BeginInvoke()
 
-    $timer = New-Object System.Windows.Threading.DispatcherTimer
-    $timer.Interval = [TimeSpan]::FromMilliseconds(120)
-    $timer.Add_Tick({
-        $msg = $null
-        while ($syncState.Logs.TryDequeue([ref]$msg)) {
-            Append-Log $msg
-        }
-        $StatusTitle.Text = $syncState.Title
-        $StatusDetail.Text = $syncState.Detail
-        if ($syncState.Percent -gt 0) {
-            $Progress.IsIndeterminate = $false
-            $Progress.Value = $syncState.Percent
-        }
-        if ($syncState.Done) {
-            $timer.Stop()
-            [void]$ps.EndInvoke($handle)
-            $ps.Dispose()
-            $rs.Close()
-            $rs.Dispose()
-            $Progress.IsIndeterminate = $false
-            if ($syncState.Success) {
-                $StatusTitle.Foreground = "#34D399"
-                if ($syncState.LaunchAfter) {
-                    if (Launch-Minecraft) {
-                        $window.Close()
-                    }
-                }
-            } else {
-                $StatusTitle.Foreground = "#F87171"
+    $script:syncTimer = New-Object System.Windows.Threading.DispatcherTimer
+    $script:syncTimer.Interval = [TimeSpan]::FromMilliseconds(120)
+    $script:syncTimer.Add_Tick({
+        try {
+            $msg = $null
+            while ($script:syncState.Logs.TryDequeue([ref]$msg)) {
+                Append-Log $msg
             }
+            $StatusTitle.Text = $script:syncState.Title
+            $StatusDetail.Text = $script:syncState.Detail
+            if ($script:syncState.Percent -gt 0) {
+                $Progress.IsIndeterminate = $false
+                $Progress.Value = $script:syncState.Percent
+            }
+            if ($script:syncState.Done) {
+                $script:syncTimer.Stop()
+                [void]$script:syncPs.EndInvoke($script:syncHandle)
+                $script:syncPs.Dispose()
+                $script:syncRs.Close()
+                $script:syncRs.Dispose()
+                $Progress.IsIndeterminate = $false
+                if ($script:syncState.Success) {
+                    $StatusTitle.Foreground = "#34D399"
+                } else {
+                    $StatusTitle.Foreground = "#F87171"
+                }
+                $UpdateBtn.IsEnabled = $true
+                $script:isRunning = $false
+            }
+        } catch {
+            if ($script:syncTimer) { $script:syncTimer.Stop() }
+            $Progress.IsIndeterminate = $false
+            $StatusTitle.Text = "Error interno: $($_.Exception.Message)"
+            $StatusTitle.Foreground = "#F87171"
             $UpdateBtn.IsEnabled = $true
             $script:isRunning = $false
         }
     })
-    $timer.Start()
+    $script:syncTimer.Start()
 }
 
 $UpdateBtn.Add_Click({ Start-Sync -launchAfter $false })
