@@ -423,6 +423,15 @@ function Start-Sync([bool]$Apply) {
         $ErrorActionPreference = "Stop"
         $t = $State.Ui
         $phase = $t.Manifest
+        # The standalone launcher may not have the Get-FileHash module on its search path.
+        function Get-PackHash([string]$Path) {
+            $stream = [IO.File]::OpenRead($Path)
+            try {
+                $sha = [Security.Cryptography.SHA256]::Create()
+                try { return [BitConverter]::ToString($sha.ComputeHash($stream)).Replace('-', '') }
+                finally { $sha.Dispose() }
+            } finally { $stream.Dispose() }
+        }
         try {
             [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
             $State.Logs.Enqueue($t.Connect)
@@ -461,8 +470,8 @@ function Start-Sync([bool]$Apply) {
                 $localPath = Join-Path $ProfileDir ($relPath.Replace('/', '\'))
                 $needsDownload = $true
                 if (Test-Path -LiteralPath $localPath) {
-                    $localHash = (Get-FileHash -LiteralPath $localPath -Algorithm SHA256).Hash.ToLowerInvariant()
-                    if ($localHash -eq $entry.sha256.ToLowerInvariant()) {
+                    $localHash = Get-PackHash $localPath
+                    if ($localHash -eq $entry.sha256) {
                         $needsDownload = $false
                     }
                 }
@@ -496,7 +505,9 @@ function Start-Sync([bool]$Apply) {
             if ($toDownload.Count -gt 0) {
                     $phase = $State.Title = $t.Downloading
                     $State.Detail = $t.Download -f 0, $toDownload.Count
-                    $pool = [runspacefactory]::CreateRunspacePool(1, 3)
+                    $initial = [System.Management.Automation.Runspaces.InitialSessionState]::CreateDefault()
+                    $initial.Commands.Add([System.Management.Automation.Runspaces.SessionStateFunctionEntry]::new('Get-PackHash', ${function:Get-PackHash}.ToString()))
+                    $pool = [runspacefactory]::CreateRunspacePool(1, 3, $initial, $Host)
                     $pool.Open()
                     $jobs = @()
                     foreach ($item in $toDownload) {
@@ -525,8 +536,8 @@ function Start-Sync([bool]$Apply) {
                                         $url = "$fileUrl?v=$ExpectedSha"
                                     }
                                     try { $wc.DownloadFile($url, $tmpPath) } finally { $wc.Dispose() }
-                                    $dlHash = (Get-FileHash -LiteralPath $tmpPath -Algorithm SHA256).Hash.ToLowerInvariant()
-                                    if ($dlHash -ne $ExpectedSha.ToLowerInvariant()) {
+                                    $dlHash = Get-PackHash $tmpPath
+                                    if ($dlHash -ne $ExpectedSha) {
                                         Remove-Item -LiteralPath $tmpPath -Force -ErrorAction SilentlyContinue
                                         throw "$($Text.BadHash): $RelPath"
                                     }
@@ -588,7 +599,7 @@ function Start-Sync([bool]$Apply) {
             foreach ($entry in $manifest.files) {
                 $phase = "$($t.Verify) $($entry.path)"
                 $filePath = Join-Path $ProfileDir $entry.path
-                if ((Get-FileHash -LiteralPath $filePath -Algorithm SHA256).Hash -ne $entry.sha256) { throw $t.Incomplete }
+                if ((Get-PackHash $filePath) -ne $entry.sha256) { throw $t.Incomplete }
             }
             $State.Logs.Enqueue(($t.Verified -f $checked))
             $State.Success = $true
