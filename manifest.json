@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-26T20:41:06",
+    "version":  "2026-12-26T21:19:03",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
     "fileCount":  194,
@@ -341,8 +341,8 @@
                   },
                   {
                       "path":  "mods/guia-controles-26.3.jar",
-                      "sha256":  "218600a6b550f9e086cfc4f41bb710943826a01b77f161b76b32ec5b649c0d63",
-                      "size":  70240
+                      "sha256":  "1f7d674c1c693ecde5d9f13c8084ba9448ecfe38405e677e36a32807ea4594c9",
+                      "size":  74252
                   },
                   {
                       "path":  "mods/hangglider-elytra-slot-26.3.jar",
@@ -851,8 +851,8 @@
                   },
                   {
                       "path":  "mods/torretas-control-26.3.jar",
-                      "sha256":  "7fb884bb82a79b89158ba2955454bbac2b645d922fb75ad38523d8cab230df67",
-                      "size":  30836
+                      "sha256":  "1324bbc186858e180750101c37d3890d8cf6a1789fcf37b975695aa6388cbacc",
+                      "size":  40479
                   },
                   {
                       "path":  "mods/tradeoffer-0.1.7.jar",
