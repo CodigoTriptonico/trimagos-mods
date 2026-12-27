@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-27T14:43:18",
+    "version":  "2026-12-27T14:58:32",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
     "fileCount":  198,
@@ -341,8 +341,8 @@
                   },
                   {
                       "path":  "mods/guia-controles-26.3.jar",
-                      "sha256":  "625fbcc2d2e54d1999623305bd639b8920a0eed495943a52c418474aa9df5848",
-                      "size":  129137
+                      "sha256":  "520a3e9505b0da67143e08f7ee39fe59f46afd2e30cf9ddf08595010068febec",
+                      "size":  131718
                   },
                   {
                       "path":  "mods/hangglider-elytra-slot-26.3.jar",
@@ -456,8 +456,8 @@
                   },
                   {
                       "path":  "mods/jei-catalogo-26.3.jar",
-                      "sha256":  "b7760cc19c52a220c7ca34e7f18ac37067826a164d40673493e8408a380d9129",
-                      "size":  39865
+                      "sha256":  "06e96e72f004ac07c23ded15abd4df74480748b4bff166e41b33c473c20aab4c",
+                      "size":  40691
                   },
                   {
                       "path":  "mods/jei-favoritos-servidor-26.3.jar",
@@ -826,8 +826,8 @@
                   },
                   {
                       "path":  "mods/toms-categorias-26.3.jar",
-                      "sha256":  "42522b0ef2b672aee16ee8a8f149484a0e829ef2ad7a9d4be92ad5af0d7ab1d8",
-                      "size":  59890
+                      "sha256":  "1677d6d61cf49e840f66412de54415f8a84371cb97377b4452fbb855cd118ee7",
+                      "size":  60783
                   },
                   {
                       "path":  "mods/toms-wireless-star-26.3.jar",
@@ -881,8 +881,8 @@
                   },
                   {
                       "path":  "mods/tunneling-26.3.jar",
-                      "sha256":  "de4df053967e79a2ca9d2a2628f219dd0cdd04c7b8ec830ebd529bb7151810fb",
-                      "size":  25911
+                      "sha256":  "3f392521ce08d9d12670cb5fa4bd2ef79c2d6ee41be2bac868271ba4572f130d",
+                      "size":  28578
                   },
                   {
                       "path":  "mods/unified-xaero-worldmap-2.2.0-26.3-fabric.jar",
@@ -956,8 +956,8 @@
                   },
                   {
                       "path":  "config/jade/jade.json",
-                      "sha256":  "8c4f4f77a23d5cb5b4851ac6175175c376ee5213f37f5e442171ce31445ddbf0",
-                      "size":  4136
+                      "sha256":  "1e495d358b29051a362189549cf6a1a561e78911a2c08d6d8ba03f08c1a0f8fe",
+                      "size":  8365
                   },
                   {
                       "path":  "config/litematica.json",
