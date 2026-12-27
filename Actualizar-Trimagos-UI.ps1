@@ -70,7 +70,7 @@ if (Test-Path $AppCfgFile) {
             </Border>
             <StackPanel VerticalAlignment="Center">
                 <TextBlock Text="Trimagos · Actualizar Mods" FontSize="22" FontWeight="Bold" Foreground="#F8FAFC"/>
-                <TextBlock Text="Minecraft 26.3 Fabric · Sincronizacion automatica" FontSize="12" Foreground="#94A3B8" Margin="0,2,0,0"/>
+                <TextBlock Text="Minecraft 26.3 Fabric · Actualizador v1.2" FontSize="12" Foreground="#94A3B8" Margin="0,2,0,0"/>
             </StackPanel>
         </StackPanel>
 
@@ -236,6 +236,7 @@ function Start-Sync([bool]$launchAfter) {
             if (-not (Test-Path $ModsDir))    { New-Item -ItemType Directory -Path $ModsDir -Force | Out-Null }
             if (-not (Test-Path $ConfigDir))  { New-Item -ItemType Directory -Path $ConfigDir -Force | Out-Null }
 
+            $State.Logs.Enqueue("Conectando con GitHub...")
             $cacheBust = [DateTimeOffset]::UtcNow.ToUnixTimeSeconds()
             $manifest = $null
             $mSources = @(
@@ -253,7 +254,10 @@ function Start-Sync([bool]$launchAfter) {
             }
             if ($null -eq $manifest -or $null -eq $manifest.files) { throw $lastManifestErr }
 
+            $State.Title = "Verificando $($manifest.fileCount) archivos..."
+            $State.Detail = "Comparando SHA-256 locales contra GitHub..."
             $State.Logs.Enqueue("Manifiesto v$($manifest.version) ($($manifest.fileCount) archivos)")
+            $State.Logs.Enqueue("Comparando archivos locales...")
             $expectedPaths = @{}
             $toDownload = New-Object System.Collections.Generic.List[object]
 
