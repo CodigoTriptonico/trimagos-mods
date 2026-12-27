@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-27T14:58:32",
+    "version":  "2026-12-27T15:21:58",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
     "fileCount":  198,
@@ -461,8 +461,8 @@
                   },
                   {
                       "path":  "mods/jei-favoritos-servidor-26.3.jar",
-                      "sha256":  "70cc1f39254b2974871ea6b402bb35157f37c1fe22d4407b4d94827d5b275ea2",
-                      "size":  63746
+                      "sha256":  "46b05cb29883106363b0097c31933b877f25e7d1936ec2dd89c89318d319c0ca",
+                      "size":  77549
                   },
                   {
                       "path":  "mods/jukeboxgroove-1.0.0.jar",
@@ -956,8 +956,8 @@
                   },
                   {
                       "path":  "config/jade/jade.json",
-                      "sha256":  "1e495d358b29051a362189549cf6a1a561e78911a2c08d6d8ba03f08c1a0f8fe",
-                      "size":  8365
+                      "sha256":  "e362dbcb5fb85b85e3282738fc766b6e343890919f3915a4a9be98d11c75fb4a",
+                      "size":  4196
                   },
                   {
                       "path":  "config/litematica.json",
