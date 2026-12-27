@@ -13,13 +13,38 @@ $ConfigDir   = Join-Path $ProfileDir "config"
 [xml]$xaml = @"
 <Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="Trimagos - Actualizar Mods"
-        Height="440" Width="560"
+        Title="Trimagos · Actualizar Mods"
+        Height="470" Width="580"
         WindowStartupLocation="CenterScreen"
         ResizeMode="CanMinimize"
-        Background="#111827" Foreground="#F9FAFB"
+        Background="#0F172A" Foreground="#F8FAFC"
         FontFamily="Segoe UI">
-    <Grid Margin="20">
+    <Window.Resources>
+        <Style x:Key="RoundedBtn" TargetType="Button">
+            <Setter Property="Foreground" Value="#FFFFFF"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="bg" Background="{TemplateBinding Background}" CornerRadius="8" Padding="{TemplateBinding Padding}">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="bg" Property="Opacity" Value="0.88"/>
+                            </Trigger>
+                            <Trigger Property="IsEnabled" Value="False">
+                                <Setter TargetName="bg" Property="Opacity" Value="0.5"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </Window.Resources>
+    <Grid Margin="22">
         <Grid.RowDefinitions>
             <RowDefinition Height="Auto"/>
             <RowDefinition Height="Auto"/>
@@ -29,16 +54,21 @@ $ConfigDir   = Join-Path $ProfileDir "config"
         </Grid.RowDefinitions>
 
         <!-- Header -->
-        <StackPanel Grid.Row="0" Margin="0,0,0,14">
-            <TextBlock Text="Trimagos · Actualizar Mods" FontSize="22" FontWeight="Bold" Foreground="#F9FAFB"/>
-            <TextBlock Text="Minecraft 26.3 Fabric · Sincronizacion automatica desde GitHub" FontSize="12" Foreground="#9CA3AF" Margin="0,4,0,0"/>
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,16">
+            <Border Width="48" Height="48" CornerRadius="10" ClipToBounds="True" BorderBrush="#F472B6" BorderThickness="1.5" Margin="0,0,14,0">
+                <Image x:Name="HeaderIcon" Stretch="UniformToFill" RenderOptions.BitmapScalingMode="NearestNeighbor"/>
+            </Border>
+            <StackPanel VerticalAlignment="Center">
+                <TextBlock Text="Trimagos · Actualizar Mods" FontSize="22" FontWeight="Bold" Foreground="#F8FAFC"/>
+                <TextBlock Text="Minecraft 26.3 Fabric · Sincronizacion automatica" FontSize="12" Foreground="#94A3B8" Margin="0,2,0,0"/>
+            </StackPanel>
         </StackPanel>
 
         <!-- Status Card -->
-        <Border Grid.Row="1" Background="#1F2937" CornerRadius="8" Padding="14" Margin="0,0,0,14">
+        <Border Grid.Row="1" Background="#1E293B" BorderBrush="#334155" BorderThickness="1" CornerRadius="10" Padding="14" Margin="0,0,0,14">
             <StackPanel>
-                <TextBlock x:Name="StatusTitle" Text="Presiona 'Actualizar Mods' para buscar cambios." FontSize="14" FontWeight="SemiBold" Foreground="#E5E7EB"/>
-                <TextBlock x:Name="StatusDetail" Text="Solo descarga los mods nuevos o modificados y respeta tus shaders y partidas." FontSize="12" Foreground="#9CA3AF" Margin="0,4,0,0"/>
+                <TextBlock x:Name="StatusTitle" Text="Presiona 'Actualizar Mods' para buscar cambios." FontSize="14" FontWeight="SemiBold" Foreground="#E2E8F0"/>
+                <TextBlock x:Name="StatusDetail" Text="Solo descarga los mods nuevos o modificados y respeta tus shaders y partidas." FontSize="12" Foreground="#94A3B8" Margin="0,4,0,0"/>
             </StackPanel>
         </Border>
 
@@ -50,29 +80,38 @@ $ConfigDir   = Join-Path $ProfileDir "config"
                     <ColumnDefinition Width="12"/>
                     <ColumnDefinition Width="*"/>
                 </Grid.ColumnDefinitions>
-                <Button x:Name="UpdateBtn" Grid.Column="0" Content="Actualizar Mods" Height="42" FontSize="14" FontWeight="Bold"
-                        Background="#2563EB" Foreground="#FFFFFF" BorderThickness="0" Cursor="Hand"/>
-                <Button x:Name="UpdatePlayBtn" Grid.Column="2" Content="Actualizar y Jugar" Height="42" FontSize="14" FontWeight="Bold"
-                        Background="#059669" Foreground="#FFFFFF" BorderThickness="0" Cursor="Hand"/>
+                <Button x:Name="UpdateBtn" Grid.Column="0" Style="{StaticResource RoundedBtn}" Content="Actualizar Mods" Height="44" FontSize="14" Background="#3B82F6"/>
+                <Button x:Name="UpdatePlayBtn" Grid.Column="2" Style="{StaticResource RoundedBtn}" Content="Actualizar y Jugar" Height="44" FontSize="14" Background="#10B981"/>
             </Grid>
-            <ProgressBar x:Name="Progress" Height="10" Margin="0,10,0,0" Background="#1F2937" Foreground="#3B82F6" BorderThickness="0" Minimum="0" Maximum="100" Value="0"/>
+            <ProgressBar x:Name="Progress" Height="10" Margin="0,10,0,0" Background="#1E293B" Foreground="#F472B6" BorderThickness="0" Minimum="0" Maximum="100" Value="0"/>
         </StackPanel>
 
         <!-- Log Box -->
-        <Border Grid.Row="3" Background="#0B0F19" CornerRadius="8" Padding="10" BorderBrush="#374151" BorderThickness="1">
-            <TextBox x:Name="LogBox" Background="Transparent" Foreground="#D1D5DB" BorderThickness="0"
+        <Border Grid.Row="3" Background="#020617" CornerRadius="10" Padding="10" BorderBrush="#334155" BorderThickness="1">
+            <TextBox x:Name="LogBox" Background="Transparent" Foreground="#CBD5E1" BorderThickness="0"
                      IsReadOnly="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto"
                      FontFamily="Consolas" FontSize="11.5"/>
         </Border>
 
         <!-- Footer -->
-        <TextBlock x:Name="PathText" Grid.Row="4" Text="" FontSize="11" Foreground="#6B7280" Margin="0,10,0,0"/>
+        <TextBlock x:Name="PathText" Grid.Row="4" Text="" FontSize="11" Foreground="#64748B" Margin="0,10,0,0"/>
     </Grid>
 </Window>
 "@
 
 $reader = New-Object System.Xml.XmlNodeReader $xaml
 $window = [Windows.Markup.XamlReader]::Load($reader)
+
+$HeaderIcon = $window.FindName("HeaderIcon")
+try {
+    $bmp = New-Object System.Windows.Media.Imaging.BitmapImage
+    $bmp.BeginInit()
+    $bmp.UriSource = [Uri]"$RepoRawBase/server-icon.png"
+    $bmp.CacheOption = [System.Windows.Media.Imaging.BitmapCacheOption]::OnLoad
+    $bmp.EndInit()
+    $HeaderIcon.Source = $bmp
+    $window.Icon = $bmp
+} catch {}
 
 $StatusTitle   = $window.FindName("StatusTitle")
 $StatusDetail  = $window.FindName("StatusDetail")

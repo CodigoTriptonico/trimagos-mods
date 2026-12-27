@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-26T20:07:24",
+    "version":  "2026-12-26T20:21:02",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
     "fileCount":  194,
@@ -826,8 +826,8 @@
                   },
                   {
                       "path":  "mods/toms-categorias-26.3.jar",
-                      "sha256":  "076484eb15fe7d602b2852736a885c2d7fcbd7234dc7362611cb8194115397d9",
-                      "size":  49957
+                      "sha256":  "ef49b38b241b913042b9506a2e98a24fbe45dce8d00dfd3d37c5d3bf5d3d473d",
+                      "size":  51656
                   },
                   {
                       "path":  "mods/toms-wireless-star-26.3.jar",
@@ -846,8 +846,8 @@
                   },
                   {
                       "path":  "mods/tooltips-limpios-26.3.jar",
-                      "sha256":  "a73064480ff11e68910d38bc6a9236a08420f1b552460866f01ab7f432dabfdd",
-                      "size":  12013
+                      "sha256":  "4ae1611f0ed28a848671e7e00b81f20fe8d8a0f636540017dddd75957c8806a7",
+                      "size":  13465
                   },
                   {
                       "path":  "mods/torretas-control-26.3.jar",
