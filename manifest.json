@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-26T20:05:14",
+    "version":  "2026-12-26T20:07:24",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
     "fileCount":  194,
@@ -266,8 +266,8 @@
                   },
                   {
                       "path":  "mods/exploradores-26.3.jar",
-                      "sha256":  "fede216d33355b314b1cc620707de7aca800cb8ad7e1b4a1b27d0a3bda0b466a",
-                      "size":  28052
+                      "sha256":  "aac2a70ae84dd3b9842bf3fa75ad58a400e46ceb1324bf1fa01f4b75ee1f7f1a",
+                      "size":  28051
                   },
                   {
                       "path":  "mods/ExplorersCompass-26.3-2.5.2-fabric.jar",
@@ -531,8 +531,8 @@
                   },
                   {
                       "path":  "mods/marcadores-compartidos-26.3.jar",
-                      "sha256":  "4b147064ecc0a524e39c2b654df84b71c4ddc45cef0b0fe260cc9ac3207516ab",
-                      "size":  74552
+                      "sha256":  "7d7f9370fa515daee940874dbeaccad4dc4875ebdbe3b09cd4067f9b999c9989",
+                      "size":  81139
                   },
                   {
                       "path":  "mods/mas-endermen-26.3.jar",

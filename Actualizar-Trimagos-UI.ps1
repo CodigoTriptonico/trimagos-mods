@@ -1,0 +1,336 @@
+﻿# Actualizar-Trimagos-UI.ps1
+# Interfaz grafica (WPF) para que los amigos actualicen sus mods con un clic.
+
+Add-Type -AssemblyName PresentationFramework, PresentationCore, WindowsBase
+[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+
+$RepoRawBase = "https://raw.githubusercontent.com/CodigoTriptonico/trimagos-mods/main"
+$McDir       = Join-Path $env:APPDATA ".minecraft"
+$ProfileDir  = Join-Path $McDir "versions\Modsitos"
+$ModsDir     = Join-Path $ProfileDir "mods"
+$ConfigDir   = Join-Path $ProfileDir "config"
+
+[xml]$xaml = @"
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Trimagos - Actualizar Mods"
+        Height="440" Width="560"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="CanMinimize"
+        Background="#111827" Foreground="#F9FAFB"
+        FontFamily="Segoe UI">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <StackPanel Grid.Row="0" Margin="0,0,0,14">
+            <TextBlock Text="Trimagos · Actualizar Mods" FontSize="22" FontWeight="Bold" Foreground="#F9FAFB"/>
+            <TextBlock Text="Minecraft 26.3 Fabric · Sincronizacion automatica desde GitHub" FontSize="12" Foreground="#9CA3AF" Margin="0,4,0,0"/>
+        </StackPanel>
+
+        <!-- Status Card -->
+        <Border Grid.Row="1" Background="#1F2937" CornerRadius="8" Padding="14" Margin="0,0,0,14">
+            <StackPanel>
+                <TextBlock x:Name="StatusTitle" Text="Presiona 'Actualizar Mods' para buscar cambios." FontSize="14" FontWeight="SemiBold" Foreground="#E5E7EB"/>
+                <TextBlock x:Name="StatusDetail" Text="Solo descarga los mods nuevos o modificados y respeta tus shaders y partidas." FontSize="12" Foreground="#9CA3AF" Margin="0,4,0,0"/>
+            </StackPanel>
+        </Border>
+
+        <!-- Buttons & Progress -->
+        <StackPanel Grid.Row="2" Margin="0,0,0,14">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="12"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <Button x:Name="UpdateBtn" Grid.Column="0" Content="Actualizar Mods" Height="42" FontSize="14" FontWeight="Bold"
+                        Background="#2563EB" Foreground="#FFFFFF" BorderThickness="0" Cursor="Hand"/>
+                <Button x:Name="UpdatePlayBtn" Grid.Column="2" Content="Actualizar y Jugar" Height="42" FontSize="14" FontWeight="Bold"
+                        Background="#059669" Foreground="#FFFFFF" BorderThickness="0" Cursor="Hand"/>
+            </Grid>
+            <ProgressBar x:Name="Progress" Height="10" Margin="0,10,0,0" Background="#1F2937" Foreground="#3B82F6" BorderThickness="0" Minimum="0" Maximum="100" Value="0"/>
+        </StackPanel>
+
+        <!-- Log Box -->
+        <Border Grid.Row="3" Background="#0B0F19" CornerRadius="8" Padding="10" BorderBrush="#374151" BorderThickness="1">
+            <TextBox x:Name="LogBox" Background="Transparent" Foreground="#D1D5DB" BorderThickness="0"
+                     IsReadOnly="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto"
+                     FontFamily="Consolas" FontSize="11.5"/>
+        </Border>
+
+        <!-- Footer -->
+        <TextBlock x:Name="PathText" Grid.Row="4" Text="" FontSize="11" Foreground="#6B7280" Margin="0,10,0,0"/>
+    </Grid>
+</Window>
+"@
+
+$reader = New-Object System.Xml.XmlNodeReader $xaml
+$window = [Windows.Markup.XamlReader]::Load($reader)
+
+$StatusTitle   = $window.FindName("StatusTitle")
+$StatusDetail  = $window.FindName("StatusDetail")
+$UpdateBtn     = $window.FindName("UpdateBtn")
+$UpdatePlayBtn = $window.FindName("UpdatePlayBtn")
+$Progress      = $window.FindName("Progress")
+$LogBox        = $window.FindName("LogBox")
+$PathText      = $window.FindName("PathText")
+$PathText.Text = "Carpeta: $ProfileDir"
+
+function Append-Log([string]$msg) {
+    $LogBox.AppendText("$msg`r`n")
+    $LogBox.ScrollToEnd()
+}
+
+function Launch-Minecraft {
+    $candidates = @(
+        (Join-Path $McDir "TLauncher.exe"),
+        (Join-Path $env:USERPROFILE "Desktop\TLauncher.exe"),
+        "C:\XboxGames\Minecraft Launcher\Content\Minecraft.exe",
+        "C:\Program Files (x86)\Minecraft Launcher\MinecraftLauncher.exe",
+        (Join-Path $McDir "SKlauncher.exe")
+    )
+    $found = $candidates | Where-Object { Test-Path $_ } | Select-Object -First 1
+    if ($found) {
+        Append-Log "Abriendo launcher: $found"
+        Start-Process -FilePath $found
+        return $true
+    } else {
+        Append-Log "No se encontro TLauncher.exe ni MinecraftLauncher.exe automaticamente. Abre tu launcher normal."
+        return $false
+    }
+}
+
+$script:isRunning = $false
+
+function Start-Sync([bool]$launchAfter) {
+    if ($script:isRunning) { return }
+    $script:isRunning = $true
+    $UpdateBtn.IsEnabled = $false
+    $UpdatePlayBtn.IsEnabled = $false
+    $Progress.Value = 0
+    $Progress.IsIndeterminate = $true
+    $LogBox.Clear()
+    $StatusTitle.Text = "Revisando actualizaciones en GitHub..."
+    $StatusTitle.Foreground = "#FBBF24"
+    $StatusDetail.Text = "Conectando con el repositorio..."
+
+    $syncState = [hashtable]::Synchronized(@{
+        Logs        = New-Object System.Collections.Concurrent.ConcurrentQueue[string]
+        Done        = $false
+        Success     = $false
+        Percent     = 0
+        Title       = "Revisando actualizaciones..."
+        Detail      = "Conectando con GitHub..."
+        LaunchAfter = $launchAfter
+    })
+
+    $rs = [runspacefactory]::CreateRunspace()
+    $rs.Open()
+    $ps = [powershell]::Create()
+    $ps.Runspace = $rs
+    [void]$ps.AddScript({
+        param($State, $RepoRawBase, $ProfileDir, $ModsDir, $ConfigDir)
+        try {
+            [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+            if (-not (Test-Path $ProfileDir)) { New-Item -ItemType Directory -Path $ProfileDir -Force | Out-Null }
+            if (-not (Test-Path $ModsDir))    { New-Item -ItemType Directory -Path $ModsDir -Force | Out-Null }
+            if (-not (Test-Path $ConfigDir))  { New-Item -ItemType Directory -Path $ConfigDir -Force | Out-Null }
+
+            $cacheBust = [DateTimeOffset]::UtcNow.ToUnixTimeSeconds()
+            $manifestUrl = "$RepoRawBase/manifest.json?t=$cacheBust"
+            $manifest = $null
+            for ($mTry = 1; $mTry -le 3; $mTry++) {
+                try {
+                    $manifest = Invoke-RestMethod -Uri $manifestUrl -TimeoutSec 20
+                    break
+                } catch {
+                    if ($mTry -lt 3) { Start-Sleep -Seconds 2 } else { throw }
+                }
+            }
+
+            $State.Logs.Enqueue("Manifiesto v$($manifest.version) ($($manifest.fileCount) archivos)")
+            $expectedPaths = @{}
+            $toDownload = New-Object System.Collections.Generic.List[object]
+
+            foreach ($entry in $manifest.files) {
+                $relPath = $entry.path
+                $expectedPaths[$relPath.ToLowerInvariant()] = $true
+                $localPath = Join-Path $ProfileDir ($relPath.Replace('/', '\'))
+                $needsDownload = $true
+                if (Test-Path $localPath) {
+                    $localHash = (Get-FileHash -Path $localPath -Algorithm SHA256).Hash.ToLowerInvariant()
+                    if ($localHash -eq $entry.sha256.ToLowerInvariant()) {
+                        $needsDownload = $false
+                    }
+                }
+                if ($needsDownload) { $toDownload.Add($entry) }
+            }
+
+            $removedCount = 0
+            if (Test-Path $ModsDir) {
+                Get-ChildItem -Path $ModsDir -File | ForEach-Object {
+                    $rel = ("mods/" + $_.Name).ToLowerInvariant()
+                    if (-not $expectedPaths.ContainsKey($rel)) {
+                        Remove-Item -Path $_.FullName -Force
+                        $removedCount++
+                        $State.Logs.Enqueue("- Eliminado obsoleto: $($_.Name)")
+                    }
+                }
+            }
+
+            if ($toDownload.Count -eq 0 -and $removedCount -eq 0) {
+                $State.Percent = 100
+                $State.Title = "Todo esta al dia!"
+                $State.Detail = "$($manifest.fileCount) archivos verificados por SHA-256."
+                $State.Logs.Enqueue("Sin cambios pendientes. Todo coincide con GitHub.")
+                $State.Success = $true
+            } else {
+                $State.Title = "Descargando $($toDownload.Count) archivo(s)..."
+                $State.Detail = "Eliminados: $removedCount | Por bajar: $($toDownload.Count)"
+
+                if ($toDownload.Count -gt 0) {
+                    $pool = [runspacefactory]::CreateRunspacePool(1, 3)
+                    $pool.Open()
+                    $jobs = @()
+                    foreach ($item in $toDownload) {
+                        $subPs = [powershell]::Create()
+                        $subPs.RunspacePool = $pool
+                        [void]$subPs.AddScript({
+                            param($BaseUrl, $RelPath, $ExpectedSha, $TargetRoot)
+                            [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+                            $segments = $RelPath.Split('/') | ForEach-Object { [System.Uri]::EscapeDataString($_) }
+                            $fileUrl = "$BaseUrl/" + ($segments -join '/')
+                            $destPath = Join-Path $TargetRoot ($RelPath.Replace('/', '\'))
+                            $parentDir = Split-Path $destPath -Parent
+                            if (-not (Test-Path $parentDir)) { New-Item -ItemType Directory -Path $parentDir -Force | Out-Null }
+                            $tmpPath = "$destPath.tmp"
+                            $lastErr = $null
+                            for ($attempt = 1; $attempt -le 5; $attempt++) {
+                                try {
+                                    $wc = New-Object System.Net.WebClient
+                                    $wc.Headers.Add("User-Agent", "TrimagosUpdater/1.0")
+                                    $wc.DownloadFile($fileUrl, $tmpPath)
+                                    $dlHash = (Get-FileHash -Path $tmpPath -Algorithm SHA256).Hash.ToLowerInvariant()
+                                    if ($dlHash -ne $ExpectedSha.ToLowerInvariant()) {
+                                        Remove-Item $tmpPath -Force -ErrorAction SilentlyContinue
+                                        throw "SHA-256 invalido para $RelPath"
+                                    }
+                                    Move-Item -Path $tmpPath -Destination $destPath -Force
+                                    return $RelPath
+                                } catch {
+                                    $lastErr = $_
+                                    Remove-Item $tmpPath -Force -ErrorAction SilentlyContinue
+                                    if ($attempt -lt 5) { Start-Sleep -Milliseconds ($attempt * (Get-Random -Minimum 900 -Maximum 2000)) }
+                                }
+                            }
+                            throw $lastErr
+                        })
+                        [void]$subPs.AddArgument($RepoRawBase)
+                        [void]$subPs.AddArgument($item.path)
+                        [void]$subPs.AddArgument($item.sha256)
+                        [void]$subPs.AddArgument($ProfileDir)
+                        $jobs += [PSCustomObject]@{ Pipe = $subPs; Handle = $subPs.BeginInvoke(); Path = $item.path }
+                    }
+
+                    $doneCount = 0
+                    $totalCount = $jobs.Count
+                    $errs = @()
+                    foreach ($job in $jobs) {
+                        try {
+                            [void]$job.Pipe.EndInvoke($job.Handle)
+                            $doneCount++
+                            $State.Percent = [int][math]::Round(($doneCount / $totalCount) * 100)
+                            $State.Detail = "Descargado $doneCount de $totalCount..."
+                            $State.Logs.Enqueue("+ Actualizado: $($job.Path)")
+                        } catch {
+                            $errs += "$($job.Path): $($_.Exception.Message)"
+                            $State.Logs.Enqueue("ERROR $($job.Path): $($_.Exception.Message)")
+                        } finally {
+                            $job.Pipe.Dispose()
+                        }
+                    }
+                    $pool.Close()
+                    $pool.Dispose()
+
+                    if ($errs.Count -gt 0) {
+                        $State.Title = "Actualizacion con errores ($($errs.Count))"
+                        $State.Detail = "Revisa el registro e intenta de nuevo."
+                        $State.Success = $false
+                    } else {
+                        $State.Percent = 100
+                        $State.Title = "Mods actualizados!"
+                        $State.Detail = "Descargados: $doneCount | Eliminados: $removedCount"
+                        $State.Success = $true
+                    }
+                } else {
+                    $State.Percent = 100
+                    $State.Title = "Mods actualizados!"
+                    $State.Detail = "Se eliminaron $removedCount mod(s) obsoletos."
+                    $State.Success = $true
+                }
+            }
+        } catch {
+            $State.Title = "Error de conexion con GitHub"
+            $State.Detail = $_.Exception.Message
+            $State.Logs.Enqueue("ERROR: $($_.Exception.Message)")
+            $State.Success = $false
+        } finally {
+            $State.Done = $true
+        }
+    })
+    [void]$ps.AddArgument($syncState)
+    [void]$ps.AddArgument($RepoRawBase)
+    [void]$ps.AddArgument($ProfileDir)
+    [void]$ps.AddArgument($ModsDir)
+    [void]$ps.AddArgument($ConfigDir)
+    $handle = $ps.BeginInvoke()
+
+    $timer = New-Object System.Windows.Threading.DispatcherTimer
+    $timer.Interval = [TimeSpan]::FromMilliseconds(120)
+    $timer.Add_Tick({
+        $msg = $null
+        while ($syncState.Logs.TryDequeue([ref]$msg)) {
+            Append-Log $msg
+        }
+        $StatusTitle.Text = $syncState.Title
+        $StatusDetail.Text = $syncState.Detail
+        if ($syncState.Percent -gt 0) {
+            $Progress.IsIndeterminate = $false
+            $Progress.Value = $syncState.Percent
+        }
+        if ($syncState.Done) {
+            $timer.Stop()
+            [void]$ps.EndInvoke($handle)
+            $ps.Dispose()
+            $rs.Close()
+            $rs.Dispose()
+            $Progress.IsIndeterminate = $false
+            if ($syncState.Success) {
+                $StatusTitle.Foreground = "#34D399"
+                if ($syncState.LaunchAfter) {
+                    if (Launch-Minecraft) {
+                        $window.Close()
+                    }
+                }
+            } else {
+                $StatusTitle.Foreground = "#F87171"
+            }
+            $UpdateBtn.IsEnabled = $true
+            $UpdatePlayBtn.IsEnabled = $true
+            $script:isRunning = $false
+        }
+    })
+    $timer.Start()
+}
+
+$UpdateBtn.Add_Click({ Start-Sync -launchAfter $false })
+$UpdatePlayBtn.Add_Click({ Start-Sync -launchAfter $true })
+
+[void]$window.ShowDialog()
