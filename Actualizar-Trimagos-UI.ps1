@@ -113,13 +113,21 @@ $window = [Windows.Markup.XamlReader]::Load($reader)
 
 $HeaderIcon = $window.FindName("HeaderIcon")
 try {
-    $bmp = New-Object System.Windows.Media.Imaging.BitmapImage
-    $bmp.BeginInit()
-    $bmp.UriSource = [Uri]"$RepoRawBase/server-icon.png"
-    $bmp.CacheOption = [System.Windows.Media.Imaging.BitmapCacheOption]::OnLoad
-    $bmp.EndInit()
-    $HeaderIcon.Source = $bmp
-    $window.Icon = $bmp
+    $iconCache = Join-Path $env:TEMP "trimagos-server-icon.png"
+    if (-not (Test-Path $iconCache)) {
+        $wcIcon = New-Object System.Net.WebClient
+        $wcIcon.Headers.Add("User-Agent", "TrimagosUpdater/1.0")
+        $wcIcon.DownloadFile("$RepoRawBase/server-icon.png", $iconCache)
+    }
+    if (Test-Path $iconCache) {
+        $bmp = New-Object System.Windows.Media.Imaging.BitmapImage
+        $bmp.BeginInit()
+        $bmp.UriSource = [Uri]$iconCache
+        $bmp.CacheOption = [System.Windows.Media.Imaging.BitmapCacheOption]::OnLoad
+        $bmp.EndInit()
+        $HeaderIcon.Source = $bmp
+        $window.Icon = $bmp
+    }
 } catch {}
 
 $StatusTitle   = $window.FindName("StatusTitle")
