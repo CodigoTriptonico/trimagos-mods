@@ -1,6 +1,58 @@
 ﻿# Actualizar-Trimagos-UI.ps1
 # Interfaz grafica (WPF) para que los amigos actualicen sus mods con un clic.
 
+# Use the Windows display language, independently of regional number formats.
+$spanish = [Globalization.CultureInfo]::CurrentUICulture.TwoLetterISOLanguageName -eq 'es'
+$ui = @{}
+function Add-Text([string]$Key, [string]$Es, [string]$En) {
+    $ui[$Key] = if ($spanish) { $Es } else { $En }
+}
+Add-Text App 'Actualizar Mods' 'Update Mods'
+Add-Text Pack 'Pack para Minecraft 26.3 Fabric' 'Minecraft 26.3 Fabric pack'
+Add-Text Profile 'Versión o perfil de Minecraft' 'Minecraft version or profile'
+Add-Text Refresh 'Volver a buscar' 'Refresh'
+Add-Text Browse 'Cambiar carpeta' 'Change folder'
+Add-Text Unknown 'Versión sin identificar' 'Unknown version'
+Add-Text NoFolder 'Sin carpeta seleccionada' 'No folder selected'
+Add-Text Choose 'Elige el perfil donde juegas con Trimagos' 'Choose your Trimagos profile'
+Add-Text Hint 'Si no aparece en la lista, usa Cambiar carpeta.' 'If your profile is missing, select Change folder.'
+Add-Text Folder 'Carpeta' 'Folder'
+Add-Text Incompatible 'Perfil incompatible con el pack' 'Incompatible profile'
+Add-Text Requires 'Elige un perfil de Minecraft 26.3 con Fabric.' 'Choose a Minecraft 26.3 profile with Fabric.'
+Add-Text Copy 'Copiar error' 'Copy error'
+Add-Text CopyAll 'Copiar errores' 'Copy errors'
+Add-Text Copied '¡Copiado!' 'Copied!'
+Add-Text Shortcut 'Usa Ctrl+C' 'Press Ctrl+C'
+Add-Text Pick 'Selecciona la carpeta de tu perfil de Minecraft.' 'Select your Minecraft profile folder.'
+Add-Text SaveFail 'No se pudo guardar el perfil seleccionado' 'Could not save the selected profile'
+Add-Text Check 'Comprobando tus mods…' 'Checking your mods…'
+Add-Text Connect 'Conectando con GitHub…' 'Connecting to GitHub…'
+Add-Text Manifest 'Descargar el manifiesto' 'Download manifest'
+Add-Text Invalid 'El manifiesto del pack no es válido.' 'The pack manifest is invalid.'
+Add-Text Verify 'Verificando archivos…' 'Verifying files…'
+Add-Text Compare 'Comparando archivos en {0}…' 'Comparing files in {0}…'
+Add-Text Verified 'Archivos verificados: {0}' 'Files verified: {0}'
+Add-Text Changes 'Hay una actualización disponible' 'An update is available'
+Add-Text Counts 'Archivos por descargar: {0} · Mods por quitar: {1}' 'Files to download: {0} · Mods to remove: {1}'
+Add-Text Warning 'Confirma que este perfil usa Minecraft 26.3 con Fabric.' 'Make sure this profile uses Minecraft 26.3 with Fabric.'
+Add-Text Update 'Actualizar' 'Update'
+Add-Text Updating 'Actualizando…' 'Updating…'
+Add-Text Downloading 'Descargando archivos…' 'Downloading files…'
+Add-Text Download 'Descargados: {0} de {1}' 'Downloaded: {0} of {1}'
+Add-Text Updated 'Actualizado' 'Updated'
+Add-Text Removed 'Eliminado' 'Removed'
+Add-Text Removing 'Quitando mods obsoletos…' 'Removing outdated mods…'
+Add-Text BadHash 'SHA-256 incorrecto' 'SHA-256 mismatch'
+Add-Text Last 'Último intento' 'Last attempt'
+Add-Text CheckFail 'No se pudo comprobar el perfil' 'Could not check this profile'
+Add-Text Failed 'No se pudo completar la actualización' 'Update failed'
+Add-Text Retry 'Reintentar' 'Retry'
+Add-Text Ready '¡Ya estás al día!' 'You''re up to date!'
+Add-Text Play 'Puedes cerrar esta ventana y entrar al juego.' 'You can close this window and start playing.'
+Add-Text Done 'Listo para jugar' 'Ready to play'
+Add-Text Incomplete 'La verificación final falló' 'Final verification failed'
+Add-Text Internal 'Error interno' 'Internal error'
+
 Add-Type -AssemblyName PresentationFramework, PresentationCore, WindowsBase, System.Windows.Forms
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 
@@ -23,7 +75,7 @@ if (Test-Path $AppCfgFile) {
 [xml]$xaml = @"
 <Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="Trimagos · Actualizar Mods"
+        Title="Trimagos · $($ui.app)"
         Height="544" Width="580"
         WindowStartupLocation="CenterScreen"
         ResizeMode="CanMinimize"
@@ -69,31 +121,37 @@ if (Test-Path $AppCfgFile) {
                 <Image x:Name="HeaderIcon" Stretch="UniformToFill" RenderOptions.BitmapScalingMode="NearestNeighbor"/>
             </Border>
             <StackPanel VerticalAlignment="Center">
-                <TextBlock Text="Trimagos · Actualizar Mods" FontSize="22" FontWeight="Bold" Foreground="#F8FAFC"/>
-                <TextBlock Text="Pack para Minecraft 26.3 Fabric · Actualizador v1.4" FontSize="12" Foreground="#94A3B8" Margin="0,2,0,0"/>
+                <TextBlock Text="Trimagos · $($ui.App)" FontSize="22" FontWeight="Bold" Foreground="#F8FAFC"/>
+                <TextBlock Text="$($ui.Pack) · v1.5" FontSize="12" Foreground="#94A3B8" Margin="0,2,0,0"/>
             </StackPanel>
         </StackPanel>
 
         <!-- Status Card -->
         <StackPanel Grid.Row="1">
-        <TextBlock Text="Versión o perfil de Minecraft" FontWeight="SemiBold" Margin="0,0,0,5"/>
+        <TextBlock Text="$($ui.Profile)" FontWeight="SemiBold" Margin="0,0,0,5"/>
         <DockPanel Margin="0,0,0,12">
-            <Button DockPanel.Dock="Right" x:Name="RefreshBtn" Content="Volver a buscar" Style="{StaticResource RoundedBtn}" Padding="10,5" Margin="8,0,0,0" Background="#334155"/>
+            <Button DockPanel.Dock="Right" x:Name="RefreshBtn" Content="$($ui.Refresh)" Style="{StaticResource RoundedBtn}" Padding="10,5" Margin="8,0,0,0" Background="#334155"/>
             <ComboBox x:Name="ProfileList" DisplayMemberPath="Label" Foreground="#0F172A" Height="32" VerticalContentAlignment="Center" MaxDropDownHeight="240"/>
         </DockPanel>
         <Border Background="#1E293B" BorderBrush="#334155" BorderThickness="1" CornerRadius="10" Padding="14" Margin="0,0,0,14">
             <StackPanel>
-                <TextBlock x:Name="StatusTitle" Text="Presiona 'Actualizar Mods' para buscar cambios." FontSize="14" FontWeight="SemiBold" Foreground="#E2E8F0"/>
-                <TextBlock x:Name="StatusDetail" TextWrapping="Wrap" MaxHeight="50" Text="Solo descarga los mods nuevos o modificados y respeta tus shaders y partidas." FontSize="12" Foreground="#94A3B8" Margin="0,4,0,0"/>
+                <TextBlock x:Name="StatusTitle" Text="$($ui.Choose)" FontSize="14" FontWeight="SemiBold" Foreground="#E2E8F0"/>
+                <TextBlock x:Name="StatusDetail" TextWrapping="Wrap" MaxHeight="50" Text="$($ui.Hint)" FontSize="12" Foreground="#94A3B8" Margin="0,4,0,0"/>
             </StackPanel>
         </Border>
 
         </StackPanel>
         <!-- Button & Progress -->
-        <StackPanel Grid.Row="2" Margin="0,0,0,14">
-            <Button x:Name="UpdateBtn" Style="{StaticResource RoundedBtn}" Content="Actualizar Mods" Height="46" FontSize="15" Background="#3B82F6"/>
-            <ProgressBar x:Name="Progress" Height="10" Margin="0,10,0,0" Background="#1E293B" Foreground="#F472B6" BorderThickness="0" Minimum="0" Maximum="100" Value="0"/>
-        </StackPanel>
+        <Grid Grid.Row="2" Height="46" Margin="0,0,0,14">
+            <Button x:Name="UpdateBtn" Style="{StaticResource RoundedBtn}" Content="$($ui.Update)" IsEnabled="False" FontSize="15" Background="#3B82F6"/>
+            <Grid x:Name="BusyPanel" Visibility="Collapsed">
+                <ProgressBar x:Name="Progress" Background="#1E293B" Foreground="#2563EB" BorderThickness="0" Maximum="100"/>
+                <TextBlock x:Name="BusyText" VerticalAlignment="Center" HorizontalAlignment="Center" FontWeight="Bold" FontSize="15" Foreground="White"/>
+            </Grid>
+            <Border x:Name="ReadyPanel" Background="#064E3B" CornerRadius="8" Visibility="Collapsed">
+                <TextBlock Text="✓  $($ui.Done)" Foreground="#A7F3D0" FontSize="15" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+        </Grid>
 
         <!-- Log Box -->
         <Border Grid.Row="3" Background="#020617" CornerRadius="10" Padding="10" BorderBrush="#334155" BorderThickness="1">
@@ -110,8 +168,8 @@ if (Test-Path $AppCfgFile) {
             </Grid.ColumnDefinitions>
             <TextBlock x:Name="PathText" Grid.Column="0" Text="" FontSize="11" Foreground="#94A3B8" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" Margin="0,0,10,0"/>
             <StackPanel Grid.Column="1" Orientation="Horizontal">
-                <Button x:Name="CopyBtn" Style="{StaticResource RoundedBtn}" Content="Copiar error" Visibility="Collapsed" Padding="12,5" Margin="0,0,8,0" FontSize="12" Background="#BE185D"/>
-                <Button x:Name="BrowseBtn" Style="{StaticResource RoundedBtn}" Content="Cambiar carpeta" Padding="10,5" FontSize="11" Background="#334155"/>
+                <Button x:Name="CopyBtn" Style="{StaticResource RoundedBtn}" Content="$($ui.Copy)" Visibility="Collapsed" Padding="12,5" Margin="0,0,8,0" FontSize="12" Background="#BE185D"/>
+                <Button x:Name="BrowseBtn" Style="{StaticResource RoundedBtn}" Content="$($ui.Browse)" Padding="10,5" FontSize="11" Background="#334155"/>
             </StackPanel>
         </Grid>
     </Grid>
@@ -159,6 +217,9 @@ $StatusTitle   = $window.FindName("StatusTitle")
 $StatusDetail  = $window.FindName("StatusDetail")
 $UpdateBtn     = $window.FindName("UpdateBtn")
 $Progress      = $window.FindName("Progress")
+$BusyPanel = $window.FindName("BusyPanel")
+$BusyText = $window.FindName("BusyText")
+$ReadyPanel = $window.FindName("ReadyPanel")
 $LogBox        = $window.FindName("LogBox")
 $PathText      = $window.FindName("PathText")
 $BrowseBtn     = $window.FindName("BrowseBtn")
@@ -197,7 +258,7 @@ function Get-GameProfile([string]$Path) {
         if ($lib.name -match '^net\.minecraftforge:forge:') { $loader = "Forge" }
     }
     if (!$loader -and $meta.mainClass -like 'net.fabricmc.*') { $loader = 'Fabric' }
-    $label = if ($version) { "$name  ·  Minecraft $version" } else { "$name  ·  Versión sin identificar" }
+    $label = if ($version) { "$name  ·  Minecraft $version" } else { "$name  ·  $($ui.Unknown)" }
     if ($loader) { $label += "  ·  $loader" }
     [pscustomobject]@{ Path=$Path; Label=$label; Version=$version; Loader=$loader }
 }
@@ -210,30 +271,29 @@ function Select-GameProfile {
         $window.FindName("CopyBtn").Visibility = "Collapsed"
     }
     $script:ProfileDir = $item.Path
+    $script:canUpdate = $false
+    $UpdateBtn.Visibility = "Visible"
+    $ReadyPanel.Visibility = $BusyPanel.Visibility = "Collapsed"
+    $UpdateBtn.Content = $ui.Update
     $UpdateBtn.IsEnabled = $false
     $StatusTitle.Foreground = "#E2E8F0"
-    $PathText.Text = "Sin carpeta seleccionada"
+    $PathText.Text = $ui.NoFolder
     $PathText.ToolTip = $null
     $ProfileList.ToolTip = $null
     if (!$item) {
-        $StatusTitle.Text = "Elige el perfil donde juegas con Trimagos"
-        $StatusDetail.Text = "Si no aparece en la lista, usa Cambiar carpeta."
+        $StatusTitle.Text = $ui.Choose
+        $StatusDetail.Text = $ui.Hint
         return
     }
-    $PathText.Text = "Carpeta: $($item.Path)"
+    $PathText.Text = "$($ui.Folder): $($item.Path)"
     $PathText.ToolTip = $item.Path
     $ProfileList.ToolTip = $item.Path
     if (($item.Version -and $item.Version -ne '26.3') -or $item.Loader -in @('Forge','NeoForge')) {
-        $StatusTitle.Text = "Perfil incompatible con el pack"
-        $StatusDetail.Text = "Elige un perfil de Minecraft 26.3 con Fabric."
+        $StatusTitle.Text = $ui.Incompatible
+        $StatusDetail.Text = $ui.Requires
         return
     }
-    $UpdateBtn.IsEnabled = $true
-    $StatusTitle.Text = "Destino: $([IO.Path]::GetFileName($item.Path))"
-    $StatusDetail.Text = "Se actualizará este perfil y se quitarán los mods que no están en el pack."
-    if (!$item.Version -or !$item.Loader) {
-        $StatusDetail.Text = "No se pudo confirmar 26.3 con Fabric. Verifica el perfil antes de actualizar."
-    }
+    Start-Sync -Apply $false
 }
 
 function Find-GameProfiles([string]$Preferred) {
@@ -259,34 +319,34 @@ function Find-GameProfiles([string]$Preferred) {
 }
 $ProfileList.Add_SelectionChanged({ if (!$script:loadingProfiles) { Select-GameProfile } })
 $RefreshBtn.Add_Click({ Find-GameProfiles $script:ProfileDir })
-Find-GameProfiles $script:ProfileDir
+
 
 $CopyBtn = $window.FindName("CopyBtn")
 function Show-UpdateErrors([string[]]$Messages) {
     $StatusTitle.Foreground = "#F87171"
     $StatusDetail.Text = $Messages[0]
-    $script:errorReport = "Trimagos v1.4 | Minecraft 26.3 | $($StatusTitle.Text)`r`n" + ($Messages -join "`r`n")
+    $script:errorReport = "Trimagos v1.5 | Minecraft 26.3 | $($StatusTitle.Text)`r`n" + ($Messages -join "`r`n")
     $script:errorReport = $script:errorReport.Replace($env:USERPROFILE, '%USERPROFILE%')
     $LogBox.Text = $script:errorReport + "`r`n`r`n" + $LogBox.Text
     $LogBox.ScrollToHome()
-    $CopyBtn.Content = if ($Messages.Count -gt 1) { "Copiar errores" } else { "Copiar error" }
+    $CopyBtn.Content = if ($Messages.Count -gt 1) { $ui.CopyAll } else { $ui.Copy }
     $CopyBtn.Visibility = "Visible"
 }
 $CopyBtn.Add_Click({
     try {
         [Windows.Forms.Clipboard]::SetDataObject($script:errorReport, $true, 5, 100)
-        $CopyBtn.Content = "¡Copiado!"
+        $CopyBtn.Content = $ui.Copied
     } catch {
         $LogBox.Focus()
         $LogBox.Select(0, $script:errorReport.Length)
-        $CopyBtn.Content = "Usa Ctrl+C"
+        $CopyBtn.Content = $ui.Shortcut
     }
 })
 
 $BrowseBtn.Add_Click({
     if ($script:isRunning) { return }
     $dlg = New-Object System.Windows.Forms.FolderBrowserDialog
-    $dlg.Description = "Selecciona tu carpeta del perfil (ej. .minecraft\versions\Modsitos o .minecraft)"
+    $dlg.Description = $ui.Pick
     if ($script:ProfileDir -and (Test-Path -LiteralPath $script:ProfileDir)) {
         $dlg.SelectedPath = $script:ProfileDir
     } elseif (Test-Path $VersionsDir) {
@@ -311,7 +371,7 @@ function Save-ProfileChoice {
         $cfgJson = ([ordered]@{ profileDir = $script:ProfileDir } | ConvertTo-Json)
         [System.IO.File]::WriteAllText($AppCfgFile, $cfgJson, $utf8NoBom)
     }
-    catch { Append-Log "No se pudo guardar el perfil seleccionado: $($_.Exception.Message)" }
+    catch { Append-Log "$($ui.SaveFail): $($_.Exception.Message)" }
 }
 
 function Append-Log([string]$msg) {
@@ -319,29 +379,9 @@ function Append-Log([string]$msg) {
     $LogBox.ScrollToEnd()
 }
 
-function Launch-Minecraft {
-    $candidates = @(
-        (Join-Path $McDir "TLauncher.exe"),
-        (Join-Path $env:USERPROFILE "Desktop\TLauncher.exe"),
-        "C:\XboxGames\Minecraft Launcher\Content\Minecraft.exe",
-        "C:\Program Files (x86)\Minecraft Launcher\MinecraftLauncher.exe",
-        (Join-Path $McDir "SKlauncher.exe")
-    )
-    $found = $candidates | Where-Object { Test-Path $_ } | Select-Object -First 1
-    if ($found) {
-        Append-Log "Abriendo launcher: $found"
-        Start-Process -FilePath $found
-        return $true
-    } else {
-        Append-Log "No se encontro TLauncher.exe ni MinecraftLauncher.exe automaticamente. Abre tu launcher normal."
-        return $false
-    }
-}
-
 $script:isRunning = $false
-
-function Start-Sync([bool]$launchAfter) {
-    if ($script:isRunning -or !$UpdateBtn.IsEnabled) { return }
+function Start-Sync([bool]$Apply) {
+    if ($script:isRunning -or ($Apply -and !$script:canUpdate)) { return }
     if (!(Test-Path -LiteralPath $script:ProfileDir -PathType Container)) { Find-GameProfiles $script:ProfileDir; return }
     $script:isRunning = $true
     $ProfileList.IsEnabled = $RefreshBtn.IsEnabled = $BrowseBtn.IsEnabled = $false
@@ -349,12 +389,16 @@ function Start-Sync([bool]$launchAfter) {
     $Progress.Value = 0
     $Progress.IsIndeterminate = $true
     $LogBox.Clear()
-    Save-ProfileChoice
+    if ($Apply) { Save-ProfileChoice }
+    $script:canUpdate = $false
+    $UpdateBtn.Visibility = $ReadyPanel.Visibility = "Collapsed"
+    $BusyPanel.Visibility = "Visible"
+    $BusyText.Text = if ($Apply) { $ui.Updating } else { $ui.Check }
     $CopyBtn.Visibility = "Collapsed"
     $script:errorReport = $null
-    $StatusTitle.Text = "Revisando actualizaciones en GitHub..."
+    $StatusTitle.Text = $BusyText.Text
     $StatusTitle.Foreground = "#FBBF24"
-    $StatusDetail.Text = "Conectando con el repositorio..."
+    $StatusDetail.Text = $ui.Connect
 
     $script:syncState = [hashtable]::Synchronized(@{
         Logs        = New-Object System.Collections.Concurrent.ConcurrentQueue[string]
@@ -362,9 +406,12 @@ function Start-Sync([bool]$launchAfter) {
         Done        = $false
         Success     = $false
         Percent     = 0
-        Title       = "Revisando actualizaciones..."
-        Detail      = "Conectando con GitHub..."
-        LaunchAfter = $launchAfter
+        Title       = $BusyText.Text
+        Detail      = $ui.Connect
+        Apply       = $Apply
+        Pending     = $false
+        Ui          = $ui
+        Unconfirmed = (!$ProfileList.SelectedItem.Version -or !$ProfileList.SelectedItem.Loader)
     })
 
     $script:syncRs = [runspacefactory]::CreateRunspace()
@@ -372,18 +419,15 @@ function Start-Sync([bool]$launchAfter) {
     $script:syncPs = [powershell]::Create()
     $script:syncPs.Runspace = $script:syncRs
     [void]$script:syncPs.AddScript({
-        param($State, $RepoRawBase, $ProfileDir, $ModsDir, $ConfigDir)
+        param($State, $RepoRawBase, $ProfileDir, $ModsDir)
         $ErrorActionPreference = "Stop"
-        $phase = "Preparar carpeta"
+        $t = $State.Ui
+        $phase = $t.Manifest
         try {
             [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
-            if (-not (Test-Path -LiteralPath $ProfileDir)) { New-Item -ItemType Directory -Path $ProfileDir -Force | Out-Null }
-            if (-not (Test-Path -LiteralPath $ModsDir))    { New-Item -ItemType Directory -Path $ModsDir -Force | Out-Null }
-            if (-not (Test-Path -LiteralPath $ConfigDir))  { New-Item -ItemType Directory -Path $ConfigDir -Force | Out-Null }
-
-            $State.Logs.Enqueue("Conectando con GitHub...")
+            $State.Logs.Enqueue($t.Connect)
             $cacheBust = [DateTimeOffset]::UtcNow.ToUnixTimeSeconds()
-            $phase = "Descargar manifest.json"
+
             $manifest = $null
             $mSources = @(
                 @{ u = "https://api.github.com/repos/CodigoTriptonico/trimagos-mods/contents/manifest.json"; h = @{ Accept = "application/vnd.github.raw"; "User-Agent" = "TrimagosUpdater/1.0" } },
@@ -398,18 +442,21 @@ function Start-Sync([bool]$launchAfter) {
                     $lastManifestErr = $_
                 }
             }
-            if ($null -eq $manifest -or $null -eq $manifest.files) { throw $lastManifestErr }
-
-            $State.Title = "Verificando $($manifest.fileCount) archivos..."
-            $State.Detail = "Comparando SHA-256 locales contra GitHub..."
-            $State.Logs.Enqueue("Manifiesto v$($manifest.version) ($($manifest.fileCount) archivos)")
-            $State.Logs.Enqueue("Comparando archivos locales...")
+            if (!$manifest.files -or $manifest.fileCount -ne $manifest.files.Count -or $manifest.mcVersion -ne '26.3') {
+                if ($lastManifestErr) { throw $lastManifestErr }
+                throw $t.Invalid
+            }
+            $State.Title = $t.Verify
+            $State.Detail = $t.Compare -f (Split-Path $ProfileDir -Leaf)
+            $State.Logs.Enqueue($State.Detail)
+            $checked = 0
             $expectedPaths = @{}
             $toDownload = New-Object System.Collections.Generic.List[object]
 
             foreach ($entry in $manifest.files) {
                 $relPath = $entry.path
-                $phase = "Verificar $relPath"
+                $phase = "$($t.Verify) $relPath"
+                if ($relPath -notmatch '^(mods/[^/]+\.jar|config/.+)$' -or $relPath -match '(\.\.|[\\:])' -or $entry.sha256 -notmatch '^[0-9a-f]{64}$') { throw $t.Invalid }
                 $expectedPaths[$relPath.ToLowerInvariant()] = $true
                 $localPath = Join-Path $ProfileDir ($relPath.Replace('/', '\'))
                 $needsDownload = $true
@@ -420,33 +467,35 @@ function Start-Sync([bool]$launchAfter) {
                     }
                 }
                 if ($needsDownload) { $toDownload.Add($entry) }
+                $checked++
+                if (!$State.Apply) { $State.Percent = [int](100 * $checked / $manifest.fileCount) }
             }
-
-            $removedCount = 0
+            $obsolete = @()
             if (Test-Path -LiteralPath $ModsDir) {
                 Get-ChildItem -LiteralPath $ModsDir -File -Filter *.jar | ForEach-Object {
                     $rel = ("mods/" + $_.Name).ToLowerInvariant()
                     if (-not $expectedPaths.ContainsKey($rel)) {
-                        $phase = "Eliminar $rel"
-                        Remove-Item -LiteralPath $_.FullName -Force
-                        $removedCount++
-                        $State.Logs.Enqueue("- Eliminado obsoleto: $($_.Name)")
+                        $obsolete += $_
                     }
                 }
             }
 
-            if ($toDownload.Count -eq 0 -and $removedCount -eq 0) {
-                $State.Percent = 100
-                $State.Title = "Todo esta al dia!"
-                $State.Detail = "$($manifest.fileCount) archivos verificados por SHA-256."
-                $State.Logs.Enqueue("Sin cambios pendientes. Todo coincide con GitHub.")
+            if (!$State.Apply) {
+                if ($toDownload.Count -or $obsolete.Count) {
+                    $State.Pending = $true
+                    $State.Title = $t.Changes
+                    $State.Detail = $t.Counts -f $toDownload.Count, $obsolete.Count
+                    if ($State.Unconfirmed) { $State.Detail += "`n" + $t.Warning }
+                    $State.Logs.Enqueue($State.Detail)
+                    foreach ($file in $obsolete) { $State.Logs.Enqueue("- " + $file.Name) }
+                } else { $State.Logs.Enqueue(($t.Verified -f $checked)) }
                 $State.Success = $true
-            } else {
-                $State.Title = "Descargando $($toDownload.Count) archivo(s)..."
-                $State.Detail = "Eliminados: $removedCount | Por bajar: $($toDownload.Count)"
+                return
+            }
 
-                if ($toDownload.Count -gt 0) {
-                    $phase = "Descargar archivos"
+            if ($toDownload.Count -gt 0) {
+                    $phase = $State.Title = $t.Downloading
+                    $State.Detail = $t.Download -f 0, $toDownload.Count
                     $pool = [runspacefactory]::CreateRunspacePool(1, 3)
                     $pool.Open()
                     $jobs = @()
@@ -454,7 +503,7 @@ function Start-Sync([bool]$launchAfter) {
                         $subPs = [powershell]::Create()
                         $subPs.RunspacePool = $pool
                         [void]$subPs.AddScript({
-                            param($BaseUrl, $RelPath, $ExpectedSha, $TargetRoot)
+                            param($BaseUrl, $RelPath, $ExpectedSha, $TargetRoot, $Text)
                             $ErrorActionPreference = "Stop"
                             [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
                             $segments = $RelPath.Split('/') | ForEach-Object { [System.Uri]::EscapeDataString($_) }
@@ -479,7 +528,7 @@ function Start-Sync([bool]$launchAfter) {
                                     $dlHash = (Get-FileHash -LiteralPath $tmpPath -Algorithm SHA256).Hash.ToLowerInvariant()
                                     if ($dlHash -ne $ExpectedSha.ToLowerInvariant()) {
                                         Remove-Item -LiteralPath $tmpPath -Force -ErrorAction SilentlyContinue
-                                        throw "SHA-256 invalido para $RelPath"
+                                        throw "$($Text.BadHash): $RelPath"
                                     }
                                     Move-Item -LiteralPath $tmpPath -Destination $destPath -Force
                                     return $RelPath
@@ -490,13 +539,14 @@ function Start-Sync([bool]$launchAfter) {
                                     if ($attempt -lt 5) { Start-Sleep -Milliseconds ($attempt * (Get-Random -Minimum 900 -Maximum 2000)) }
                                 }
                             }
-                            if ($firstErr -ne $lastErr) { throw "$firstErr | Último intento: $lastErr" }
+                            if ($firstErr -ne $lastErr) { throw "$firstErr | $($Text.Last): $lastErr" }
                             throw $lastErr
                         })
                         [void]$subPs.AddArgument($RepoRawBase)
                         [void]$subPs.AddArgument($item.path)
                         [void]$subPs.AddArgument($item.sha256)
                         [void]$subPs.AddArgument($ProfileDir)
+                        [void]$subPs.AddArgument($t)
                         $jobs += [PSCustomObject]@{ Pipe = $subPs; Handle = $subPs.BeginInvoke(); Path = $item.path }
                     }
 
@@ -507,9 +557,9 @@ function Start-Sync([bool]$launchAfter) {
                         try {
                             [void]$job.Pipe.EndInvoke($job.Handle)
                             $doneCount++
-                            $State.Percent = [int][math]::Round(($doneCount / $totalCount) * 100)
-                            $State.Detail = "Descargado $doneCount de $totalCount..."
-                            $State.Logs.Enqueue("+ Actualizado: $($job.Path)")
+                            $State.Percent = [int][math]::Round(($doneCount / $totalCount) * 95)
+                            $State.Detail = $t.Download -f $doneCount, $totalCount
+                            $State.Logs.Enqueue("+ $($t.Updated): $($job.Path)")
                         } catch {
                             $errs += "$($job.Path): $($_.Exception.GetBaseException().Message)"
                             $State.Logs.Enqueue("ERROR $($job.Path): $($_.Exception.Message)")
@@ -521,25 +571,29 @@ function Start-Sync([bool]$launchAfter) {
                     $pool.Dispose()
 
                     if ($errs.Count -gt 0) {
-                        $State.Title = "Actualizacion con errores ($($errs.Count))"
+                        $State.Title = "$($t.Failed) ($($errs.Count))"
                         $State.Failures = $errs
-                        $State.Detail = $errs[0]
-                        $State.Success = $false
-                    } else {
-                        $State.Percent = 100
-                        $State.Title = "Mods actualizados!"
-                        $State.Detail = "Descargados: $doneCount | Eliminados: $removedCount"
-                        $State.Success = $true
+                        return
                     }
-                } else {
-                    $State.Percent = 100
-                    $State.Title = "Mods actualizados!"
-                    $State.Detail = "Se eliminaron $removedCount mod(s) obsoletos."
-                    $State.Success = $true
-                }
             }
+            # Keep old mods until all downloads have succeeded.
+            $State.Title = $t.Removing
+            foreach ($file in $obsolete) {
+                $phase = "$($t.Removing) $($file.Name)"
+                Remove-Item -LiteralPath $file.FullName -Force
+                $State.Logs.Enqueue("- $($t.Removed): $($file.Name)")
+            }
+            $State.Title = $t.Verify
+            $State.Detail = $t.Compare -f (Split-Path $ProfileDir -Leaf)
+            foreach ($entry in $manifest.files) {
+                $phase = "$($t.Verify) $($entry.path)"
+                $filePath = Join-Path $ProfileDir $entry.path
+                if ((Get-FileHash -LiteralPath $filePath -Algorithm SHA256).Hash -ne $entry.sha256) { throw $t.Incomplete }
+            }
+            $State.Logs.Enqueue(($t.Verified -f $checked))
+            $State.Success = $true
         } catch {
-            $State.Title = "Error al actualizar"
+            $State.Title = if ($State.Apply) { $t.Failed } else { $t.CheckFail }
             $State.Failures = @("${phase}: $($_.Exception.Message)")
             $State.Detail = $_.Exception.Message
             $State.Logs.Enqueue("ERROR: $($_.Exception.Message)")
@@ -550,12 +604,10 @@ function Start-Sync([bool]$launchAfter) {
     })
     $targetProfile = $script:ProfileDir
     $targetMods    = Join-Path $targetProfile "mods"
-    $targetConfig  = Join-Path $targetProfile "config"
     [void]$script:syncPs.AddArgument($script:syncState)
     [void]$script:syncPs.AddArgument($RepoRawBase)
     [void]$script:syncPs.AddArgument($targetProfile)
     [void]$script:syncPs.AddArgument($targetMods)
-    [void]$script:syncPs.AddArgument($targetConfig)
     $script:syncHandle = $script:syncPs.BeginInvoke()
 
     $script:syncTimer = New-Object System.Windows.Threading.DispatcherTimer
@@ -569,38 +621,56 @@ function Start-Sync([bool]$launchAfter) {
             $StatusTitle.Text = $script:syncState.Title
             $StatusDetail.Text = $script:syncState.Detail
             if ($script:syncState.Percent -gt 0) {
+                $BusyText.Text = if ($script:syncState.Apply) { "$($ui.Updating) $($script:syncState.Percent)%" } else { "$($ui.Check) $($script:syncState.Percent)%" }
                 $Progress.IsIndeterminate = $false
                 $Progress.Value = $script:syncState.Percent
             }
-            if ($script:syncState.Done) {
+            if ($script:syncState.Done -or $script:syncHandle.IsCompleted) {
                 $script:syncTimer.Stop()
                 [void]$script:syncPs.EndInvoke($script:syncHandle)
-                $script:syncPs.Dispose()
-                $script:syncRs.Close()
-                $script:syncRs.Dispose()
-                $Progress.IsIndeterminate = $false
-                if ($script:syncState.Success) {
-                    $StatusTitle.Foreground = "#34D399"
-                } else {
+                $StatusTitle.Text = $script:syncState.Title
+                $StatusDetail.Text = $script:syncState.Detail
+                if (!$script:syncState.Success) {
+                    $script:canUpdate = $script:syncState.Apply
                     Show-UpdateErrors $script:syncState.Failures
+                    $UpdateBtn.Content = $ui.Retry
+                    $UpdateBtn.Visibility = "Visible"
+                    $UpdateBtn.IsEnabled = $true
+                } elseif ($script:syncState.Pending) {
+                    $script:canUpdate = $true
+                    $UpdateBtn.Content = $ui.Update
+                    $UpdateBtn.Visibility = "Visible"
+                    $UpdateBtn.IsEnabled = $true
+                    $StatusTitle.Foreground = "#93C5FD"
+                } else {
+                    $StatusTitle.Foreground = "#34D399"
+                    $StatusTitle.Text = $ui.Ready
+                    $StatusDetail.Text = $ui.Play
+                    $ReadyPanel.Visibility = "Visible"
                 }
-                $ProfileList.IsEnabled = $RefreshBtn.IsEnabled = $BrowseBtn.IsEnabled = $true
-                $UpdateBtn.IsEnabled = $true
-                $script:isRunning = $false
             }
         } catch {
-            if ($script:syncTimer) { $script:syncTimer.Stop() }
-            $Progress.IsIndeterminate = $false
-            $StatusTitle.Text = "Error interno"
+            $script:syncTimer.Stop()
+            $StatusTitle.Text = $ui.Internal
             Show-UpdateErrors @($_.Exception.Message)
-            $ProfileList.IsEnabled = $RefreshBtn.IsEnabled = $BrowseBtn.IsEnabled = $true
+            $UpdateBtn.Content = $ui.Retry
+            $UpdateBtn.Visibility = "Visible"
             $UpdateBtn.IsEnabled = $true
-            $script:isRunning = $false
+        } finally {
+            if (!$script:syncTimer.IsEnabled) {
+                $script:syncPs.Dispose()
+                $script:syncRs.Dispose()
+                $BusyPanel.Visibility = "Collapsed"
+                $Progress.IsIndeterminate = $false
+                $ProfileList.IsEnabled = $RefreshBtn.IsEnabled = $BrowseBtn.IsEnabled = $true
+                $script:isRunning = $false
+            }
         }
     })
     $script:syncTimer.Start()
 }
 
-$UpdateBtn.Add_Click({ Start-Sync -launchAfter $false })
+$UpdateBtn.Add_Click({ if ($UpdateBtn.IsEnabled) { Start-Sync -Apply $script:canUpdate } })
+$window.Add_Loaded({ Find-GameProfiles $script:ProfileDir })
 
 [void]$window.ShowDialog()
