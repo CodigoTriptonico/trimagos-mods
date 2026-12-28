@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-27T17:31:40",
+    "version":  "2026-12-27T17:43:07",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
     "fileCount":  201,
@@ -76,8 +76,8 @@
                   },
                   {
                       "path":  "mods/armas-elementales-26.3.jar",
-                      "sha256":  "7e072d61be92559f8a89942765bc4ac93959894d3d1bc4c5db01dc147e6ac25b",
-                      "size":  17059
+                      "sha256":  "aae31d5835fa6e85f53ede980e6c04e29a1079632254ae5749b892cf41198486",
+                      "size":  34764
                   },
                   {
                       "path":  "mods/arsenal-armaduras-26.3.jar",
@@ -441,8 +441,8 @@
                   },
                   {
                       "path":  "mods/jeg-mejoras-26.3.jar",
-                      "sha256":  "12becd3ba57a056119b7cd4d72a4fa6c5cf3b0b0e394297aacd02e237b3b78a7",
-                      "size":  879908
+                      "sha256":  "ead24889b6b150a6bdecf1e6a98eb78ff4a65ed55fef2cc2fb3170b2073b6cff",
+                      "size":  888365
                   },
                   {
                       "path":  "mods/jegn-1.8.4+fabric26.3.jar",
@@ -576,8 +576,8 @@
                   },
                   {
                       "path":  "mods/mochila-hud-26.3.jar",
-                      "sha256":  "902440cebb24a295912576491eab0355cb2d15a7df93bb81b5a9e08751a23d80",
-                      "size":  4927
+                      "sha256":  "4e76f2afaa5b21c2c8fdae73f64c5319cd18ea092fd213703af63d8ac03b2903",
+                      "size":  15118
                   },
                   {
                       "path":  "mods/modmenu-21.0.0.jar",
@@ -886,8 +886,8 @@
                   },
                   {
                       "path":  "mods/trinkets-slots-fix-26.3.jar",
-                      "sha256":  "5b0632b34b3f9b1aed20383f202c37debedbcd33d708141f8ddc84d1461414b3",
-                      "size":  53131
+                      "sha256":  "ea17d74320dd8c4ffe4ab39635be860a29063fe7b0b1c0f0f77f7316a76a66ac",
+                      "size":  55702
                   },
                   {
                       "path":  "mods/tunneling-26.3.jar",

@@ -26,9 +26,9 @@
     {
       "path": "mods/aggro-dinamico-26.3.jar",
       "id": "aggro_dinamico",
-      "version": "2.1.1+26.3",
-      "sha256": "442b4f118d75be5cfecb3a3bafca736805bce4efdb4189732f3994917309043c",
-      "size": 49385
+      "version": "2.2.1+26.3",
+      "sha256": "c65a04adfad139e582d3fe49b43790c878a7fefa04edd96ec962e6d0d06db1a0",
+      "size": 49505
     },
     {
       "path": "mods/alcance-gatos-26.3.jar",
@@ -96,9 +96,9 @@
     {
       "path": "mods/armas-elementales-26.3.jar",
       "id": "armas_elementales",
-      "version": "1.1.1+26.3",
-      "sha256": "7e072d61be92559f8a89942765bc4ac93959894d3d1bc4c5db01dc147e6ac25b",
-      "size": 17059
+      "version": "1.2.0+26.3",
+      "sha256": "aae31d5835fa6e85f53ede980e6c04e29a1079632254ae5749b892cf41198486",
+      "size": 34764
     },
     {
       "path": "mods/arsenal-armaduras-26.3.jar",
@@ -642,9 +642,9 @@
     {
       "path": "mods/jeg-mejoras-26.3.jar",
       "id": "jeg_mejoras",
-      "version": "1.5.0+26.3",
-      "sha256": "12becd3ba57a056119b7cd4d72a4fa6c5cf3b0b0e394297aacd02e237b3b78a7",
-      "size": 879908
+      "version": "1.6.0+26.3",
+      "sha256": "ead24889b6b150a6bdecf1e6a98eb78ff4a65ed55fef2cc2fb3170b2073b6cff",
+      "size": 888365
     },
     {
       "path": "mods/jegn-1.8.4+fabric26.3.jar",
@@ -1356,9 +1356,9 @@
     {
       "path": "mods/trinkets-slots-fix-26.3.jar",
       "id": "trinkets_slots_fix",
-      "version": "1.4.2+26.3",
-      "sha256": "5b0632b34b3f9b1aed20383f202c37debedbcd33d708141f8ddc84d1461414b3",
-      "size": 53131
+      "version": "1.4.3+26.3",
+      "sha256": "ea17d74320dd8c4ffe4ab39635be860a29063fe7b0b1c0f0f77f7316a76a66ac",
+      "size": 55702
     },
     {
       "path": "mods/tunneling-26.3.jar",
