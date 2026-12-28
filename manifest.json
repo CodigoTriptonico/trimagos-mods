@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-27T17:53:16",
+    "version":  "2026-12-27T18:06:20",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
     "fileCount":  201,
@@ -441,8 +441,8 @@
                   },
                   {
                       "path":  "mods/jeg-mejoras-26.3.jar",
-                      "sha256":  "ead24889b6b150a6bdecf1e6a98eb78ff4a65ed55fef2cc2fb3170b2073b6cff",
-                      "size":  888365
+                      "sha256":  "1da8faf3f02ec11b25bc30bec01fa56aa73a4e4579fd5d345785255a2ce7bbab",
+                      "size":  888467
                   },
                   {
                       "path":  "mods/jegn-1.8.4+fabric26.3.jar",
@@ -576,8 +576,8 @@
                   },
                   {
                       "path":  "mods/mochila-hud-26.3.jar",
-                      "sha256":  "e1b6041cd63ffbbdbdf77759dd78aa0833d4ae3f6138d2fb8f3e9158730aaf48",
-                      "size":  15294
+                      "sha256":  "ac7f37d54827fdf3feddffc1058ad148fbdd2d8d19b42402ffc759dbcb0f7876",
+                      "size":  15433
                   },
                   {
                       "path":  "mods/modmenu-21.0.0.jar",
