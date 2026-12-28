@@ -33,6 +33,7 @@ Add-Text Verify 'Verificando archivos…' 'Verifying files…'
 Add-Text Compare 'Comparando archivos en {0}…' 'Comparing files in {0}…'
 Add-Text Verified 'Archivos verificados: {0}' 'Files verified: {0}'
 Add-Text Changes 'Hay una actualización disponible' 'An update is available'
+Add-Text Languages 'Activar traducciones de Trimagos' 'Enable Trimagos translations'
 Add-Text Counts 'Archivos por descargar: {0} · Mods por quitar: {1}' 'Files to download: {0} · Mods to remove: {1}'
 Add-Text Warning 'Confirma que este perfil usa Minecraft 26.3 con Fabric.' 'Make sure this profile uses Minecraft 26.3 with Fabric.'
 Add-Text Update 'Actualizar' 'Update'
@@ -465,7 +466,7 @@ function Start-Sync([bool]$Apply) {
             foreach ($entry in $manifest.files) {
                 $relPath = $entry.path
                 $phase = "$($t.Verify) $relPath"
-                if ($relPath -notmatch '^(mods/[^/]+\.jar|config/.+)$' -or $relPath -match '(\.\.|[\\:])' -or $entry.sha256 -notmatch '^[0-9a-f]{64}$') { throw $t.Invalid }
+                if ($relPath -notmatch '^(mods/[^/]+\.jar|config/.+|resourcepacks/Trimagos-Idiomas\.zip)$' -or $relPath -match '(\.\.|[\\:])' -or $entry.sha256 -notmatch '^[0-9a-f]{64}$') { throw $t.Invalid }
                 $expectedPaths[$relPath.ToLowerInvariant()] = $true
                 $localPath = Join-Path $ProfileDir ($relPath.Replace('/', '\'))
                 $needsDownload = $true
@@ -479,6 +480,50 @@ function Start-Sync([bool]$Apply) {
                 $checked++
                 if (!$State.Apply) { $State.Percent = [int](100 * $checked / $manifest.fileCount) }
             }
+            function Sync-TrimagosLanguagePack([string]$Root, [bool]$Apply) {
+                $path = Join-Path $Root 'options.txt'
+                $utf = [Text.UTF8Encoding]::new($false,$true)
+                $exists = [IO.File]::Exists($path)
+                $raw = if ($exists) { [IO.File]::ReadAllText($path,$utf) } else { '' }
+                $id = 'file/Trimagos-Idiomas.zip'
+                $old = 'file/Modsitos - Espa' + [char]241 + 'ol - Iris y encantamientos.zip'
+                $updated = $raw
+                foreach ($field in 'resourcePacks','incompatibleResourcePacks') {
+                    $line = [regex]::Match($updated,"(?m)^" + $field + ':([^\r\n]*)')
+                    if (!$line.Success -and $field -eq 'incompatibleResourcePacks') {continue}
+                    $items = @()
+                    if ($line.Success) {
+                        $json = $line.Groups[1].Value.Trim()
+                        if (!$json.StartsWith('[') -or !$json.EndsWith(']')) {throw "options.txt / $field"}
+                        $items = @(ConvertFrom-Json -InputObject $json -ErrorAction Stop | ForEach-Object { $_ } | Where-Object { $null -ne $_ })
+                    }
+                    $kept = @($items | Where-Object { $_ -cne $id -and $_ -cne $old })
+                    if ($field -eq 'resourcePacks') {
+                        if ($items -ccontains $id -and $items.Count -eq ($kept.Count+1)) {continue}
+                        $kept += $id
+                    } elseif ($items.Count -eq $kept.Count) {continue}
+                    $replacement = $field + ':' + (ConvertTo-Json -InputObject $kept -Compress)
+                    if ($line.Success) {
+                        $updated = $updated.Remove($line.Index,$line.Length).Insert($line.Index,$replacement)
+                    } else {
+                        if ($updated.Length -and !$updated.EndsWith("`n")) { $updated += "`r`n" }
+                        $updated += $replacement + "`r`n"
+                    }
+                }
+                if ($updated -ceq $raw) {return $false}
+                if ($Apply) {
+                    $tmp = $path + '.' + [guid]::NewGuid().ToString('N')
+                    try {
+                        [IO.File]::WriteAllText($tmp,$updated,$utf)
+                        if ($exists) {
+                            if ([IO.File]::ReadAllText($path,$utf) -cne $raw) {throw "options.txt changed"}
+                            [IO.File]::Replace($tmp,$path,($path+'.trimagos.bak'))
+                        } else { [IO.File]::Move($tmp,$path) }
+                    } finally { if ([IO.File]::Exists($tmp)) {[IO.File]::Delete($tmp)} }
+                }
+                return $true
+            }
+            $activatePack = ($manifest.files.path -contains 'resourcepacks/Trimagos-Idiomas.zip') -and (Sync-TrimagosLanguagePack $ProfileDir $false)
             $obsolete = @()
             if (Test-Path -LiteralPath $ModsDir) {
                 Get-ChildItem -LiteralPath $ModsDir -File -Filter *.jar | ForEach-Object {
@@ -490,10 +535,11 @@ function Start-Sync([bool]$Apply) {
             }
 
             if (!$State.Apply) {
-                if ($toDownload.Count -or $obsolete.Count) {
+                if ($toDownload.Count -or $obsolete.Count -or $activatePack) {
                     $State.Pending = $true
                     $State.Title = $t.Changes
                     $State.Detail = $t.Counts -f $toDownload.Count, $obsolete.Count
+                    if ($activatePack) { $State.Detail += "`n" + $t.Languages }
                     if ($State.Unconfirmed) { $State.Detail += "`n" + $t.Warning }
                     $State.Logs.Enqueue($State.Detail)
                     foreach ($file in $obsolete) { $State.Logs.Enqueue("- " + $file.Name) }
@@ -600,6 +646,12 @@ function Start-Sync([bool]$Apply) {
                 $phase = "$($t.Verify) $($entry.path)"
                 $filePath = Join-Path $ProfileDir $entry.path
                 if ((Get-PackHash $filePath) -ne $entry.sha256) { throw $t.Incomplete }
+            }
+            if ($activatePack) {
+                $phase = $t.Languages
+                [void](Sync-TrimagosLanguagePack $ProfileDir $true)
+                if (Sync-TrimagosLanguagePack $ProfileDir $false) {throw $t.Incomplete}
+                $State.Logs.Enqueue($phase)
             }
             $State.Logs.Enqueue(($t.Verified -f $checked))
             $State.Success = $true
