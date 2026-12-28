@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-27T18:06:20",
+    "version":  "2026-12-27T18:22:11",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
     "fileCount":  201,
@@ -441,8 +441,8 @@
                   },
                   {
                       "path":  "mods/jeg-mejoras-26.3.jar",
-                      "sha256":  "1da8faf3f02ec11b25bc30bec01fa56aa73a4e4579fd5d345785255a2ce7bbab",
-                      "size":  888467
+                      "sha256":  "0cf9427dd5ebacde77554fe2e874cd65191f11c7b1043446b95ca1c91d329932",
+                      "size":  887742
                   },
                   {
                       "path":  "mods/jegn-1.8.4+fabric26.3.jar",
@@ -836,8 +836,8 @@
                   },
                   {
                       "path":  "mods/toms-categorias-26.3.jar",
-                      "sha256":  "a14bfe7126b46c72941d9ae7d6ba314d8960de197803d0ffca9a6522e46d49d1",
-                      "size":  69031
+                      "sha256":  "4cf772b3f4b65eb52de980accba61fc11f1084983c924bafe08b3df43f261c83",
+                      "size":  69821
                   },
                   {
                       "path":  "mods/toms-wireless-star-26.3.jar",
