@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-27T17:46:10",
+    "version":  "2026-12-27T17:53:16",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
     "fileCount":  201,
@@ -576,8 +576,8 @@
                   },
                   {
                       "path":  "mods/mochila-hud-26.3.jar",
-                      "sha256":  "4e76f2afaa5b21c2c8fdae73f64c5319cd18ea092fd213703af63d8ac03b2903",
-                      "size":  15118
+                      "sha256":  "e1b6041cd63ffbbdbdf77759dd78aa0833d4ae3f6138d2fb8f3e9158730aaf48",
+                      "size":  15294
                   },
                   {
                       "path":  "mods/modmenu-21.0.0.jar",
@@ -836,8 +836,8 @@
                   },
                   {
                       "path":  "mods/toms-categorias-26.3.jar",
-                      "sha256":  "8787e20ec5fa96f9c595e5c15de4204cc67db9d097213fc21e2f0a583f9518ed",
-                      "size":  64074
+                      "sha256":  "a14bfe7126b46c72941d9ae7d6ba314d8960de197803d0ffca9a6522e46d49d1",
+                      "size":  69031
                   },
                   {
                       "path":  "mods/toms-wireless-star-26.3.jar",
