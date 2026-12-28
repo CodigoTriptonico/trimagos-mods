@@ -1,8 +1,8 @@
 {
-  "version": "2026-12-27T22:36:06",
+  "version": "2026-12-27T22:46:21",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
-  "fileCount": 203,
+  "fileCount": 204,
   "files": [
     {
       "path": "mods/a-little-furniture-mod-1.11.1.jar",
@@ -378,6 +378,11 @@
       "path": "mods/iceandfire-fabric-2.1.13-beta.14-26.3.jar",
       "sha256": "9ae2dd83a8f06c19106167234bebcfedbcb43d14c181b66767b319f99fdb534e",
       "size": 22291336
+    },
+    {
+      "path": "mods/imanes-iconos-26.3.jar",
+      "sha256": "73bb6e3cf1c9a49d44a79db86997ed85ee3beaf0518bb1fb37d47574546b75c7",
+      "size": 3727
     },
     {
       "path": "mods/ImmediatelyFast-Fabric-1.17.1+26.3.jar",
