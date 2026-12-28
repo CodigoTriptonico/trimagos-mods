@@ -96,9 +96,9 @@
     {
       "path": "mods/armas-elementales-26.3.jar",
       "id": "armas_elementales",
-      "version": "1.2.0+26.3",
-      "sha256": "aae31d5835fa6e85f53ede980e6c04e29a1079632254ae5749b892cf41198486",
-      "size": 34764
+      "version": "1.2.1+26.3",
+      "sha256": "887ac4140ea269eae37b512ec30d0e1085066e4d72eadc7e8a22aedda3c60d03",
+      "size": 37721
     },
     {
       "path": "mods/arsenal-armaduras-26.3.jar",
@@ -306,9 +306,9 @@
     {
       "path": "mods/dificultad-centro-26.3.jar",
       "id": "dificultad_centro",
-      "version": "1.1.5+26.3",
-      "sha256": "b1a50284fc6d145e52f67b8279867e59451d3c2a060be7a043c0fc236599051d",
-      "size": 236443
+      "version": "1.1.8+26.3",
+      "sha256": "ee6c83ca9aaa8e536ff3578c2b37dde3cb57b10c653fc7c6bceb3ba95da4e64b",
+      "size": 246754
     },
     {
       "path": "mods/down-but-not-out-0.5.2+26.3.jar",
@@ -635,9 +635,9 @@
     {
       "path": "mods/jefes-progresivos-26.3.jar",
       "id": "jefes_progresivos",
-      "version": "1.1.0",
-      "sha256": "a10fd139b79b4e7eb139514f88a66294cfc1c3f88117a60613ac0a4784b230c1",
-      "size": 13098
+      "version": "1.1.1",
+      "sha256": "f8aa455565ec0bed8c9eb51e544b7346be964c262d451435869eef0c547e72b3",
+      "size": 13062
     },
     {
       "path": "mods/jeg-mejoras-26.3.jar",

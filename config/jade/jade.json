@@ -107,6 +107,9 @@
     "progreso_relleno": {
       "curing_progress": true
     },
+    "inspector_tuberias": {
+      "pipe_info": true
+    },
     "jade_access": {
       "npc_description": true,
       "held_item": true,

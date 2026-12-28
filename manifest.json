@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-27T19:38:28",
+    "version":  "2026-12-27T22:03:20",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
     "fileCount":  202,
@@ -76,8 +76,8 @@
                   },
                   {
                       "path":  "mods/armas-elementales-26.3.jar",
-                      "sha256":  "aae31d5835fa6e85f53ede980e6c04e29a1079632254ae5749b892cf41198486",
-                      "size":  34764
+                      "sha256":  "887ac4140ea269eae37b512ec30d0e1085066e4d72eadc7e8a22aedda3c60d03",
+                      "size":  37721
                   },
                   {
                       "path":  "mods/arsenal-armaduras-26.3.jar",
@@ -971,8 +971,8 @@
                   },
                   {
                       "path":  "config/jade/jade.json",
-                      "sha256":  "e362dbcb5fb85b85e3282738fc766b6e343890919f3915a4a9be98d11c75fb4a",
-                      "size":  4196
+                      "sha256":  "8035f121cf122233e8d76258a037ff77fc9abd3b3335d7af19078001fdbdca2f",
+                      "size":  4255
                   },
                   {
                       "path":  "config/litematica.json",
