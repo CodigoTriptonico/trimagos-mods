@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-27T17:43:07",
+    "version":  "2026-12-27T17:46:10",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
     "fileCount":  201,
@@ -971,8 +971,8 @@
                   },
                   {
                       "path":  "config/litematica.json",
-                      "sha256":  "ef299aeebdbd8e3836d315308dfab867c3b36c3939bbcc52f5ff6c824af5fa74",
-                      "size":  14048
+                      "sha256":  "f02cda3bb982f44a7f6fa4b8b654bd75dad371aa07ec8c99d833cb8526983768",
+                      "size":  33442
                   },
                   {
                       "path":  "config/subtle_effects/blocks.toml",
