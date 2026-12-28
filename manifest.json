@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-27T16:41:48",
+    "version":  "2026-12-27T16:45:43",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
     "fileCount":  200,
@@ -841,8 +841,8 @@
                   },
                   {
                       "path":  "mods/toms-wireless-star-26.3.jar",
-                      "sha256":  "5d02eeae0bede481a6bf8473c25fd99b45855cd5987e3bc0915fecd68e8e1eb7",
-                      "size":  17514
+                      "sha256":  "4f05ea11edcc2a44df2efdff10679a537dd597ffc2ade5bdfea064b185b956ff",
+                      "size":  23930
                   },
                   {
                       "path":  "mods/tonicore.jar",
