@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-27T16:38:56",
+    "version":  "2026-12-27T16:41:48",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
     "fileCount":  200,
@@ -76,8 +76,8 @@
                   },
                   {
                       "path":  "mods/armas-elementales-26.3.jar",
-                      "sha256":  "b3539ea59cddc8e9935830ddac2dad79c18c566d230a0e4e501fd3556d908f2d",
-                      "size":  15752
+                      "sha256":  "7e072d61be92559f8a89942765bc4ac93959894d3d1bc4c5db01dc147e6ac25b",
+                      "size":  17059
                   },
                   {
                       "path":  "mods/arsenal-armaduras-26.3.jar",
@@ -466,8 +466,8 @@
                   },
                   {
                       "path":  "mods/jei-favoritos-servidor-26.3.jar",
-                      "sha256":  "3f469390ba817763e6677ed543f774102b35f92fd3e923c6787fd36a3f14227b",
-                      "size":  90499
+                      "sha256":  "89e5a1a2df0a8eb6d70f541494d8537ae1147ba365c4c263324d607d9ca278c4",
+                      "size":  90538
                   },
                   {
                       "path":  "mods/jukeboxgroove-1.0.0.jar",
@@ -841,8 +841,8 @@
                   },
                   {
                       "path":  "mods/toms-wireless-star-26.3.jar",
-                      "sha256":  "1674dc7a3fd8ef4156ae3b2549ccbc738b8f07b111d0491ddb59ccc5e9b1fa8d",
-                      "size":  16924
+                      "sha256":  "5d02eeae0bede481a6bf8473c25fd99b45855cd5987e3bc0915fecd68e8e1eb7",
+                      "size":  17514
                   },
                   {
                       "path":  "mods/tonicore.jar",
