@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-27T15:42:47",
+    "version":  "2026-12-27T16:06:05",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
     "fileCount":  198,
@@ -881,8 +881,8 @@
                   },
                   {
                       "path":  "mods/tunneling-26.3.jar",
-                      "sha256":  "3f392521ce08d9d12670cb5fa4bd2ef79c2d6ee41be2bac868271ba4572f130d",
-                      "size":  28578
+                      "sha256":  "1287afcd35f02a3ac3f0d9106958b1bb576ce1e0cc44b52138cecddb20ea54f6",
+                      "size":  30064
                   },
                   {
                       "path":  "mods/unified-xaero-worldmap-2.2.0-26.3-fabric.jar",
