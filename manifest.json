@@ -1,8 +1,8 @@
 {
-    "version":  "2026-12-27T18:42:06",
+    "version":  "2026-12-27T18:53:42",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
-    "fileCount":  201,
+    "fileCount":  202,
     "files":  [
                   {
                       "path":  "mods/absorption-hopper-fit-26.3.jar",
@@ -383,6 +383,11 @@
                       "path":  "mods/immersive_aircraft-fabric-1.4.12+26.3-unofficial.jar",
                       "sha256":  "eba2978623d665b8d33ebdb0f206e1b924214c67bc66afc60ca14c6f60cc5305",
                       "size":  2465151
+                  },
+                  {
+                      "path":  "mods/inspector-tuberias-26.3.jar",
+                      "sha256":  "c8fb7a96809eb4ef88085e6bdd623910e9d98b585e61f6cc814119ad5218a5d7",
+                      "size":  24480
                   },
                   {
                       "path":  "mods/inventory-plus-3.1.0+26.3.jar",
