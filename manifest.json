@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-27T16:06:05",
+    "version":  "2026-12-27T16:09:05",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
     "fileCount":  198,
@@ -851,8 +851,8 @@
                   },
                   {
                       "path":  "mods/torretas-control-26.3.jar",
-                      "sha256":  "6ee06a370eb435e29db3451f7b7c74aa185cec2cff53477f465b3cbef2389238",
-                      "size":  44304
+                      "sha256":  "929c87546aa26bca8212e8cfc093bf5bbe76f93f59b4e8637602b8a0402faa1e",
+                      "size":  44462
                   },
                   {
                       "path":  "mods/tradeoffer-0.1.7.jar",
