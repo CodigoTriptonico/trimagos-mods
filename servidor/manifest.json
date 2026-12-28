@@ -1356,9 +1356,9 @@
     {
       "path": "mods/trinkets-slots-fix-26.3.jar",
       "id": "trinkets_slots_fix",
-      "version": "1.4.1+26.3",
-      "sha256": "8bc131004113850c4907324bacb2391c35f509d20f6f6496f97c13ece60b8ec3",
-      "size": 50745
+      "version": "1.4.2+26.3",
+      "sha256": "5b0632b34b3f9b1aed20383f202c37debedbcd33d708141f8ddc84d1461414b3",
+      "size": 53131
     },
     {
       "path": "mods/tunneling-26.3.jar",
