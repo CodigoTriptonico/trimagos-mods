@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-27T16:38:07",
+    "version":  "2026-12-27T16:38:56",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
     "fileCount":  200,
@@ -76,8 +76,8 @@
                   },
                   {
                       "path":  "mods/armas-elementales-26.3.jar",
-                      "sha256":  "eb38109187f773916f0cdda6e977e787703ec110467ad738feab3f9ea140af65",
-                      "size":  14183
+                      "sha256":  "b3539ea59cddc8e9935830ddac2dad79c18c566d230a0e4e501fd3556d908f2d",
+                      "size":  15752
                   },
                   {
                       "path":  "mods/arsenal-armaduras-26.3.jar",
