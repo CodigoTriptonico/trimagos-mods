@@ -1,8 +1,8 @@
 {
-  "version": "2026-12-27T22:33:37",
+  "version": "2026-12-27T22:36:06",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
-  "fileCount": 202,
+  "fileCount": 203,
   "files": [
     {
       "path": "mods/a-little-furniture-mod-1.11.1.jar",
@@ -188,6 +188,11 @@
       "path": "mods/create-fly-26.3-6.0.9-2.jar",
       "sha256": "016b7a33a634b1964460d30c81f57aab9b4beae78673f1729f653cee3673e09e",
       "size": 21541589
+    },
+    {
+      "path": "mods/create-limite-26.3.jar",
+      "sha256": "ef559778a92b64f523446834f0e8e14ac09b20825e038f9e0dffd3116dba45f9",
+      "size": 8320
     },
     {
       "path": "mods/cuadros-gatos-26.3.jar",
