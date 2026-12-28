@@ -1,8 +1,8 @@
 {
-    "version":  "2026-12-27T16:33:50",
+    "version":  "2026-12-27T16:38:07",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
-    "fileCount":  199,
+    "fileCount":  200,
     "files":  [
                   {
                       "path":  "mods/absorption-hopper-fit-26.3.jar",
@@ -73,6 +73,11 @@
                       "path":  "mods/armadura-mutante-26.3.jar",
                       "sha256":  "dfcf9f10e983a745578989bc1f9c175d20d0530a99b765c560bcd5503a8365aa",
                       "size":  8395
+                  },
+                  {
+                      "path":  "mods/armas-elementales-26.3.jar",
+                      "sha256":  "eb38109187f773916f0cdda6e977e787703ec110467ad738feab3f9ea140af65",
+                      "size":  14183
                   },
                   {
                       "path":  "mods/arsenal-armaduras-26.3.jar",
