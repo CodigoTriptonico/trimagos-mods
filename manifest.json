@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-27T16:50:25",
+  "version": "2026-12-27T16:54:58",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
   "fileCount": 200,
@@ -876,8 +876,8 @@
     },
     {
       "path": "mods/trimagos-dragon-visible-26.3.jar",
-      "sha256": "87b0f6c6f5509889c98857af78dfec3117b2137088e2e3d4907a430a0d3940d0",
-      "size": 6627
+      "sha256": "798dcef2cf6bfb6c3b8b44dc34653c7fa34cf64dc95e2b853ccfd1ca639982b5",
+      "size": 6959
     },
     {
       "path": "mods/trinkets-4.2.1+26.3.jar",
