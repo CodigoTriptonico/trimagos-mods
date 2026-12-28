@@ -1,8 +1,8 @@
 {
-    "version":  "2026-12-27T16:16:33",
+    "version":  "2026-12-27T16:26:32",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
-    "fileCount":  198,
+    "fileCount":  199,
     "files":  [
                   {
                       "path":  "mods/absorption-hopper-fit-26.3.jar",
@@ -261,8 +261,8 @@
                   },
                   {
                       "path":  "mods/escudo-energia-26.3.jar",
-                      "sha256":  "7f0b4530eee08aaf587fe592b1b7e33ac4f7ec6699953c7917c673e77ac00394",
-                      "size":  29494
+                      "sha256":  "327dffff48d7799a8e3d72c13f49ee0e4f95c03245ca4543153b114452361a90",
+                      "size":  30702
                   },
                   {
                       "path":  "mods/exploradores-26.3.jar",
@@ -341,8 +341,8 @@
                   },
                   {
                       "path":  "mods/guia-controles-26.3.jar",
-                      "sha256":  "4e8669628fc937d5bfdc7e6691ce209ddd4f7e05e7c039afc60cac9a366e0694",
-                      "size":  135252
+                      "sha256":  "83a971935e92dcb4bfc6fc48e59eb0005ac43678fdb595577b7d6fd8224841c2",
+                      "size":  149478
                   },
                   {
                       "path":  "mods/hangglider-elytra-slot-26.3.jar",
@@ -461,8 +461,8 @@
                   },
                   {
                       "path":  "mods/jei-favoritos-servidor-26.3.jar",
-                      "sha256":  "41be643552b87ab0dc30dd008573966201782935a44a086f1d1b5469e2ac99c4",
-                      "size":  85521
+                      "sha256":  "fdc1731c5f9248ce21066d6d5b109036adb9ae5a1b4e38432662ba80e2510dc2",
+                      "size":  86108
                   },
                   {
                       "path":  "mods/jukeboxgroove-1.0.0.jar",
@@ -558,6 +558,11 @@
                       "path":  "mods/mezz_config-26.3-fabric-0.6.9.jar",
                       "sha256":  "d17c4c6a6ff000a95ea1064fe2220c9afef9ddde907ae31bfa10ea6429b4a6ff",
                       "size":  388658
+                  },
+                  {
+                      "path":  "mods/mini-zoologico-26.3.jar",
+                      "sha256":  "9e2645f1b94b59d08c6a70f2066561e609d255c23ed22e4d1dc82869d39926e0",
+                      "size":  38631
                   },
                   {
                       "path":  "mods/mobfarmingsupplies-26.3.0.7-fabric.jar",
