@@ -327,9 +327,9 @@
     {
       "path": "mods/dragones-multipasajero-26.3.jar",
       "id": "dragones_multipasajero",
-      "version": "1.1.0+26.3",
-      "sha256": "e2f8807bd5cfe26da969eb070c3fe239800dd7452f24be682fd70aefe8e0d7eb",
-      "size": 15722
+      "version": "1.2.0+26.3",
+      "sha256": "1ca52eefb62b2448e08070caf2a9402edb8f6a37122d4c5529824ca4cc00e6af",
+      "size": 25220
     },
     {
       "path": "mods/dragones-progresivos-26.3.jar",

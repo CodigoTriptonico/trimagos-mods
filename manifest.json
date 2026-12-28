@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-27T17:05:02",
+  "version": "2026-12-27T17:09:20",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
   "fileCount": 201,
@@ -206,8 +206,8 @@
     },
     {
       "path": "mods/dragones-multipasajero-26.3.jar",
-      "sha256": "e2f8807bd5cfe26da969eb070c3fe239800dd7452f24be682fd70aefe8e0d7eb",
-      "size": 15722
+      "sha256": "1ca52eefb62b2448e08070caf2a9402edb8f6a37122d4c5529824ca4cc00e6af",
+      "size": 25220
     },
     {
       "path": "mods/easy_mob_farm-fabric-26.3-11.0.0.jar",
@@ -876,8 +876,8 @@
     },
     {
       "path": "mods/trimagos-dragon-visible-26.3.jar",
-      "sha256": "798dcef2cf6bfb6c3b8b44dc34653c7fa34cf64dc95e2b853ccfd1ca639982b5",
-      "size": 6959
+      "sha256": "5bf6de542ab4472927df39e87bda46033cbd18fa0d9a16bad20adc363433e902",
+      "size": 4076
     },
     {
       "path": "mods/trinkets-4.2.1+26.3.jar",
