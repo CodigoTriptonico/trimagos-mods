@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-27T16:29:27",
+    "version":  "2026-12-27T16:33:50",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
     "fileCount":  199,
@@ -461,8 +461,8 @@
                   },
                   {
                       "path":  "mods/jei-favoritos-servidor-26.3.jar",
-                      "sha256":  "538083cb095c2e4f153dc06f64fea87115802b414b840dbca4c1b843b3ebe7c1",
-                      "size":  85985
+                      "sha256":  "3f469390ba817763e6677ed543f774102b35f92fd3e923c6787fd36a3f14227b",
+                      "size":  90499
                   },
                   {
                       "path":  "mods/jukeboxgroove-1.0.0.jar",
