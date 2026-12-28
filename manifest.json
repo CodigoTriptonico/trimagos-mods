@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-27T19:06:53",
+    "version":  "2026-12-27T19:34:38",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
     "fileCount":  202,
@@ -861,8 +861,8 @@
                   },
                   {
                       "path":  "mods/tooltips-limpios-26.3.jar",
-                      "sha256":  "f1797b2b6b0294113ea4ac39ee5fd14dd8286ad6940f6bbabfeedf2d8289a5ee",
-                      "size":  16788
+                      "sha256":  "f6c853b1787186dec98fb1c06b132bedbf56cb982670af2a20543259c14f48ac",
+                      "size":  21389
                   },
                   {
                       "path":  "mods/torretas-control-26.3.jar",
