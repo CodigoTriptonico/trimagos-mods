@@ -271,9 +271,9 @@
     {
       "path": "mods/create-belt-fix-26.3.jar",
       "id": "create_belt_fix",
-      "version": "1.0.0",
-      "sha256": "c5711a608b56e849385aec919783798b7b22e1c5a581de9bee2d966eda4b359d",
-      "size": 5628
+      "version": "1.1.0+26.3",
+      "sha256": "2cb513f198485d8c3ccc02df7b2716c0f8cbb163b946986b4a57ecd795ded102",
+      "size": 12010
     },
     {
       "path": "mods/create-fly-26.3-6.0.9-2-server.jar",
