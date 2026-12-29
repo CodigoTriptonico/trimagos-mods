@@ -1,6 +1,6 @@
 {
   "minecraft": "26.3",
-  "fileCount": 209,
+  "fileCount": 210,
   "files": [
     {
       "path": "mods/a-little-furniture-mod-1.11.1.jar",
@@ -932,6 +932,13 @@
       "version": "2.0.0",
       "sha256": "277b70fec2666e0fc76f238e9db6cef4e5846aeccf912f2e4e281964eeffa201",
       "size": 17496
+    },
+    {
+      "path": "mods/phonon-fabric-26.3-0.4.0+mc26.3.jar",
+      "id": "phonon",
+      "version": "0.4.0+mc26.3",
+      "sha256": "1f1578671ad25781d237126a213b8d16b8fd52fe1e09780eebd9e44971b968cd",
+      "size": 464994
     },
     {
       "path": "mods/photoalbum-1.6.0.jar",
