@@ -1,8 +1,8 @@
 {
-  "version": "2026-12-29T14:02:00",
+  "version": "2026-12-29T15:28:30",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
-  "fileCount": 209,
+  "fileCount": 208,
   "files": [
     {
       "path": "mods/a-little-furniture-mod-1.11.1.jar",
@@ -195,24 +195,19 @@
       "size": 3315
     },
     {
-      "path": "mods/Create-Fly-Blaze-Goggles-1.0.0.jar",
-      "sha256": "6d8c25c619f4993a021c077fce6e4eee504a30c9ba48a30493e35abc9783127a",
-      "size": 10821
-    },
-    {
-      "path": "mods/Create-Fly-Crusher-Clearance-2.0.0.jar",
-      "sha256": "679b341d821dc50f0d5e505265103a0758726c05b14255a137a850dbd22cacb1",
-      "size": 6947
-    },
-    {
       "path": "mods/create-fly-26.3-6.0.9-2.jar",
       "sha256": "016b7a33a634b1964460d30c81f57aab9b4beae78673f1729f653cee3673e09e",
       "size": 21541589
     },
     {
+      "path": "mods/Create-Fly-Blaze-Goggles-1.0.0.jar",
+      "sha256": "6d8c25c619f4993a021c077fce6e4eee504a30c9ba48a30493e35abc9783127a",
+      "size": 10821
+    },
+    {
       "path": "mods/create-limite-26.3.jar",
-      "sha256": "16e6bb9b6dcfb8b1522a37bcaec3941ab227550f05abb5c834b646c5d8407944",
-      "size": 23112
+      "sha256": "e8bbbbd72c562a2f93b27c25f4ab15ae2987bd6c058a6e5c0345c1159bbf4276",
+      "size": 27038
     },
     {
       "path": "mods/cuadros-gatos-26.3.jar",
