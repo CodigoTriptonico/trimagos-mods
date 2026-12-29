@@ -61,9 +61,9 @@
     {
       "path": "mods/amphithere-fix-26.3.jar",
       "id": "amphithere_fix",
-      "version": "1.0.0+26.3",
-      "sha256": "529314b009484f30e005861b1d47870f9f80dfd4df9b3e4559591a2c6a7fbe44",
-      "size": 6018
+      "version": "1.0.1+26.3",
+      "sha256": "6682d138923ce44124fa5ede20fa8afadc29f8b3418c61eb9175eec79437bc75",
+      "size": 6368
     },
     {
       "path": "mods/anillos-trimagos-26.3.jar",
