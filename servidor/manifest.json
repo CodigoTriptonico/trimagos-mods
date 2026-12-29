@@ -110,9 +110,9 @@
     {
       "path": "mods/arsenal-armaduras-26.3.jar",
       "id": "arsenal_armaduras",
-      "version": "1.0.0+26.3",
-      "sha256": "3fff8aeb72871c795ce4841e361c427ca5f1e1e729b1706632b328776794b383",
-      "size": 101603
+      "version": "1.1.0+26.3",
+      "sha256": "582197828e568d10a73af11e9123fdd396da9822b06fae2113102fbd6ee3fc15",
+      "size": 114674
     },
     {
       "path": "mods/belt-stacks-compat-26.3.jar",
@@ -313,9 +313,9 @@
     {
       "path": "mods/dificultad-centro-26.3.jar",
       "id": "dificultad_centro",
-      "version": "1.1.8+26.3",
-      "sha256": "ee6c83ca9aaa8e536ff3578c2b37dde3cb57b10c653fc7c6bceb3ba95da4e64b",
-      "size": 246754
+      "version": "1.1.9+26.3",
+      "sha256": "89f1bd4eca41e16ca4f815fc33740e20e2fd9bb9f922a14e5932ae919e6b612e",
+      "size": 256417
     },
     {
       "path": "mods/down-but-not-out-0.5.2+26.3.jar",

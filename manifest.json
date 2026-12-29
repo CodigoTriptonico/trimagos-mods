@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-28T22:11:45",
+  "version": "2026-12-28T22:24:36",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
   "fileCount": 206,
@@ -86,8 +86,8 @@
     },
     {
       "path": "mods/arsenal-armaduras-26.3.jar",
-      "sha256": "3fff8aeb72871c795ce4841e361c427ca5f1e1e729b1706632b328776794b383",
-      "size": 101603
+      "sha256": "582197828e568d10a73af11e9123fdd396da9822b06fae2113102fbd6ee3fc15",
+      "size": 114674
     },
     {
       "path": "mods/autotorchset-fabric-26.3-1.1.1.jar",
@@ -161,8 +161,8 @@
     },
     {
       "path": "mods/clic-mapa-26.3.jar",
-      "sha256": "94c621c9bb713497d21868c28154f85b3b113b24b2e77326ed3f9f0a465400ac",
-      "size": 3510
+      "sha256": "543af09ea43ac834224a5ed2941cc36a388ff78d7e42a9ae497542a3334836a7",
+      "size": 12085
     },
     {
       "path": "mods/cloth-config-fabric-26.3.159.jar",
