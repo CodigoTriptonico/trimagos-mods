@@ -1,8 +1,8 @@
 {
-  "version": "2026-12-28T23:33:18",
+  "version": "2026-12-28T23:59:27",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
-  "fileCount": 206,
+  "fileCount": 207,
   "files": [
     {
       "path": "mods/a-little-furniture-mod-1.11.1.jar",
@@ -143,6 +143,11 @@
       "path": "mods/camerapture-cuadro-fix-26.3.jar",
       "sha256": "01215fd1a456ff504cb1a2584ec599b45c0aa089cc89a8ec39c1bd6fddf0b0e5",
       "size": 10358
+    },
+    {
+      "path": "mods/carry-lanzar-26.3.jar",
+      "sha256": "0eb423dc2e3afc80ff9ea6f15518a378977f9e765830457f0e8856f145fa6b4a",
+      "size": 11947
     },
     {
       "path": "mods/carryon-fabric-26.3-2.12.0.jar",
