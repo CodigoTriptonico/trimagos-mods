@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-29T13:58:00",
+  "version": "2026-12-29T14:02:00",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
   "fileCount": 209,
@@ -196,8 +196,8 @@
     },
     {
       "path": "mods/Create-Fly-Blaze-Goggles-1.0.0.jar",
-      "sha256": "0a051114b5dda160e72f39f4f1a7118fabbb1afa1ae8a012ab9521f37fc66287",
-      "size": 10673
+      "sha256": "6d8c25c619f4993a021c077fce6e4eee504a30c9ba48a30493e35abc9783127a",
+      "size": 10821
     },
     {
       "path": "mods/Create-Fly-Crusher-Clearance-2.0.0.jar",
