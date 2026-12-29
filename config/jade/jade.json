@@ -134,6 +134,9 @@
       "present": true,
       "tank": true
     },
+    "create_limite": {
+      "meter": true
+    },
     "jade": {
       "coordinates.rel": false,
       "mod_name.translated": true,

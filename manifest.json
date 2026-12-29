@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-28T22:24:36",
+  "version": "2026-12-28T22:59:11",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
   "fileCount": 206,
@@ -481,8 +481,8 @@
     },
     {
       "path": "mods/jei-catalogo-26.3.jar",
-      "sha256": "06e96e72f004ac07c23ded15abd4df74480748b4bff166e41b33c473c20aab4c",
-      "size": 40691
+      "sha256": "72867669d15e52c046df0b53e59c90d6c56a52a9a705b57b577d65de7c489f65",
+      "size": 43987
     },
     {
       "path": "mods/jei-favoritos-servidor-26.3.jar",
@@ -861,8 +861,8 @@
     },
     {
       "path": "mods/toms-categorias-26.3.jar",
-      "sha256": "37ff3abf68b362007c66420d0728cfb5234356d0bd61ab8135d583986a034ed9",
-      "size": 70429
+      "sha256": "0cffba1285445cdd953f6ecba2082dfe1923a2095a406815bac0f136bde5aa76",
+      "size": 71277
     },
     {
       "path": "mods/toms-wireless-star-26.3.jar",
@@ -991,8 +991,8 @@
     },
     {
       "path": "config/jade/jade.json",
-      "sha256": "8035f121cf122233e8d76258a037ff77fc9abd3b3335d7af19078001fdbdca2f",
-      "size": 4255
+      "sha256": "03d7464542ef6367bdd7176b0e9597903466924e853ef5cee88e0fcb3bf082e5",
+      "size": 4305
     },
     {
       "path": "config/litematica.json",
