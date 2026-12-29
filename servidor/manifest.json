@@ -278,9 +278,9 @@
     {
       "path": "mods/creepertweaks-26.3.jar",
       "id": "creepertweaks",
-      "version": "1.1.0-localfix.21",
-      "sha256": "75513f3e0ad5d6a724ac7606ab3a4d1320fa7acbdb432e311b83f8f28192018c",
-      "size": 309441
+      "version": "1.1.0-localfix.22",
+      "sha256": "fafa3f83d09d5854fef918c96ad738aee85ee2c4f56ff04757374fa815e59e5b",
+      "size": 313903
     },
     {
       "path": "mods/cuadros-gatos-26.3.jar",
