@@ -96,9 +96,9 @@
     {
       "path": "mods/armas-elementales-26.3.jar",
       "id": "armas_elementales",
-      "version": "1.2.2+26.3",
-      "sha256": "6595d7238bc6690454a060e85c5ef801b162766a979f8de08b7cc9cc6bb9bc64",
-      "size": 55015
+      "version": "1.2.3+26.3",
+      "sha256": "4877aa99a8f197fdf513d66398da391047b108df31dc962887882517e1f4eaa5",
+      "size": 55159
     },
     {
       "path": "mods/arsenal-armaduras-26.3.jar",
