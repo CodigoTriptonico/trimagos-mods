@@ -635,16 +635,16 @@
     {
       "path": "mods/jefes-progresivos-26.3.jar",
       "id": "jefes_progresivos",
-      "version": "1.2.0+26.3",
-      "sha256": "75133faebe5838fb2e7db97dc1696378244408e3ea938fddeacb870742ad24f7",
-      "size": 17517
+      "version": "1.2.1+26.3",
+      "sha256": "ec628ea81bcce0fffdb582fa47940c4a6cc508b915465a858a5a2888297ff0bf",
+      "size": 19574
     },
     {
       "path": "mods/jeg-mejoras-26.3.jar",
       "id": "jeg_mejoras",
-      "version": "1.6.2+26.3",
-      "sha256": "0cf9427dd5ebacde77554fe2e874cd65191f11c7b1043446b95ca1c91d329932",
-      "size": 887742
+      "version": "1.6.3+26.3",
+      "sha256": "3ba6b9b0421acfa28014e80d44316858d957167e3ff91b1adb8f20a0f3384951",
+      "size": 888496
     },
     {
       "path": "mods/jegn-1.8.4+fabric26.3.jar",
