@@ -397,9 +397,9 @@
     {
       "path": "mods/escudo-energia-26.3.jar",
       "id": "escudo_energia",
-      "version": "1.1.0+26.3",
-      "sha256": "327dffff48d7799a8e3d72c13f49ee0e4f95c03245ca4543153b114452361a90",
-      "size": 30702
+      "version": "1.1.1+26.3",
+      "sha256": "a9f0a07235a675dab0cbfb3d5c0f21a5d8d887200569570e8e6ca2c1349d68ae",
+      "size": 30906
     },
     {
       "path": "mods/exploradores-26.3.jar",
