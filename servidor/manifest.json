@@ -1,6 +1,6 @@
 {
   "minecraft": "26.3",
-  "fileCount": 210,
+  "fileCount": 211,
   "files": [
     {
       "path": "mods/a-little-furniture-mod-1.11.1.jar",
@@ -57,6 +57,13 @@
       "version": "1.9.0",
       "sha256": "5cef09f286936bbac1cbf173d11ce4b9dbe6278cee8bd8a347a87a2782c45d41",
       "size": 52230
+    },
+    {
+      "path": "mods/amphithere-fix-26.3.jar",
+      "id": "amphithere_fix",
+      "version": "1.0.0+26.3",
+      "sha256": "529314b009484f30e005861b1d47870f9f80dfd4df9b3e4559591a2c6a7fbe44",
+      "size": 6018
     },
     {
       "path": "mods/anillos-trimagos-26.3.jar",

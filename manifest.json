@@ -1,8 +1,8 @@
 {
-    "version":  "2026-12-28T20:35:07",
+    "version":  "2026-12-28T20:53:05",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
-    "fileCount":  205,
+    "fileCount":  206,
     "files":  [
                   {
                       "path":  "mods/absorption-hopper-fit-26.3.jar",
@@ -28,6 +28,11 @@
                       "path":  "mods/a-little-furniture-mod-1.11.1.jar",
                       "sha256":  "2726870b950aef0bfee5e303dd630a00de56c6c44e9a09efcc0cae8aec6afa53",
                       "size":  3790787
+                  },
+                  {
+                      "path":  "mods/amphithere-fix-26.3.jar",
+                      "sha256":  "529314b009484f30e005861b1d47870f9f80dfd4df9b3e4559591a2c6a7fbe44",
+                      "size":  6018
                   },
                   {
                       "path":  "mods/anillos-trimagos-26.3.jar",
