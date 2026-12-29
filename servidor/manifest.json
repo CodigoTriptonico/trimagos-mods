@@ -313,9 +313,9 @@
     {
       "path": "mods/dificultad-centro-26.3.jar",
       "id": "dificultad_centro",
-      "version": "1.1.9+26.3",
-      "sha256": "89f1bd4eca41e16ca4f815fc33740e20e2fd9bb9f922a14e5932ae919e6b612e",
-      "size": 256417
+      "version": "1.1.10+26.3",
+      "sha256": "e501afc94d6f7c582854b1f12808d4aba72d746673281a63c5367330e8b968ed",
+      "size": 256831
     },
     {
       "path": "mods/down-but-not-out-0.5.2+26.3.jar",
@@ -1251,9 +1251,9 @@
     {
       "path": "mods/tapa-cintas-26.3.jar",
       "id": "tapa_cintas",
-      "version": "1.1.0+26.3",
-      "sha256": "585fb63a74024fdb1c2a9fc868b00f1d0c8c7eaae970f115d1fbf6cc9c7c8a52",
-      "size": 43268
+      "version": "1.1.1+26.3",
+      "sha256": "e84ea7aa807aeaacb0991abbdafbda560e0aa82ad761ab9fa2f388f46855f481",
+      "size": 47174
     },
     {
       "path": "mods/tinyskeletons-v26.3.0-mc26.3.x+fabric.jar",

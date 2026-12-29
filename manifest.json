@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-28T23:13:21",
+  "version": "2026-12-28T23:33:18",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
   "fileCount": 206,
@@ -161,8 +161,8 @@
     },
     {
       "path": "mods/clic-mapa-26.3.jar",
-      "sha256": "543af09ea43ac834224a5ed2941cc36a388ff78d7e42a9ae497542a3334836a7",
-      "size": 12085
+      "sha256": "d9c39b6276a7badc46c745a34b2b9e3699b7f86624782fbd41f703e72901114c",
+      "size": 13703
     },
     {
       "path": "mods/cloth-config-fabric-26.3.159.jar",
@@ -841,8 +841,8 @@
     },
     {
       "path": "mods/tapa-cintas-26.3.jar",
-      "sha256": "585fb63a74024fdb1c2a9fc868b00f1d0c8c7eaae970f115d1fbf6cc9c7c8a52",
-      "size": 43268
+      "sha256": "e84ea7aa807aeaacb0991abbdafbda560e0aa82ad761ab9fa2f388f46855f481",
+      "size": 47174
     },
     {
       "path": "mods/tinyskeletons-v26.3.0-mc26.3.x+fabric.jar",
