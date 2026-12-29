@@ -1,8 +1,8 @@
 {
-  "version": "2026-12-29T13:41:54",
+  "version": "2026-12-29T13:58:00",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
-  "fileCount": 208,
+  "fileCount": 209,
   "files": [
     {
       "path": "mods/a-little-furniture-mod-1.11.1.jar",
@@ -193,6 +193,11 @@
       "path": "mods/create-cierre-fix-26.3.jar",
       "sha256": "4d586db33a63066c02dac579d5e6059d64b2a8c383ac455a57cd8684ebe12759",
       "size": 3315
+    },
+    {
+      "path": "mods/Create-Fly-Blaze-Goggles-1.0.0.jar",
+      "sha256": "0a051114b5dda160e72f39f4f1a7118fabbb1afa1ae8a012ab9521f37fc66287",
+      "size": 10673
     },
     {
       "path": "mods/Create-Fly-Crusher-Clearance-2.0.0.jar",
