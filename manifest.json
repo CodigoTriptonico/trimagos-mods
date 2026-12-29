@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-28T22:59:11",
+  "version": "2026-12-28T23:13:21",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
   "fileCount": 206,
@@ -841,8 +841,8 @@
     },
     {
       "path": "mods/tapa-cintas-26.3.jar",
-      "sha256": "6a83458a49b402a5d672150a065eea155f0bf1f27275f0ac03cdf29843e2ea08",
-      "size": 16486
+      "sha256": "585fb63a74024fdb1c2a9fc868b00f1d0c8c7eaae970f115d1fbf6cc9c7c8a52",
+      "size": 43268
     },
     {
       "path": "mods/tinyskeletons-v26.3.0-mc26.3.x+fabric.jar",
