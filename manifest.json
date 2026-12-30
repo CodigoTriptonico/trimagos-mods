@@ -561,8 +561,8 @@
                   },
                   {
                       "path":  "mods/jei-catalogo-26.3.jar",
-                      "sha256":  "fad89dd88846c46da4c16e696e91e93590b888cb92d4824776b294d408eda171",
-                      "size":  82889
+                      "sha256":  "d7fb23e79b40463f5c62d3cde83dcc8ee64682b72b9de7786e32a3e8fd9f8831",
+                      "size":  84358
                   },
                   {
                       "path":  "mods/jei-favoritos-servidor-26.3.jar",
@@ -1021,8 +1021,8 @@
                   },
                   {
                       "path":  "mods/toms-categorias-26.3.jar",
-                      "sha256":  "ae85dc3b10694133dcf97e0c1c99f0565c839ed3bbb76668301fa35553a046a8",
-                      "size":  80102
+                      "sha256":  "f8b5ede6d4888de8fa6ac27d6f3437ee29a7c898f1edda7c50a75bbc31f66fed",
+                      "size":  82288
                   },
                   {
                       "path":  "mods/toms-wireless-star-26.3.jar",
