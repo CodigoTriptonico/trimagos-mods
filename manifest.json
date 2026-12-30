@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-29T22:22:33",
+    "version":  "2026-12-29T22:25:35",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
     "fileCount":  246,
@@ -636,8 +636,8 @@
                   },
                   {
                       "path":  "mods/marcadores-compartidos-26.3.jar",
-                      "sha256":  "7d7f9370fa515daee940874dbeaccad4dc4875ebdbe3b09cd4067f9b999c9989",
-                      "size":  81139
+                      "sha256":  "d66d96d654a2e6292de7aa417b26a1cdc24554c8173594c42bc468070a6c7be5",
+                      "size":  89963
                   },
                   {
                       "path":  "mods/mas-endermen-26.3.jar",
