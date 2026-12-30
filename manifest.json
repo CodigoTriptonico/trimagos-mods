@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-30T12:06:22",
+  "version": "2026-12-30T12:29:59",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
   "fileCount": 248,
@@ -421,8 +421,8 @@
     },
     {
       "path": "mods/goggles-procesado-26.3.jar",
-      "sha256": "9de335c1a2426494308526eb49c2394ab1203048060afe01100e97c96efa6fd2",
-      "size": 16983
+      "sha256": "eb1c428212a5f7c537803274ea62e971fe4365f2f44091c9f2b84c04fd8b3a20",
+      "size": 15522
     },
     {
       "path": "mods/graves-3.13.0+26.3.jar",
@@ -950,9 +950,9 @@
       "size": 2613
     },
     {
-      "path": "mods/soundcontroller-fabric-1.4.1-mc26.3.jar",
-      "sha256": "5a20897eaebc074eb0654db3582535a3a51763fc1023680cbb5c3195c809bfbb",
-      "size": 147756
+      "path": "mods/sonidos-trimagos-26.3.jar",
+      "sha256": "c92b51d0aea52e57252336d954e3d0869d4dcc47ce7f5279d59e3a94792fc319",
+      "size": 24297
     },
     {
       "path": "mods/spawners-mapa-26.3.jar",
