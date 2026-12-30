@@ -866,9 +866,9 @@
     {
       "path": "mods/jeg-mejoras-26.3.jar",
       "id": "jeg_mejoras",
-      "version": "1.6.4+26.3",
-      "sha256": "494b3516637eaee8f88b6b77c84dac8d35df9f4f0f56c8dfe2021430934ad01f",
-      "size": 897315
+      "version": "1.6.5+26.3",
+      "sha256": "9ad7010635a71e619d142427b621e250c8d480949d34abeb58d86f2a0d166c87",
+      "size": 895765
     },
     {
       "path": "mods/jegn-1.8.4+fabric26.3.jar",
@@ -887,9 +887,9 @@
     {
       "path": "mods/jei-favoritos-servidor-26.3.jar",
       "id": "jei_favoritos_servidor",
-      "version": "1.4.1+26.3",
-      "sha256": "97f97e5b4a07b48e672dea9261be5762725d32362de7bb5b706667c3a11ca6b8",
-      "size": 147715
+      "version": "1.4.2+26.3",
+      "sha256": "d6b1fb5ecef994a0fd05e348af5768b27aa4decf1ee18099af094ed93775464d",
+      "size": 148868
     },
     {
       "path": "mods/jukebox-multijugador-26.3.jar",
