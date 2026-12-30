@@ -1469,8 +1469,8 @@
       "path": "mods/ResourcefulLib-6.0.1.jar",
       "id": "resourcefullib",
       "version": "6.0.1",
-      "sha256": "c4b4169d01966780e3e058d42ca31b9c9ba172e26f5c0c2ac59751639324ac48",
-      "size": 458351
+      "sha256": "1404364c53fdd2f5c966dc6d2c20595073eae3a97a07756cbbf97a12e99dddcd",
+      "size": 460352
     },
     {
       "path": "mods/rightclickharvest-fabric-4.6.2+26.3.x.jar",
@@ -1783,9 +1783,9 @@
     {
       "path": "mods/UltimateWarden-0.3.pre-b1-mod.jar",
       "id": "ultimate_warden",
-      "version": "0.3.pre-b1",
-      "sha256": "118af4a7844c5924292f3e4013cd79426d3bf452623939c084d03afba5105abe",
-      "size": 2464827
+      "version": "0.3.0-pre.b1+trimagos.1",
+      "sha256": "b4938ffeea141947cb0f8584fc7ca22a46f7b6a4f538227b4bcf06fdc45a4684",
+      "size": 2464353
     },
     {
       "path": "mods/unified-xaero-worldmap-2.2.0-26.3-fabric.jar",
