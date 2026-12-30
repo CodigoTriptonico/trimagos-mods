@@ -1,8 +1,8 @@
 {
-  "version": "2026-12-30T11:18:26",
+  "version": "2026-12-30T11:45:30",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
-  "fileCount": 246,
+  "fileCount": 247,
   "files": [
     {
       "path": "mods/a-little-furniture-mod-1.11.1.jar",
@@ -948,6 +948,11 @@
       "path": "mods/sombreros-porcentaje-26.3.jar",
       "sha256": "26e50176707b4e44cb1199a6f3a9ae06863447bd9970658fa2c6652235b38636",
       "size": 2613
+    },
+    {
+      "path": "mods/soundcontroller-fabric-1.4.1-mc26.3.jar",
+      "sha256": "5a20897eaebc074eb0654db3582535a3a51763fc1023680cbb5c3195c809bfbb",
+      "size": 147756
     },
     {
       "path": "mods/spawners-mapa-26.3.jar",
