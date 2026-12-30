@@ -71,6 +71,22 @@ $syncWorker = {
             } finally { $stream.Dispose() }
         }
         # Keep one writer per profile. A pending journal is replayed before comparing files.
+        function Format-PackJson([string]$Json) {
+            $Json = [regex]::Replace($Json, '\[\s+\]', '[]')
+            $Json = [regex]::Replace($Json, '\{\s+\}', '{}')
+            $lines = $Json -split "`r?`n"
+            $out = [Collections.Generic.List[string]]::new($lines.Count)
+            $indent = 0
+            foreach ($line in $lines) {
+                $trim = $line.Trim()
+                if ($trim.Length -eq 0) { continue }
+                if ($trim.StartsWith('}') -or $trim.StartsWith(']')) { $indent = [Math]::Max(0, $indent - 1) }
+                $fixed = [regex]::Replace($trim, '^("(?:[^"\\]|\\.)*"):\s+', '$1: ')
+                $out.Add(('  ' * $indent) + $fixed)
+                if ($trim.EndsWith('{') -or $trim.EndsWith('[')) { $indent++ }
+            }
+            return ($out -join "`r`n")
+        }
         # Match the publisher's JSON representation without sending Jade history to friends.
         function Test-InstalledFile($Item) {
             $path=Join-Path $ProfileDir $Item.path
@@ -80,9 +96,15 @@ $syncWorker = {
             try {
                 $obj = [IO.File]::ReadAllText($path) | ConvertFrom-Json
                 if ($Item.path -eq 'config/jade/jade.json') { $obj.PSObject.Properties.Remove('history') }
-                $value=$obj | ConvertTo-Json -Depth 60
+                $rawJson = $obj | ConvertTo-Json -Depth 60
+                $normJson = Format-PackJson $rawJson
                 $sha=[Security.Cryptography.SHA256]::Create()
-                try {return ([BitConverter]::ToString($sha.ComputeHash([Text.Encoding]::UTF8.GetBytes($value))).Replace('-','') -eq $Item.sha256)}
+                try {
+                    foreach ($candidate in @($rawJson, $normJson, $normJson.Replace("`r`n", "`n"))) {
+                        if ([BitConverter]::ToString($sha.ComputeHash([Text.Encoding]::UTF8.GetBytes($candidate))).Replace('-','') -eq $Item.sha256) { return $true }
+                    }
+                    return $false
+                }
                 finally {$sha.Dispose()}
             } catch {return $false}
         }
@@ -356,7 +378,7 @@ $syncWorker = {
                         $fresh=Join-Path $stage $rel
                         $obj=[IO.File]::ReadAllText($fresh) | ConvertFrom-Json
                         Add-Member -InputObject $obj -NotePropertyName history -NotePropertyValue $history -Force
-                        [IO.File]::WriteAllText($fresh,($obj | ConvertTo-Json -Depth 60),[Text.UTF8Encoding]::new($false))
+                        [IO.File]::WriteAllText($fresh,(Format-PackJson ($obj | ConvertTo-Json -Depth 60)),[Text.UTF8Encoding]::new($false))
                         $hash=Get-PackHash $fresh
                     }
                 }
