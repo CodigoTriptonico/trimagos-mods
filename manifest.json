@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-29T19:08:29",
+    "version":  "2026-12-29T19:17:47",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
     "fileCount":  240,
@@ -551,8 +551,8 @@
                   },
                   {
                       "path":  "mods/jei-catalogo-26.3.jar",
-                      "sha256":  "faab0559c6cbfdfde460cd4aa9320925f1a39f6e46ea589a5878acade9f7edbe",
-                      "size":  81157
+                      "sha256":  "fad89dd88846c46da4c16e696e91e93590b888cb92d4824776b294d408eda171",
+                      "size":  82889
                   },
                   {
                       "path":  "mods/jei-favoritos-servidor-26.3.jar",
@@ -1201,8 +1201,8 @@
                   },
                   {
                       "path":  "resourcepacks/Trimagos-Idiomas.zip",
-                      "sha256":  "3134c2e1693a00168865dd59daef2f360b621480793302b9f38cd0781a20435c",
-                      "size":  17934683
+                      "sha256":  "703fe8df2876c488a920adad0ad662a001466a968d619bb28e41f2831a2c0773",
+                      "size":  17934842
                   }
               ]
 }
