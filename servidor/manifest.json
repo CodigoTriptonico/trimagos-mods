@@ -82,9 +82,9 @@
     {
       "path": "mods/anillos-trimagos-26.3.jar",
       "id": "anillos_trimagos",
-      "version": "1.0.0+26.3",
-      "sha256": "abb329658b13f1bb5877af722035cfd65a38e6bdb959868e60cc7c7213555498",
-      "size": 52755
+      "version": "1.0.1+26.3",
+      "sha256": "1da2cf5d484055bb6b0f041c2f1fb5bcc36ec0d6b04c0eb331c5b8d3d2db0371",
+      "size": 60069
     },
     {
       "path": "mods/animal_feeding_trough-1.2.1+26.3.jar",
@@ -97,8 +97,8 @@
       "path": "mods/ano-viejo-26.3.jar",
       "id": "ano_viejo",
       "version": "1.0.0+26.3",
-      "sha256": "9a798237f5aeba093e61f11a50c8ba6ff23a993196e14a442d619f69d32e2974",
-      "size": 33195
+      "sha256": "df9b2526e7b90304ef233da5219231cf74f84ac68782c6f7c1e2b3964b885f1b",
+      "size": 37914
     },
     {
       "path": "mods/appleskin-fabric-mc26.3-3.0.10.jar",
@@ -446,9 +446,9 @@
     {
       "path": "mods/dragones-multipasajero-26.3.jar",
       "id": "dragones_multipasajero",
-      "version": "1.2.1+26.3",
-      "sha256": "09dc788ba8b2f1c62ae1af1e61ffc4e3e23d5e176b71e1574a98208adc1afa77",
-      "size": 26244
+      "version": "1.1.0+26.3",
+      "sha256": "e2f8807bd5cfe26da969eb070c3fe239800dd7452f24be682fd70aefe8e0d7eb",
+      "size": 15722
     },
     {
       "path": "mods/dragones-progresivos-26.3.jar",
@@ -530,9 +530,9 @@
     {
       "path": "mods/emotes-desbloqueables-26.3.jar",
       "id": "emotes_desbloqueables",
-      "version": "1.0.5+26.3",
-      "sha256": "e818433f47e3e3a08ee94e0e5e11ea4911c05d23cd1bf8504dd1c4856f659efa",
-      "size": 63444
+      "version": "1.0.0+26.3",
+      "sha256": "f23e2cf142970d74c45609e04b86f78d4dee55290691bdf0d7b07debaaaac412",
+      "size": 28562
     },
     {
       "path": "mods/enchantments-x-26.3.2.0.1.jar",
@@ -691,9 +691,9 @@
     {
       "path": "mods/hangglider-elytra-slot-26.3.jar",
       "id": "hangglider_elytra_slot",
-      "version": "1.1.0+26.3",
-      "sha256": "550c017fa974de0df090e52e97f318e59ff6abc6e1e77a395100c4e6803f3c7f",
-      "size": 24066
+      "version": "1.0.0+26.3",
+      "sha256": "29c810df1f71ae964a5b25ba67d3a2edcee5ce99cd3c9eb12271ce6e8f7367a3",
+      "size": 15276
     },
     {
       "path": "mods/hangglider-v26.3.0-mc26.3.x+fabric.jar",
@@ -853,8 +853,8 @@
       "path": "mods/jeg-mejoras-26.3.jar",
       "id": "jeg_mejoras",
       "version": "1.6.3+26.3",
-      "sha256": "3ba6b9b0421acfa28014e80d44316858d957167e3ff91b1adb8f20a0f3384951",
-      "size": 888496
+      "sha256": "c4f9de21a8f9ffd95f977ac2103fe52310d5e3edf319264dfb582ad4427b935c",
+      "size": 894121
     },
     {
       "path": "mods/jegn-1.8.4+fabric26.3.jar",
@@ -1720,9 +1720,9 @@
     {
       "path": "mods/torretas-control-26.3.jar",
       "id": "torretas_control",
-      "version": "2.1.3+26.3",
-      "sha256": "2f32dfa6ceb80a46fdc858ff677360dc294a1e7d87238b632478a53ab0bb77ef",
-      "size": 44810
+      "version": "1.0.0+26.3",
+      "sha256": "a6d35258bc9cfc7246ea5a138af40f23c36ba3105f7f32689189743b12156c83",
+      "size": 2793
     },
     {
       "path": "mods/travelersbackpack-fabric-26.3-11.4.3.jar",
@@ -1784,8 +1784,8 @@
       "path": "mods/trinkets-slots-fix-26.3.jar",
       "id": "trinkets_slots_fix",
       "version": "1.4.4+26.3",
-      "sha256": "c8cf0d37670df7f06a38c73e805aa5f2b6fc881d5fdaef8d294c801eebab529f",
-      "size": 57690
+      "sha256": "423b9b515f9c7d42f38fea068d12f75e33a875507aa44ce08275b5e3e4e397f1",
+      "size": 62545
     },
     {
       "path": "mods/tunneling-26.3.jar",
