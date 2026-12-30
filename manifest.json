@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-30T11:45:30",
+  "version": "2026-12-30T11:52:42",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
   "fileCount": 247,
@@ -436,8 +436,8 @@
     },
     {
       "path": "mods/guia-controles-26.3.jar",
-      "sha256": "0ca29c874feba1a9edf2125a7a35193a7d5d37cc8371fde537ee668d40621fb1",
-      "size": 153105
+      "sha256": "76609107d8fa5bac19bdf6b3ccd6a9c76b44e4998314b211050b59dbb44b399d",
+      "size": 148406
     },
     {
       "path": "mods/hangglider-elytra-slot-26.3.jar",
@@ -861,8 +861,8 @@
     },
     {
       "path": "mods/progreso-relleno-26.3.jar",
-      "sha256": "ed3e4fa2defdf3e9f48fcb5f9cae0dafb2a15010a25a0bcecb215538667eb430",
-      "size": 18626
+      "sha256": "ca7cbb3af5d17d80b5be88a97545d5ea5a9f1666354d972826f041d3ddef9ed5",
+      "size": 22299
     },
     {
       "path": "mods/proyectos-26.3.jar",
