@@ -446,9 +446,9 @@
     {
       "path": "mods/dragones-multipasajero-26.3.jar",
       "id": "dragones_multipasajero",
-      "version": "1.1.0+26.3",
-      "sha256": "e2f8807bd5cfe26da969eb070c3fe239800dd7452f24be682fd70aefe8e0d7eb",
-      "size": 15722
+      "version": "1.2.1+26.3",
+      "sha256": "08f3a675af39d23b8e10ce38eefe9f52735f352bf09b3c958560c0fe5581435c",
+      "size": 29144
     },
     {
       "path": "mods/dragones-progresivos-26.3.jar",
@@ -530,9 +530,9 @@
     {
       "path": "mods/emotes-desbloqueables-26.3.jar",
       "id": "emotes_desbloqueables",
-      "version": "1.0.0+26.3",
-      "sha256": "f23e2cf142970d74c45609e04b86f78d4dee55290691bdf0d7b07debaaaac412",
-      "size": 28562
+      "version": "1.0.5+26.3",
+      "sha256": "39437afd9b40f61a6c9a3d5dbc1ef13b07e80e138e05849b56bcfaf423c33f1c",
+      "size": 67530
     },
     {
       "path": "mods/enchantments-x-26.3.2.0.1.jar",
@@ -691,9 +691,9 @@
     {
       "path": "mods/hangglider-elytra-slot-26.3.jar",
       "id": "hangglider_elytra_slot",
-      "version": "1.0.0+26.3",
-      "sha256": "29c810df1f71ae964a5b25ba67d3a2edcee5ce99cd3c9eb12271ce6e8f7367a3",
-      "size": 15276
+      "version": "1.1.0+26.3",
+      "sha256": "9fbc029c20671a02940196c6f35670474ebccf3849375b3d1ff637cf899e738d",
+      "size": 26843
     },
     {
       "path": "mods/hangglider-v26.3.0-mc26.3.x+fabric.jar",
@@ -1720,9 +1720,9 @@
     {
       "path": "mods/torretas-control-26.3.jar",
       "id": "torretas_control",
-      "version": "1.0.0+26.3",
-      "sha256": "a6d35258bc9cfc7246ea5a138af40f23c36ba3105f7f32689189743b12156c83",
-      "size": 2793
+      "version": "2.1.3+26.3",
+      "sha256": "c71f9ceddda5373de78a7893f536fa028a912515947a2c7077bde26fb50576ae",
+      "size": 51970
     },
     {
       "path": "mods/travelersbackpack-fabric-26.3-11.4.3.jar",
