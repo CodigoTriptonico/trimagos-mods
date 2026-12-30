@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-29T23:18:45",
+    "version":  "2026-12-29T23:23:52",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
     "fileCount":  246,
@@ -566,8 +566,8 @@
                   },
                   {
                       "path":  "mods/jei-favoritos-servidor-26.3.jar",
-                      "sha256":  "a3923dd807bdbdea2e7ef42b694a4661d580e49d7552af26dc82df7cbb74fc98",
-                      "size":  141391
+                      "sha256":  "727576ea79334279355db07671a72e4d821fc26bf78fdd7ccedeb0cfe2e78ed4",
+                      "size":  147272
                   },
                   {
                       "path":  "mods/jukeboxgroove-1.0.0.jar",
@@ -1021,8 +1021,8 @@
                   },
                   {
                       "path":  "mods/toms-categorias-26.3.jar",
-                      "sha256":  "709260795169ca664699cf362701c032dcafdcfd8f7922542823fcf1d973e816",
-                      "size":  76719
+                      "sha256":  "ad88d7b1ba0ba23b7074e2b69148accd6769ba25e7cefba93921535d95e86a42",
+                      "size":  79826
                   },
                   {
                       "path":  "mods/toms-wireless-star-26.3.jar",
