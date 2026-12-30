@@ -887,9 +887,9 @@
     {
       "path": "mods/jei-favoritos-servidor-26.3.jar",
       "id": "jei_favoritos_servidor",
-      "version": "1.3.6+26.3",
-      "sha256": "579e92605317709068a5ec74d56e466fab5c4013c42b785d5277b173c642fd7a",
-      "size": 139991
+      "version": "1.3.7+26.3",
+      "sha256": "da6b6ca14badd82e000d5c41f9011715fa58fef6fcd7be716300f2aa7393d0eb",
+      "size": 140249
     },
     {
       "path": "mods/jukebox-multijugador-26.3.jar",
