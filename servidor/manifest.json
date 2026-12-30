@@ -4,1416 +4,1982 @@
   "files": [
     {
       "path": "mods/a-little-furniture-mod-1.11.1.jar",
+      "id": "a-little-furniture-mod",
+      "version": "1.11.1",
       "sha256": "2726870b950aef0bfee5e303dd630a00de56c6c44e9a09efcc0cae8aec6afa53",
       "size": 3790787
     },
     {
       "path": "mods/additionallanterns-1.1.2-fabric-mc26.3.jar",
+      "id": "additionallanterns",
+      "version": "1.1.2",
       "sha256": "c4cfb5a82cfda54b905089df5e0a88f32ca8ab9f4506a93691f5252ed1bc6529",
       "size": 3802192
     },
     {
       "path": "mods/addonslib-fabric-26.3-1.0.jar",
+      "id": "addonslib",
+      "version": "26.3-1.0",
       "sha256": "ef4ab5d18e379f5da178b04503a73b0afcb296bf3a3fcf7e24962e32dafaac27",
       "size": 126656
     },
     {
       "path": "mods/adpoles-26.3.0.0-fabric-build.0062.jar",
+      "id": "adpoles",
+      "version": "26.3.0.0",
       "sha256": "7376e1679b341bba4ee47e7c5519a3879663ea78a670b0d57ca7bb35d34a2f7a",
       "size": 96692
     },
     {
       "path": "mods/adventurez-fabric-1.6.3+26.3.jar",
+      "id": "adventurez",
+      "version": "1.6.3+26.3",
       "sha256": "8a2d99ec542ab86b094f1654f045a33e98f8dd0609ce4a321d94323d2d9128f2",
       "size": 5715662
     },
     {
       "path": "mods/aggro-dinamico-26.3.jar",
+      "id": "aggro_dinamico",
+      "version": "2.2.1+26.3",
       "sha256": "c65a04adfad139e582d3fe49b43790c878a7fefa04edd96ec962e6d0d06db1a0",
       "size": 49505
     },
     {
       "path": "mods/alcance-gatos-26.3.jar",
+      "id": "alcance_gatos",
+      "version": "1.0.0+26.3",
       "sha256": "186a4a6ea05f26cccd6d066a8342e091292baf58965b4a0f6e345ec68d568ab6",
       "size": 3738
     },
     {
       "path": "mods/alfm-trinkets-compat-26.3.jar",
+      "id": "alfm_trinkets_compat",
+      "version": "1.0.0+26.3",
       "sha256": "5b937cd4e06c67c2ba779a285c3067b2047451817e3ca481cdcb7446929c6871",
       "size": 9284
     },
     {
       "path": "mods/almanac-fabric-26.3-1.26.11.1.jar",
+      "id": "almanac",
+      "version": "1.26.11.1",
       "sha256": "209a7df44be06518dcc1a79f85504b864c7a676ed88e469638b57d7d2aa2fff2",
       "size": 438706
     },
     {
       "path": "mods/alternate-current-mc26.3-1.9.0.jar",
+      "id": "alternate-current",
+      "version": "1.9.0",
       "sha256": "5cef09f286936bbac1cbf173d11ce4b9dbe6278cee8bd8a347a87a2782c45d41",
       "size": 52230
     },
     {
       "path": "mods/amphithere-fix-26.3.jar",
+      "id": "amphithere_fix",
+      "version": "1.0.1+26.3",
       "sha256": "6682d138923ce44124fa5ede20fa8afadc29f8b3418c61eb9175eec79437bc75",
       "size": 6368
     },
     {
       "path": "mods/anillos-trimagos-26.3.jar",
+      "id": "anillos_trimagos",
+      "version": "1.0.1+26.3",
       "sha256": "1da2cf5d484055bb6b0f041c2f1fb5bcc36ec0d6b04c0eb331c5b8d3d2db0371",
       "size": 60069
     },
     {
       "path": "mods/animal_feeding_trough-1.2.1+26.3.jar",
+      "id": "animal_feeding_trough",
+      "version": "1.2.1+26.3",
       "sha256": "ed10d2debb83aa56ca4987ee6c760e13a99a3ddf98e0360b3f1446137d43012b",
       "size": 274338
     },
     {
       "path": "mods/ano-viejo-26.3.jar",
+      "id": "ano_viejo",
+      "version": "1.0.0+26.3",
       "sha256": "df9b2526e7b90304ef233da5219231cf74f84ac68782c6f7c1e2b3964b885f1b",
       "size": 37914
     },
     {
       "path": "mods/appleskin-fabric-mc26.3-3.0.10.jar",
+      "id": "appleskin",
+      "version": "3.0.10+mc26.3",
       "sha256": "cb05087c39f0d860611aa1fae7cf63560214d1b71378a7c903c18dc370b5c3ce",
       "size": 180194
     },
     {
       "path": "mods/architectury-fabric-22.0.5.jar",
+      "id": "architectury",
+      "version": "22.0.5",
       "sha256": "c6a60979f75fdf07a97971711b42529bc84cd7e4c873625d2ce0faf34278ecda",
       "size": 622542
     },
     {
       "path": "mods/armas-elementales-26.3.jar",
+      "id": "armas_elementales",
+      "version": "1.2.6+26.3",
       "sha256": "e652034897cb0938f92815ef6033ebb42d81c2ffcf58a67d24d9523a750e0e51",
       "size": 58483
     },
     {
       "path": "mods/armas-modernas-26.3.jar",
+      "id": "armas_modernas",
+      "version": "1.1.0+26.3",
       "sha256": "868c424ead0edfa8ea75f5c7211976af147153612f8975c8962708b0207f8432",
       "size": 776458
     },
     {
       "path": "mods/arsenal-armaduras-26.3.jar",
+      "id": "arsenal_armaduras",
+      "version": "1.1.0+26.3",
       "sha256": "582197828e568d10a73af11e9123fdd396da9822b06fae2113102fbd6ee3fc15",
       "size": 114674
     },
     {
       "path": "mods/ATi Structures Vanilla V1.4.7 (26.3).jar",
+      "id": "mr_ati_structuresvanillaedition",
+      "version": "1.4.5",
       "sha256": "1439c2e63d026010b190858a684d4e7e3bb429b9feb563406b2494bb0f27965b",
       "size": 7864716
     },
     {
       "path": "mods/balm-fabric-26.3-26.3.0.4.jar",
+      "id": "balm",
+      "version": "26.3.0.4",
       "sha256": "31df3121df5e25cb7382d2c677aeb3ac49f13224400a28b3b324e3367a030aa4",
       "size": 1216682
     },
     {
       "path": "mods/bclib-26.303.0-fabric.jar",
+      "id": "bclib",
+      "version": "26.303.0",
       "sha256": "4611e71165f0b26df1d39e174ee0b1cd083f49d97052556b321a92a6b2991c66",
       "size": 1002108
     },
     {
       "path": "mods/belt-stacks-compat-26.3.jar",
+      "id": "belt_stacks_compat",
+      "version": "1.0.1+26.3",
       "sha256": "32a59b6714e06e0c95ed9f463dbc8cbe10f865130390fe6be1e84061512a19ef",
       "size": 4671
     },
     {
       "path": "mods/better-end-26.303.0-fabric.jar",
+      "id": "betterend",
+      "version": "26.303.0",
       "sha256": "aea1bebff5b8825d8d3faf41ddc2e75d8b407451a1a4e0e07c9ab1e42368dc83",
       "size": 95299783
     },
     {
       "path": "mods/better-nether-26.303.0-fabric.jar",
+      "id": "betternether",
+      "version": "26.303.0",
       "sha256": "b34739c4e60d2d951176115d89c6c7fa7db864778cd451513292138c92cf978c",
       "size": 24881599
     },
     {
       "path": "mods/better-shields-1.0.1.jar",
+      "id": "better-shields",
+      "version": "1.0.0",
       "sha256": "7b2c7cfa5cb37bfa2d87afe5eae1d84925de0a388ea86b41a086ab84969609e2",
       "size": 64083
     },
     {
       "path": "mods/betterarcheology-fabric-26.3-1.3.9.jar",
+      "id": "betterarcheology",
+      "version": "26.3-1.3.9",
       "sha256": "fa6ad484d0a578eb2ee19693a4c5f5a40e831fcbe7f08c7596b407876c2f559a",
       "size": 3113287
     },
     {
       "path": "mods/bettercombat-fabric-3.2.2+26.3.jar",
+      "id": "bettercombat",
+      "version": "3.2.2",
       "sha256": "e56eb58bfef120e11a2028b4a59b15b1f43a14a1a08862166f10ad351bc5e2d8",
       "size": 931245
     },
     {
       "path": "mods/bigger-boats-26.3.jar",
+      "id": "bigger-boats",
+      "version": "1.0.1",
       "sha256": "2f2deddaacb9278e561311a08a89de19051055ade90ded72832582e0314da34e",
       "size": 211179
     },
     {
       "path": "mods/bigger-stacks-26.3.jar",
+      "id": "bigger_stacks",
+      "version": "1.0.0",
       "sha256": "e34e314d30ba6abbe1aa0aecfa12bdc0b3df51db79e86e2d6a6d440fee4ed23e",
       "size": 17113
     },
     {
       "path": "mods/BiomesOPlenty-fabric-26.3-26.3.0.0.22.jar",
+      "id": "biomesoplenty",
+      "version": "26.3.0.0.22",
       "sha256": "6716cc5e083aca0f49183d8f8390dbee14edac83d0f529e29b0e4734098137e8",
       "size": 23207891
     },
     {
       "path": "mods/Bookshelf-fabric-MC26.3-26.3.0.4.jar",
+      "id": "bookshelf",
+      "version": "26.3.0.4",
       "sha256": "fd3f75f0150d01bc00909482545793864552ad930821da89332aea9ab838364f",
       "size": 297692
     },
     {
       "path": "mods/brujulas-sin-maleta-26.3.jar",
+      "id": "brujulas_sin_maleta",
+      "version": "1.0.0+26.3",
       "sha256": "0ed8016c15c1de29bbb47ea94be7bb541c9bf2d8ef8e243b948eff99c2f1e8f3",
       "size": 2176
     },
     {
       "path": "mods/buffmobs-4.0.2+mc26.1-fabric.jar",
+      "id": "buffmobs",
+      "version": "4.0.2+mc26.1-fabric",
       "sha256": "7540d0a1f8b87c43395408077b0e92951392fb9671a288218cb68d3f93eb6148",
       "size": 339687
     },
     {
       "path": "mods/camerapture-1.10.15+mc26.3.jar",
+      "id": "camerapture",
+      "version": "1.10.15",
       "sha256": "40692f681a601f7597fae48a6874bcf2109c0e49bffadf037cb1a5784496db24",
       "size": 2435261
     },
     {
       "path": "mods/camerapture-cuadro-fix-26.3.jar",
+      "id": "camerapture_cuadro_fix",
+      "version": "1.0.0+26.3",
       "sha256": "01215fd1a456ff504cb1a2584ec599b45c0aa089cc89a8ec39c1bd6fddf0b0e5",
       "size": 10358
     },
     {
       "path": "mods/carry-lanzar-26.3.jar",
+      "id": "carry_lanzar",
+      "version": "1.0.0+26.3",
       "sha256": "0eb423dc2e3afc80ff9ea6f15518a378977f9e765830457f0e8856f145fa6b4a",
       "size": 11947
     },
     {
       "path": "mods/carryon-fabric-26.3-2.12.0.jar",
+      "id": "carryon",
+      "version": "2.12.0",
       "sha256": "345b603d4db2d141589dd5739aacd448c7f40de8b78bd2a5e082a1b8f4fff4bb",
       "size": 380137
     },
     {
       "path": "mods/cartas-apilables-26.3.jar",
+      "id": "cartas_apilables",
+      "version": "1.4.0+26.3",
       "sha256": "b9256a945d1127b9561c2a969540b28f26f0a0f7290cb276b17610befd6e951f",
       "size": 9320
     },
     {
       "path": "mods/catfighting-fabric-26.3-1.2.2.jar",
+      "id": "catfighting",
+      "version": "1.2.2",
       "sha256": "736238f7251c0c6d59380073c24a63466212380c86709978dd9a8138514505f3",
       "size": 288054
     },
     {
       "path": "mods/cepillar-mascotas-26.3.jar",
+      "id": "cepillar_mascotas",
+      "version": "1.0.0+26.3",
       "sha256": "9faf26604c7b95586115f73445fb73794a12a58776ccb81cff8731d416a358b0",
       "size": 6380
     },
     {
       "path": "mods/chefsdelight-1.0.61-fa-26.3.jar",
+      "id": "chefsdelight",
+      "version": "1.0.61-fabric-26.3",
       "sha256": "21fc094cc7530df852e91a0bcf95c82fc977e450d53596bb3af8e6a7546e56d0",
       "size": 139777
     },
     {
       "path": "mods/chunky-auto-pausa-26.3.jar",
+      "id": "chunky_auto_pausa",
+      "version": "1.0.0+26.3",
       "sha256": "6804a9b432c92e5204654b84e2ae097af2291be488b2ff2dfc800f088fd5824b",
       "size": 4346
     },
     {
       "path": "mods/Chunky-Fabric-1.5.3.jar",
+      "id": "chunky",
+      "version": "1.5.3",
       "sha256": "ecdfc55a0f67f3ec6f40850687615c941ae226bd88f4e06188a7b268fd3da942",
       "size": 354095
     },
     {
       "path": "mods/clapping-cat-meme-V1.1.jar",
+      "id": "mr_clapping_catmeme",
+      "version": "1-V1.1",
       "sha256": "d3a825adc92c4c768c7a5afcdea7bb7e6a51efb7e00cfe658b65367da96ae644",
       "size": 819497
     },
     {
       "path": "mods/cloneomatic-redstone-fix-26.3.jar",
+      "id": "cloneomatic_redstone_fix",
+      "version": "1.2.0+26.3",
       "sha256": "24ff30ebd7acf30f803e7bb179a19a99d91d9d0a69e662ece9ac514e87caef6d",
       "size": 5163
     },
     {
       "path": "mods/cloth-config-fabric-26.3.159.jar",
+      "id": "cloth-config",
+      "version": "26.3.159",
       "sha256": "1716b9964f90d2b885f9bd3887f8824b71b55c32a4123a5853486e722f7c2e4b",
       "size": 1135009
     },
     {
       "path": "mods/Clumps-fabric-26.3-26.3.2.jar",
+      "id": "clumps",
+      "version": "26.3.2",
       "sha256": "8c72b1505a11ad93ed19b5a914eb6a036da92eb323d58da288bef36c19ed7624",
       "size": 20154
     },
     {
       "path": "mods/cluttered-3.0.3-26.3.x-0.1.0-fabric-unofficial.jar",
+      "id": "cluttered",
+      "version": "3.0.3-26.3.x-0.1.0-fabric-unofficial",
       "sha256": "032567ff25db1a88594814a5f7e2593238e4107585d87979617e16b22403cbc5",
       "size": 5715213
     },
     {
       "path": "mods/configurable-3.5.3+26.3-fabric.jar",
+      "id": "configurable",
+      "version": "3.5.3",
       "sha256": "72e68d72db025977507edc3dc3f097df0985de6c23765631a963d205af6f0891",
       "size": 543473
     },
     {
       "path": "mods/convivencia-servidor-26.3.jar",
+      "id": "convivencia_servidor",
+      "version": "1.1.0+26.3",
       "sha256": "9437af641f462087c83e64e26435d9540f842c72388fcd2a7d7724c45f9f34c6",
       "size": 52603
     },
     {
       "path": "mods/create-belt-fix-26.3.jar",
+      "id": "create_belt_fix",
+      "version": "1.1.0+26.3",
       "sha256": "2cb513f198485d8c3ccc02df7b2716c0f8cbb163b946986b4a57ecd795ded102",
       "size": 12010
     },
     {
       "path": "mods/create-fly-26.3-6.0.9-2-server.jar",
+      "id": "create",
+      "version": "6.0.9-2",
       "sha256": "4b54d292b763dfaf09c2de7edd1d072976ed235c9b90898577fb69348d774374",
       "size": 6815917
     },
     {
       "path": "mods/Create-Fly-Crusher-Clearance-2.0.0.jar",
+      "id": "trimagos_crusher_fix",
+      "version": "2.0.0",
       "sha256": "679b341d821dc50f0d5e505265103a0758726c05b14255a137a850dbd22cacb1",
       "size": 6947
     },
     {
       "path": "mods/create-limite-26.3.jar",
+      "id": "create_limite",
+      "version": "1.3.0+26.3",
       "sha256": "e8bbbbd72c562a2f93b27c25f4ab15ae2987bd6c058a6e5c0345c1159bbf4276",
       "size": 27038
     },
     {
       "path": "mods/create_connected-1.3.4+fly-mc26.3.jar",
+      "id": "create_connected",
+      "version": "1.3.4+fly-mc26.3",
       "sha256": "23976318b7c63ce5cb21a4b9921998c5b72e751d57231237a5c9f1261403173a",
       "size": 6586616
     },
     {
       "path": "mods/creepertweaks-26.3.jar",
+      "id": "creepertweaks",
+      "version": "1.1.0-localfix.22",
       "sha256": "fafa3f83d09d5854fef918c96ad738aee85ee2c4f56ff04757374fa815e59e5b",
       "size": 313903
     },
     {
       "path": "mods/cristellib-fabric-26.3-3.1.13.jar",
+      "id": "cristellib",
+      "version": "3.1.13",
       "sha256": "69e03ac9c1bf853f22d594d853baa3c10c0219aff8a90c21aed05596b57f2960",
       "size": 588323
     },
     {
       "path": "mods/cuadros-gatos-26.3.jar",
+      "id": "cuadros_gatos",
+      "version": "1.0.1+26.3",
       "sha256": "7d305d8fff7fc20566c5931a676456dcfe88041150851ec35fbadeb0fb5072cf",
       "size": 3306350
     },
     {
       "path": "mods/data-attachment-fix-26.3.jar",
+      "id": "data_attachment_fix",
+      "version": "1.0.0+26.3",
       "sha256": "db11d3704f3122a9c00c202f8c24d2523f34fef10e40185bbe4ba05e6dc6a704",
       "size": 4621
     },
     {
       "path": "mods/deadly-deadly-dungeon-1.0.6.jar",
+      "id": "mr_deadly_deadlydungeon",
+      "version": "1.0.6",
       "sha256": "42445007b08568e89d110edbb58f80307e94d2ef70c15253a4ed9cb0b5b46745",
       "size": 11015136
     },
     {
       "path": "mods/descarga-entidades-26.3.jar",
+      "id": "descarga_entidades",
+      "version": "1.0.0+26.3",
       "sha256": "d4fc7b4c18c47ce1dedae1d3c84ab1cf088fe51d5886f1189b3a7df4a9ed2860",
       "size": 2398
     },
     {
       "path": "mods/dificultad-centro-26.3.jar",
+      "id": "dificultad_centro",
+      "version": "1.3.4+26.3",
       "sha256": "1135ff12dbf561a034218410487d1a35236f69fcce2809ba023b7a4a7c00b4b2",
       "size": 319672
     },
     {
       "path": "mods/down-but-not-out-0.5.2+26.3.jar",
+      "id": "down_but_not_out",
+      "version": "0.5.2+26.3",
       "sha256": "be5c31841cbd9709fbb541e126b300766506cd23996c73161fb8d8e75fe41d93",
       "size": 58268
     },
     {
       "path": "mods/dragon-fases-wingstop-26.3.jar",
+      "id": "dragon_fases_wingstop",
+      "version": "1.0.1+26.3",
       "sha256": "ea8af204d5738bf81993b9a6211152624e8c5c6a8ce60abd603199bba92df46c",
       "size": 15796
     },
     {
       "path": "mods/dragones-multipasajero-26.3.jar",
+      "id": "dragones_multipasajero",
+      "version": "1.2.1+26.3",
       "sha256": "08f3a675af39d23b8e10ce38eefe9f52735f352bf09b3c958560c0fe5581435c",
       "size": 29144
     },
     {
       "path": "mods/dragones-progresivos-26.3.jar",
+      "id": "dragones_progresivos",
+      "version": "1.1.1+26.3",
       "sha256": "08fc5e114539b7c9afe35fb3ad39ad43a869c80c21ebe4a5b023fea0e6968af5",
       "size": 5128
     },
     {
       "path": "mods/dragons-revamped-2.0.2+26.3.jar",
+      "id": "dragons-revamped",
+      "version": "2.0.2+26.3",
       "sha256": "3fae4ea03829b73f914ab8a31aa95d545319d4eede1180c11cfa773c634b8bd0",
       "size": 1421343
     },
     {
       "path": "mods/dungeons-and-taverns-6.2.0.jar",
+      "id": "mr_dungeons_andtaverns",
+      "version": "6.2.0",
       "sha256": "d499e378524e116c17f1d74315f3914b7373e30bf009fc6e71b97061d7b6bc7e",
       "size": 42569145
     },
     {
       "path": "mods/dungeons-and-taverns-ancient-city-overhaul-4.jar",
+      "id": "mr_dungeons_andtavernsancientcityoverhaul",
+      "version": "4",
       "sha256": "3e2c33f0c823b24d5e42a8d147f4bf5b0d0703d45f01630ffa71536c4504c7b4",
       "size": 1202752
     },
     {
       "path": "mods/dungeons-and-taverns-ocean-monument-overhaul-2.3.jar",
+      "id": "mr_dungeons_andtavernsoceanmonumentoverhaul",
+      "version": "2.3",
       "sha256": "d3d90f3c4c382b83e302752b34ce5dea80084cac6d172d19ef1d9fe42fb1bb81",
       "size": 3262956
     },
     {
       "path": "mods/dungeons-and-taverns-stronghold-overhaul-3.0.1.jar",
+      "id": "mr_dungeons_andtavernsstrongholdoverhaul",
+      "version": "3.0.1",
       "sha256": "6a4f1857f4d294748993c7a0cc6fdee6af37b3c2c5a49220d57d9da9d9a392ef",
       "size": 2710723
     },
     {
       "path": "mods/dungeons-and-taverns-woodland-mansion-overhaul-2.2.1.jar",
+      "id": "mr_dungeons_andtavernswoodlandmansionoverhaul",
+      "version": "2.2.1",
       "sha256": "ce713ba90a406e088c840241bc0f165c6ea74e61bfd27b2e39644a607ec1e888",
       "size": 5917344
     },
     {
       "path": "mods/easy_mob_farm-fabric-26.3-11.0.0.jar",
+      "id": "easy_mob_farm",
+      "version": "11.0.0",
       "sha256": "8004f4c069ad0b157eb064487fbdcf2deedb61c8c6594fb59d2a273153543c1e",
       "size": 1195892
     },
     {
       "path": "mods/effortlessbuilding-fabric-26.3-4.3.jar",
+      "id": "effortlessbuilding",
+      "version": "4.3",
       "sha256": "7f5db6ca01a7ac40078f53e70b766aef09845817902c6a3c918b1c8b298a5bbd",
       "size": 661531
     },
     {
       "path": "mods/elytra-slot-continued-1.1.1+26.1.jar",
+      "id": "elytra_slot_continued",
+      "version": "1.1.1+26.1",
       "sha256": "203ab6935751b6ac5634206fd8175c69e18450cb86b6d2eede152369adf8f0fd",
       "size": 6528
     },
     {
       "path": "mods/emotecraft-for-MC26.3-3.5.0-b.build.179.jar",
+      "id": "emotecraft",
+      "version": "3.5.0-b.build.179",
       "sha256": "46e281d928c9806c06b73eb4185a185ff085a8dfa42c974c98b4251f7b12c8c8",
       "size": 2246411
     },
     {
       "path": "mods/emotes-desbloqueables-26.3.jar",
+      "id": "emotes_desbloqueables",
+      "version": "1.1.0+26.3",
       "sha256": "733a4e83f97a3b2ed0484ea10d95ad53fb8badfa28b42e7ae159006dbca77683",
       "size": 115488
     },
     {
       "path": "mods/enchantments-x-26.3.2.0.1.jar",
+      "id": "enchantments-x",
+      "version": "2.0.1",
       "sha256": "c2fff34260f79698697345b0e59792f3dc7272ae9c571a821150599843d928be",
       "size": 1199512
     },
     {
       "path": "mods/enderzoology-v26.3.1-mc26.3.x+fabric.jar",
+      "id": "enderzoology",
+      "version": "26.3.1",
       "sha256": "fd852a3183a983a2b19a33d5ead4f95c947c8eeaefee31c2cc8a7fa75e919df7",
       "size": 500947
     },
     {
       "path": "mods/escudo-energia-26.3.jar",
+      "id": "escudo_energia",
+      "version": "1.1.1+26.3",
       "sha256": "a9f0a07235a675dab0cbfb3d5c0f21a5d8d887200569570e8e6ca2c1349d68ae",
       "size": 30906
     },
     {
       "path": "mods/exploradores-26.3.jar",
+      "id": "exploradores",
+      "version": "1.0.0+26.3",
       "sha256": "aac2a70ae84dd3b9842bf3fa75ad58a400e46ceb1324bf1fa01f4b75ee1f7f1a",
       "size": 28051
     },
     {
       "path": "mods/ExplorersCompass-26.3-2.5.2-fabric.jar",
+      "id": "explorerscompass",
+      "version": "26.3-2.5.2-fabric",
       "sha256": "0524c71d3da36a249d8cf01745e2c60ebb5b7005515879f9efde9a329b9287cb",
       "size": 178009
     },
     {
       "path": "mods/Explorify v1.6.6.mod.jar",
+      "id": "explorify",
+      "version": "1.6.6",
       "sha256": "76aa6b3392b316c8bbc9f8a5005818bb882ceb8a2762a5971fb2d96414521a77",
       "size": 775401
     },
     {
       "path": "mods/fabric-api-0.170.0+26.3.jar",
+      "id": "fabric-api",
+      "version": "0.170.0+26.3",
       "sha256": "b09d2387498d66f1abaf68a88ad7d26e9f59d2a3eb75e6f7c4cd25b4972ce63b",
       "size": 1838256
     },
     {
       "path": "mods/fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar",
+      "id": "fabric-language-kotlin",
+      "version": "1.14.2+kotlin.2.4.21",
       "sha256": "fbdbf5286ab9d65fedb49e6e01c15e338ae303eb7b9d8c7423d0a9bcfe526ef9",
       "size": 8142878
     },
     {
       "path": "mods/FarmersDelight-26.3-3.6.30+refabricated.jar",
+      "id": "farmersdelight",
+      "version": "26.3-3.6.30+refabricated",
       "sha256": "930dcbc51aa2435d4345955aee7b2bbb5bc43c94c8d0859da703c645e9587269",
       "size": 3482244
     },
     {
       "path": "mods/ferritecore-9.0.0-fabric.jar",
+      "id": "ferritecore",
+      "version": "9.0.0",
       "sha256": "213966c72ed967acc7392beb28a866fba301ff56b9976c2e7801c2db7de6bf22",
       "size": 72677
     },
     {
       "path": "mods/ForgeConfigAPIPort-v26.3.1-mc26.3.x-Fabric.jar",
+      "id": "forgeconfigapiport",
+      "version": "26.3.1",
       "sha256": "95cc2bd7a943f910a54baf2f65acde301dcfb3d8aeff2c989c04c416d5a4a1cd",
       "size": 609574
     },
     {
       "path": "mods/forgeendertech-26.3.0.1-fabric-build.0125.jar",
+      "id": "forgeendertech",
+      "version": "26.3.0.1",
       "sha256": "97584e1f528e5b20df71000d737ce10cea4797b3efe45d7b3bda8cc2c76950ce",
       "size": 643923
     },
     {
       "path": "mods/friendsandfoes-fabric-5.0.9+mc26.3.jar",
+      "id": "friendsandfoes",
+      "version": "5.0.9",
       "sha256": "6bcc570587de8984b5881665e96cb45aeeb2e14fd1ef8957089fb9af8086bebe",
       "size": 4441771
     },
     {
       "path": "mods/FrozenLib-3.0.3-mc26.3-fabric.jar",
+      "id": "frozenlib",
+      "version": "3.0.3",
       "sha256": "c027f0ebeda588751d76d83662b7064c3d64533979dc5e5d7c8555bf18477514",
       "size": 2484428
     },
     {
       "path": "mods/frycmobvariants-7.6.1+26.3.jar",
+      "id": "frycmobvariants",
+      "version": "7.6.1+26.3",
       "sha256": "87bbafdbcbc8571c44dddb6f74fd7043312670ee75cb3dbfb25b0ad6a7b83088",
       "size": 290185
     },
     {
       "path": "mods/geckolib-fabric-26.3-5.5.7.jar",
+      "id": "geckolib",
+      "version": "5.5.7",
       "sha256": "0e397991dae6e1aee9a342f80b740fe4fef6d161dc8abe694c6a555317163f82",
       "size": 1191230
     },
     {
       "path": "mods/GlitchCore-fabric-26.3-26.3.0.0.5.jar",
+      "id": "glitchcore",
+      "version": "26.3.0.0.5",
       "sha256": "960fe29b20e2ac54333fa91712eb7be25638765febf38dd36c9234845e45f1b9",
       "size": 339788
     },
     {
       "path": "mods/goggles-procesado-26.3.jar",
+      "id": "goggles_procesado",
+      "version": "1.1.0+26.3",
       "sha256": "9de335c1a2426494308526eb49c2394ab1203048060afe01100e97c96efa6fd2",
       "size": 16983
     },
     {
       "path": "mods/graves-3.13.0+26.3.jar",
+      "id": "universal-graves",
+      "version": "3.13.0+26.3",
       "sha256": "db375ba358a978200fb9cd71b96b7a09bf40d30456d996dc5501cf9be691b097",
       "size": 772045
     },
     {
       "path": "mods/graveyard-FABRIC-4.0.0+mc26.3.jar",
+      "id": "graveyard",
+      "version": "4.0.0+mc26.3",
       "sha256": "9da9acf4745db3c7ff326190b35cc31a3d947a856a442962c2f376d963f3ee3f",
       "size": 11132850
     },
     {
       "path": "mods/grim-kingdoms-lost-structures-ruins-2.0.5.jar",
+      "id": "mr_grim_kingdomsloststructuresruins",
+      "version": "2.0.5",
       "sha256": "da198701997025c379e7a54ab04c39e9c5ee221f68e41d6edc4d50fc2dd4638d",
       "size": 9532627
     },
     {
       "path": "mods/gunner-range-26.3.jar",
+      "id": "gunner_range",
+      "version": "1.0.10+26.3",
       "sha256": "12dce3f5b6ad1ce9c101d8cafb113628bbf833760e81e65ab9d8b5c0f6de98b7",
       "size": 16363
     },
     {
       "path": "mods/hangglider-elytra-slot-26.3.jar",
+      "id": "hangglider_elytra_slot",
+      "version": "1.2.0+26.3",
       "sha256": "5c12d082d22911988780fb9c0e23d01c113dd0d2ef8cd6840896b6478aa5af15",
       "size": 42036
     },
     {
       "path": "mods/hangglider-v26.3.0-mc26.3.x+fabric.jar",
+      "id": "hangglider",
+      "version": "26.3.0",
       "sha256": "045334018d61784b1db9cc6e7f45f8930751dce15f899084287a43acb5f8ee61",
       "size": 112035
     },
     {
       "path": "mods/historial-equipo-26.3.jar",
+      "id": "historial_equipo",
+      "version": "1.0.0+26.3",
       "sha256": "2908873ad6249038540ded3738a28d18e2669f984d47606528301530c375896c",
       "size": 25353
     },
     {
       "path": "mods/hole_filler_mod_1.3.4-fabric-mc_26.3.jar",
+      "id": "hole_filler_mod",
+      "version": "1.3.4",
       "sha256": "a7dd0614626b57d92fe103805f1a4b698c401480e56025d1a38be1dc38e22b0d",
       "size": 741219
     },
     {
       "path": "mods/HopoBetterMineshaft-[26.3]-1.3.8.jar",
+      "id": "hopobettermineshaft",
+      "version": "1.3.8",
       "sha256": "6a672400d7b303c6a485a5ff0b3a4e33a3242e95ab13d43bd37bbe1b16acd992",
       "size": 6038186
     },
     {
       "path": "mods/HopoBetterRuinedPortals-[26.3]-1.5.2.jar",
+      "id": "hopobetterruinedportal",
+      "version": "1.5.2",
       "sha256": "b63400725d43a0447c3a4f6cb9d8f66ec6b0938eb022fed57f8d528f0663a828",
       "size": 436224
     },
     {
       "path": "mods/HopoBetterUnderwaterRuins-[26.3]-1.2.9.jar",
+      "id": "hopobetterunderwaterruins",
+      "version": "1.2.9",
       "sha256": "c32fc1d5da3c036b62ab2e98845bc1993f8c6f4edb84752d251c4266a144f35e",
       "size": 741104
     },
     {
       "path": "mods/ia-dragones-26.3.jar",
+      "id": "ia_dragones",
+      "version": "1.0.1+26.3",
       "sha256": "9123474c71c0f761c30a2981a8005969360fb1f265cffe908e898901f5d346b5",
       "size": 14494
     },
     {
       "path": "mods/iceandfire-fabric-2.1.13-beta.14-26.3.jar",
+      "id": "iceandfire",
+      "version": "2.1.13-beta.14+26.3",
       "sha256": "9ae2dd83a8f06c19106167234bebcfedbcb43d14c181b66767b319f99fdb534e",
       "size": 22291336
     },
     {
       "path": "mods/identidad-trimagos-26.3.jar",
+      "id": "identidad_trimagos",
+      "version": "1.0.0+26.3",
       "sha256": "71f4ee3f2f211c2ede5d7b49919528ba6236abc7b4b7576aa9c58316feb29bdb",
       "size": 2545
     },
     {
       "path": "mods/immersive_aircraft-fabric-1.4.12+26.3-unofficial.jar",
+      "id": "immersive_aircraft",
+      "version": "1.4.12+26.3-unofficial",
       "sha256": "eba2978623d665b8d33ebdb0f206e1b924214c67bc66afc60ca14c6f60cc5305",
       "size": 2465151
     },
     {
       "path": "mods/incubador-usos-26.3.jar",
+      "id": "incubador_usos",
+      "version": "1.1.0+26.3",
       "sha256": "f5cfac0cea40f34fdcd477f4ea3cf3bf94c2348f07d3001e9b58fbe2dfb4c8b5",
       "size": 3601
     },
     {
       "path": "mods/inventory-plus-3.1.0+26.3.jar",
+      "id": "inventoryplus",
+      "version": "3.1.0+26.3",
       "sha256": "224e65ca36765ffc80c55f48ddfd142c5a964c4f2d3f3a53b6685755176fca2e",
       "size": 358740
     },
     {
       "path": "mods/inventoryplus-ironchests-compat-26.3.jar",
+      "id": "inventoryplus_ironchests_compat",
+      "version": "1.0.0+26.3",
       "sha256": "d9c7e2f48e2226e62a61f68aa7a1cae6b339653a0a2ce6420fa7ba972111f561",
       "size": 15147
     },
     {
       "path": "mods/invrestore-0.2.2.jar",
+      "id": "invrestore",
+      "version": "0.2.2",
       "sha256": "77565c84eea2c264bad73875384c048bdc7d5f37462f79c7938d2a53961b0b78",
       "size": 208802
     },
     {
       "path": "mods/IronChests-3.0.0+26.3-Fabric.jar",
+      "id": "ironchest",
+      "version": "3.0.0+26.3",
       "sha256": "0c9dc320a091a44c7e0bcd6e1c96b15ad7c30ce5f94c1a66ec71ddb57a5a450c",
       "size": 137581
     },
     {
       "path": "mods/IronCore-1.0.0+26.3-Fabric.jar",
+      "id": "ironcore",
+      "version": "1.0.0",
       "sha256": "65c69b266f3907554d157cff7d89e7a47eba6d892dc2a348516dfdbbce02be8e",
       "size": 153706
     },
     {
       "path": "mods/IronWolfArmor-fabric-MC26.3-26.3.0.2.jar",
+      "id": "ironwolfarmor",
+      "version": "26.3.0.2",
       "sha256": "0af2f1beca5e95db21a3d146d3a700c8f824e7fb72b6c2b592e24c15e8c066aa",
       "size": 44153
     },
     {
       "path": "mods/itemframe-poser-1.8.3.jar",
+      "id": "frameposer",
+      "version": "1.8.3",
       "sha256": "51b5c1799b0fc8d6e1f93271fe686b26b3419421b9abe5d9303d7a1ff48a7db2",
       "size": 204445
     },
     {
       "path": "mods/Jade-mc26.3-Fabric-26.3.5.jar",
+      "id": "jade",
+      "version": "26.3.5+fabric",
       "sha256": "4899d6c60afa2af859b3a7e0824d0ef6b404f26458f831e3d877faa36be9af1c",
       "size": 1092685
     },
     {
       "path": "mods/jamlib-fabric-2.3.1+26.3.x.jar",
+      "id": "jamlib",
+      "version": "2.3.1+26.3.x",
       "sha256": "008da4bad204ae00d89a6de81e72e04b85f74d1c57132097f2f8b70d871ffd94",
       "size": 265050
     },
     {
       "path": "mods/jdturrets-fabric-26.3-1.0.3.jar",
+      "id": "jdturrets",
+      "version": "1.0.3",
       "sha256": "c9c67f0f45aae4d65bf9fc19a475ab23a56ad3a6ee715ba0c881dfb46043f675",
       "size": 202437
     },
     {
       "path": "mods/jefes-progresivos-26.3.jar",
+      "id": "jefes_progresivos",
+      "version": "1.2.1+26.3",
       "sha256": "ec628ea81bcce0fffdb582fa47940c4a6cc508b915465a858a5a2888297ff0bf",
       "size": 19574
     },
     {
       "path": "mods/jeg-mejoras-26.3.jar",
+      "id": "jeg_mejoras",
+      "version": "1.6.5+26.3",
       "sha256": "9ad7010635a71e619d142427b621e250c8d480949d34abeb58d86f2a0d166c87",
       "size": 895765
     },
     {
       "path": "mods/jegn-1.8.4+fabric26.3.jar",
+      "id": "jeg",
+      "version": "1.8.4",
       "sha256": "db644af9d38569cece70e98f7d126c25dbfb04d361bb1ac7fbf8ce89213774a9",
       "size": 16858753
     },
     {
       "path": "mods/jei-26.3-fabric-31.17.0.93.jar",
+      "id": "jei",
+      "version": "31.17.0.93",
       "sha256": "4a36d90f95459eefe8f3ad2aa3863ec49fe0cdf923282fab8acddee9be6fa5c7",
       "size": 4773709
     },
     {
       "path": "mods/jei-favoritos-servidor-26.3.jar",
+      "id": "jei_favoritos_servidor",
+      "version": "1.4.2+26.3",
       "sha256": "d6b1fb5ecef994a0fd05e348af5768b27aa4decf1ee18099af094ed93775464d",
       "size": 148868
     },
     {
       "path": "mods/jukebox-multijugador-26.3.jar",
+      "id": "jukebox_multijugador",
+      "version": "1.0.0+26.3",
       "sha256": "5bba775edf4064a6accaaeb541d03789effa451f25f7597e0e8cf89c8c42b274",
       "size": 3640
     },
     {
       "path": "mods/Katters Structures v2.9.jar",
+      "id": "mr_katters_structures",
+      "version": "2.9",
       "sha256": "0f0abadfc1a42abedcc53cffdc312fc6e0c96ea4c44b939d05254227b5b57fed",
       "size": 5523292
     },
     {
       "path": "mods/keybindery-1.3.0+26.3.jar",
+      "id": "keybindery",
+      "version": "1.3.0+26.3",
       "sha256": "92d52fbbf8c19369c6c0f1ca3c13fa476b63b41e4af5ae217f39c8103dbc083b",
       "size": 2337857
     },
     {
       "path": "mods/khazodacore-fabric-1.0.4+26.3.jar",
+      "id": "khazodacore",
+      "version": "1.0.4+26.3",
       "sha256": "96e39b52e922c9c75a61a7c4671845e5385a63c6f4cb23494fe61668fdda0aeb",
       "size": 98239
     },
     {
       "path": "mods/krypton-0.3.2.jar",
+      "id": "krypton",
+      "version": "0.3.2",
       "sha256": "0b4a648b9c2f048247f849712aff58b2bac5b27b60c0072bb6bf493ad8b79fef",
       "size": 268849
     },
     {
       "path": "mods/kung-fu-kitty-26.3-fabric-1.0.0.jar",
+      "id": "punchingcats",
+      "version": "1.0.0",
       "sha256": "1aa289c80d00375a1856ecacb5086d6148f19f085720689d44e365826ed14ce4",
       "size": 13339278
     },
     {
       "path": "mods/ledger-1.3.25.jar",
+      "id": "ledger",
+      "version": "1.3.25",
       "sha256": "d2433b5c314bfd2a04bc41d77007a0382e219c9173a6de541184c8da6851f260",
       "size": 20043547
     },
     {
       "path": "mods/letmedespawn-fabric-26.3-1.26.11.1.jar",
+      "id": "letmedespawn",
+      "version": "1.26.11.1",
       "sha256": "c8229fa00f7ecce42457b4cc8234743fc87bc2186903e7ae6ebc9741907468ec",
       "size": 30356
     },
     {
       "path": "mods/limite-bundle-26.3.jar",
+      "id": "limite_bundle",
+      "version": "1.0.0+26.3",
       "sha256": "1f359a76f300d087d4717a3411cf9b024ac77b909f3a01d615cb77776170f103",
       "size": 2463
     },
     {
       "path": "mods/lithium-fabric-0.26.3+mc26.3.jar",
+      "id": "lithium",
+      "version": "0.26.3+mc26.3",
       "sha256": "103b6aab3932f119155565254a3f33b1be0da26b9bf7a5eec24851542144fc78",
       "size": 919892
     },
     {
       "path": "mods/lithostitched-2.0.8-fabric-26.3.jar",
+      "id": "lithostitched",
+      "version": "2.0.8",
       "sha256": "5cc13c4900d8f8708efa95c8cf2fd7b579e0bed0dc38a531c9f392ecbe51ff78",
       "size": 1056586
     },
     {
       "path": "mods/lootr-conversion-recovery-26.3.jar",
+      "id": "lootr_conversion_recovery",
+      "version": "1.0.0",
       "sha256": "a4da116d06f627c4e10ef32912e1796016fc2c3c708a70bb0fd6cba65b3d295c",
       "size": 2896
     },
     {
       "path": "mods/lootr-fabric-26.3-1.25.42.124.jar",
+      "id": "lootr",
+      "version": "1.25.42.124",
       "sha256": "88383b9df64f033668f92573d8af5448955f419e5171228d2ad80c91e8e83a30",
       "size": 1567162
     },
     {
       "path": "mods/manic-miner-1.2.0-26.3.jar",
+      "id": "manic-miner",
+      "version": "1.2.0-26.3",
       "sha256": "48c9d6c198363474e381721563199a3d8767cd358eb282d929377972928bcc25",
       "size": 54932
     },
     {
       "path": "mods/manic-miner-nether-26.3.jar",
+      "id": "manic_miner_nether",
+      "version": "1.0.0+26.3",
       "sha256": "bad4c48eda8c963ad3a286ee68bbac784139b2f7e7097e0e4dcde99de5433f11",
       "size": 2974
     },
     {
       "path": "mods/marcadores-por-mundo-26.3.jar",
+      "id": "marcadores_por_mundo",
+      "version": "1.0.0+26.3",
       "sha256": "a59d04ad5ff962bff09639273ec401d5ffcc19dc0e015b036e814e9e392f4daf",
       "size": 3113
     },
     {
       "path": "mods/mas-endermen-26.3.jar",
+      "id": "mas_endermen",
+      "version": "1.0.0+26.3",
       "sha256": "c664d428c7822bc6e22a0b5113da15b7e7b292c523d031d8bfb7a05ba9821437",
       "size": 48592
     },
     {
       "path": "mods/mcw-bridges-3.1.2-mc26.3fabric.jar",
+      "id": "mcwbridges",
+      "version": "3.1.2",
       "sha256": "10b3b5a40f47fbd367c7860e53d361d0e67877654508fb5ef42950518dbbc050",
       "size": 683015
     },
     {
       "path": "mods/mcw-doors-1.1.5-mc26.3fabric.jar",
+      "id": "mcwdoors",
+      "version": "1.1.5",
       "sha256": "b3c64f8edf800171dbc69004dc395c90eb3bf2ebef15ebbea1cb7852c2ddadfb",
       "size": 1496115
     },
     {
       "path": "mods/mcw-fences-1.2.1-mc26.3fabric.jar",
+      "id": "mcwfences",
+      "version": "1.2.1",
       "sha256": "a27fb14e30b8c5ce3fc224a010dc8dabbac4804bfc888ad5ca32682a8d371dcb",
       "size": 668316
     },
     {
       "path": "mods/mcw-furniture-3.4.2-mc26.3fabric.jar",
+      "id": "mcwfurnitures",
+      "version": "3.4.1",
       "sha256": "cf5cd30cb19976260803427b6ff47a8dfbf770bab2fd15863bdf29a3fc1a36af",
       "size": 2351343
     },
     {
       "path": "mods/mcw-holidays-1.1.3-mc26.3fabric.jar",
+      "id": "mcwholidays",
+      "version": "1.1.3",
       "sha256": "e472f5acf50d9ffae340f22cb41303d261344b68cf423a7d2fe43d75e06bc33d",
       "size": 1025154
     },
     {
       "path": "mods/mcw-lights-1.1.5-mc26.3fabric.jar",
+      "id": "mcwlights",
+      "version": "1.1.5",
       "sha256": "88f0413c708a8c747c6acf95513b85d3ab597ce8bcfefce2f0fd7a8a07532766",
       "size": 510519
     },
     {
       "path": "mods/mcw-paintings-1.1.0-mc26.3fabric.jar",
+      "id": "mcwpaintings",
+      "version": "1.1.0",
       "sha256": "9593166493e91fb1daacae8ba2838a30ade1c44fc02817412c421b1573d8874f",
       "size": 179319
     },
     {
       "path": "mods/mcw-paths-1.1.1-mc26.3fabric.jar",
+      "id": "mcwpaths",
+      "version": "1.1.1",
       "sha256": "372260f9a3a9b83d8348d297e61e46d80739d2cb6f8d5e175194e7e66cb4bc8f",
       "size": 743175
     },
     {
       "path": "mods/mcw-roofs-2.3.3-mc26.3fabric.jar",
+      "id": "mcwroofs",
+      "version": "2.3.2",
       "sha256": "03c6ebcad1e7bd61329b82274096e96fd3c5dfa2e8b6e4d14d35f38742a153b0",
       "size": 1805356
     },
     {
       "path": "mods/mcw-stairs-1.0.2-mc26.3fabric.jar",
+      "id": "mcwstairs",
+      "version": "1.0.2",
       "sha256": "f83f685baf6347e8b63e20314ca148df7272de3d4ab0423c95ab5c5f6c00b9d2",
       "size": 531385
     },
     {
       "path": "mods/mcw-trapdoors-1.1.5-mc26.3fabric.jar",
+      "id": "mcwtrpdoors",
+      "version": "1.1.5",
       "sha256": "5aabe2b75023e641cd802ac833a3438b4530934fb3e6e4211171fbf350440263",
       "size": 673140
     },
     {
       "path": "mods/mcw-windows-2.4.3-mc26.3fabric.jar",
+      "id": "mcwwindows",
+      "version": "2.4.3",
       "sha256": "84e11f8259c42a0819071963c0aab280daf8d96fec5cf8c032cd4fb7ea97a8ac",
       "size": 1394517
     },
     {
       "path": "mods/mcwbetters-fabric-26.3-1.6.jar",
+      "id": "mcwbetters",
+      "version": "26.3-1.6",
       "sha256": "89a6706db188e28c7317214d3d64658eec250488fbc678af9630fedff6d37283",
       "size": 12937849
     },
     {
       "path": "mods/mcwbiomesoplenty-fabric-26.3-1.6.jar",
+      "id": "mcwbiomesoplenty",
+      "version": "26.3-1.6",
       "sha256": "6c1ddbd3ce2b3b1e46022eea89cf4cec94b7a79c6f59e7b6e831ffd596d48394",
       "size": 8917914
     },
     {
       "path": "mods/menukit-7.2.0+26.3.jar",
+      "id": "menukit",
+      "version": "7.2.0+26.3",
       "sha256": "07bc8f77c93ad42597a75b5bdb8b001870a9d8f282f9060249b8417b7f50b3a5",
       "size": 602756
     },
     {
       "path": "mods/mezz_config-26.3-fabric-0.6.9.jar",
+      "id": "mezz_config",
+      "version": "0.6.9",
       "sha256": "d17c4c6a6ff000a95ea1064fe2220c9afef9ddde907ae31bfa10ea6429b4a6ff",
       "size": 388658
     },
     {
       "path": "mods/midnightlib-fabric-1.10.1+26.3.jar",
+      "id": "midnightlib",
+      "version": "1.10.1",
       "sha256": "487ddba412d4324a40cfe91b212056980efca4280452d398528efe0e6d03bdf5",
       "size": 66720
     },
     {
       "path": "mods/minecart-speed-1.0.3.jar",
+      "id": "minecart-speed",
+      "version": "1.0.3",
       "sha256": "26849c7105eaa2461c13994d04314bed32945d0f9c80f6d99df2091dc022dd3c",
       "size": 18711
     },
     {
       "path": "mods/mini-zoologico-26.3.jar",
+      "id": "mini_zoologico",
+      "version": "1.0.0+26.3",
       "sha256": "9e2645f1b94b59d08c6a70f2066561e609d255c23ed22e4d1dc82869d39926e0",
       "size": 38631
     },
     {
       "path": "mods/mobfarmingsupplies-26.3.0.7-fabric.jar",
+      "id": "mobfarmingsupplies",
+      "version": "26.3.0.7",
       "sha256": "6cbe3971d1f79ecf7e03c1d3b9c0835689db97645ea49e2ce46170151958ba05",
       "size": 2272516
     },
     {
       "path": "mods/mobs-sin-armas-26.3.jar",
+      "id": "mobs_sin_armas",
+      "version": "1.0.0+26.3",
       "sha256": "9e49d4fc03d88bcd71ba49d69092602255145a2f245620da68a2c10cbf9a2cb3",
       "size": 2676
     },
     {
       "path": "mods/mobstacker-fabric-26.3-1.26.10.1.jar",
+      "id": "mobstacker",
+      "version": "1.26.10.1",
       "sha256": "8a50787ffe56fe98574276a0f1433797a9eb838eeeab63b0c3099e7d03d642ec",
       "size": 522349
     },
     {
       "path": "mods/MoogsEndStructures-universal-1.21-2.2.1.jar",
+      "id": "mes",
+      "version": "2.2.1",
       "sha256": "cd6c217a9fba06d417274dab549b7578b6ffba0bb92f0a929857b31f922f4ddf",
       "size": 3362389
     },
     {
       "path": "mods/MoogsNetherStructures-universal-1.21-3.2.2.jar",
+      "id": "mns",
+      "version": "3.2.2",
       "sha256": "95be1a083cfddd093fb928013b6f2484d08d369b3f9504ebbff4015f707efad0",
       "size": 5048651
     },
     {
       "path": "mods/MoogsSoaringStructures-universal-1.21-2.3.1.jar",
+      "id": "mss",
+      "version": "2.3.1",
       "sha256": "98697c180fcccd1905a350a12c7fd63350eca254e5f7c996422ae0613313a45b",
       "size": 5073317
     },
     {
       "path": "mods/MoogsStructureLib-fabric-26.3-4.1.1.jar",
+      "id": "moogs_structures",
+      "version": "4.1.1+fabric",
       "sha256": "125757d318ec2fd88559e6197124735748aa1d1c0ffaa636af54b93e409016e0",
       "size": 1188378
     },
     {
       "path": "mods/MoogsVoyagerStructures-universal-1.21-5.2.1.jar",
+      "id": "mvs",
+      "version": "5.2.1",
       "sha256": "a447541e32ecee3f9649dc6165b241e93db23f9d08e8d8f9e097c180468bff22",
       "size": 2346700
     },
     {
       "path": "mods/MoreCreepers-fabric-26.3-1.1.1.jar",
+      "id": "morecreepers",
+      "version": "1.1.1",
       "sha256": "1dcd584e1c17d8863b5eec175bb917f0fdf3e7160a2548cd25e1e2d111ce21ab",
       "size": 1511956
     },
     {
       "path": "mods/muchmoredungeons-fabric-26.3-2.0.1.jar",
+      "id": "muchmoredungeons",
+      "version": "2.0.1",
       "sha256": "7b29ec7954a1f23921f326073a88c3e63e3c471e178160cb26f3d4be5bd65eb0",
       "size": 588531
     },
     {
       "path": "mods/mutantmonsters-v26.3.3-mc26.3.x+fabric.jar",
+      "id": "mutantmonsters",
+      "version": "26.3.3",
       "sha256": "88e3fc33e29bf65a8085ca68cad0ee88ba4f3d51a0292fbc7849354203ffaf44",
       "size": 1369671
     },
     {
       "path": "mods/naturalist-2.0.7-fabric-26.3.jar",
+      "id": "naturalist",
+      "version": "2.0.7",
       "sha256": "f496cdaf1d82e6855ddca5c0c1bd670d99f78da6b76d6ab3f51959efbb3d0430",
       "size": 11406776
     },
     {
       "path": "mods/naturalist-whale-fix-26.3.jar",
+      "id": "naturalist_whale_fix",
+      "version": "1.0.0+26.3",
       "sha256": "ed126f8bd75be73ae304f9e4c4bd3d8aceb83fc587496f7b3a209522339fdfcb",
       "size": 7277
     },
     {
       "path": "mods/NaturesCompass-26.3-2.5.1-fabric.jar",
+      "id": "naturescompass",
+      "version": "26.3-2.5.1-fabric",
       "sha256": "ea2ec4407489fea9662759c1693ca911ed3f6cdf7b558102e6ecbe77d4c97618",
       "size": 232647
     },
     {
       "path": "mods/neruina-3.3.5+26.3-fabric.jar",
+      "id": "neruina",
+      "version": "3.3.5",
       "sha256": "7e4269123560281583efe5fdd571af2bf75fbfca846c77e3d7cd779a65c8f648",
       "size": 1811429
     },
     {
       "path": "mods/nether-seed-26.3.jar",
+      "id": "nether_seed",
+      "version": "1.0.0+26.3",
       "sha256": "ddf331bb60e4fbad5173e73a63b4f26a8ef6d173b0ac7dc0358101b76e40f776",
       "size": 4550
     },
     {
       "path": "mods/PartyFlames-2.0.1-1.26.3.jar",
+      "id": "party-flame",
+      "version": "2.0.1-1.26.3",
       "sha256": "4a7e1c21984b00c33b2f4c5f4acb345624470cb2997b850d6156286a7628656f",
       "size": 115776
     },
     {
       "path": "mods/PartySpore-2.1.1-1.26.3.jar",
+      "id": "party-spore",
+      "version": "2.1.1-1.26.3",
       "sha256": "a6536ef10cd108a977d9a2e16b523fef4929616462d95a8bc9fc7b6545cee0f4",
       "size": 95880
     },
     {
       "path": "mods/peleas-gatos-26.3.jar",
+      "id": "peleas_gatos",
+      "version": "1.0.1+26.3",
       "sha256": "c09459a019908e6987d4a68428503c39e2854545ad704ee56bf615b0b174fe37",
       "size": 4577
     },
     {
       "path": "mods/perros-amigos-26.3.jar",
+      "id": "perros_amigos",
+      "version": "2.4.6+26.3",
       "sha256": "772d226b3e07f2c874090f39b1bd7b82757973e272c9bae7c8475e76c574b811",
       "size": 72016
     },
     {
       "path": "mods/persistent-mining-26.3.jar",
+      "id": "persistent_mining",
+      "version": "1.0.4+26.3",
       "sha256": "f454944b5e78314a20a957274f928af4325e9ae80befbd23271703fbdc6d9001",
       "size": 16357
     },
     {
       "path": "mods/pet-armor-26.3.jar",
+      "id": "pet-armor",
+      "version": "2.0.1+26.3",
       "sha256": "66c9812310318391d7d62d9ad25bb2bdecbc4e2943b06d1371f3f4fa85bec886",
       "size": 113575
     },
     {
       "path": "mods/petprotect-fabric-26.3-2.0.0.jar",
+      "id": "petprotect",
+      "version": "2.0.0",
       "sha256": "277b70fec2666e0fc76f238e9db6cef4e5846aeccf912f2e4e281964eeffa201",
       "size": 17496
     },
     {
       "path": "mods/phonon-fabric-26.3-0.4.0+mc26.3.jar",
+      "id": "phonon",
+      "version": "0.4.0+mc26.3",
       "sha256": "1f1578671ad25781d237126a213b8d16b8fd52fe1e09780eebd9e44971b968cd",
       "size": 464994
     },
     {
       "path": "mods/photoalbum-1.6.0.jar",
+      "id": "photoalbum",
+      "version": "1.6.0",
       "sha256": "88e3427b0249c4e64c68ff71dd94bd874cee8b16561205a2bf4036066d4e7f85",
       "size": 965670
     },
     {
       "path": "mods/Ping-fabric-26.3-1.17.0.jar",
+      "id": "ping",
+      "version": "1.17.0",
       "sha256": "7b3323bbe916375a0b9f7661f71d19a45586ebb25aeb1ef701e24f7323446db4",
       "size": 187546
     },
     {
       "path": "mods/ping-guia-26.3.jar",
+      "id": "ping_guia",
+      "version": "1.0.1+26.3",
       "sha256": "7655c4bd756321227e994a16900b56f7d3e0f24e1eb22de0bbdffe69c8aa23a0",
       "size": 9534
     },
     {
       "path": "mods/placeholder-api-3.2.0+26.3.jar",
+      "id": "placeholder-api",
+      "version": "3.2.0+26.3",
       "sha256": "d9a5351b42a8d79cfc2e7f2a471472f9e4dff3b13874c8d420dbb93600b91a85",
       "size": 254959
     },
     {
       "path": "mods/PlayerAnimationLibMerged-1.2.9+mc.26.3.jar",
+      "id": "player_animation_library",
+      "version": "1.2.9+mc.26.3",
       "sha256": "4e9e78a1607223342566978b9c3522172879d1aa08412a6c3072468a60c57035",
       "size": 411384
     },
     {
       "path": "mods/plushables-fabric-2.6.1+26.3.jar",
+      "id": "plushables",
+      "version": "2.6.1+26.3",
       "sha256": "7a20ea933f5b4d589d1d6c6594cd28c4e3aced0e7a100d3257447d1c527a7523",
       "size": 544530
     },
     {
       "path": "mods/plushie_friends-1.0.3+26.3-fabric.jar",
+      "id": "plushie_friends",
+      "version": "1.0.3",
       "sha256": "c78a3139461fb9882479668aea4e16f17fe7aac6c85315debea8e2e39252d568",
       "size": 102252
     },
     {
       "path": "mods/polymer-bundled-0.18.4+26.3.jar",
+      "id": "polymer-bundled",
+      "version": "0.18.4+26.3",
       "sha256": "66ae7528b57278fa2f0ffe2c4a94842af13350176d948532be67c9d25f05947f",
       "size": 1420031
     },
     {
       "path": "mods/potionring-fabric-26.3-26.3-2.0.jar",
+      "id": "potionring",
+      "version": "26.3-2.0",
       "sha256": "88fb237a4e435726bc236fb39b0c742942336ee1c8692ecbb253b71e1f648e16",
       "size": 106342
     },
     {
       "path": "mods/potionstacking-1.1.5-26.3.jar",
+      "id": "potionstacking",
+      "version": "1.1.5-26.3",
       "sha256": "c10aed71b6072627365d3197e004fe110b7b20785140ef9874d9310f1a1c1c0b",
       "size": 11382
     },
     {
       "path": "mods/PrickleMC-fabric-MC26.3-26.3.0.2.jar",
+      "id": "prickle",
+      "version": "26.3.0.2",
       "sha256": "87e1559cdb66684784e25eb08e096f6918e81f6b3c473588a491295ea8bf9682",
       "size": 85386
     },
     {
       "path": "mods/progreso-relleno-26.3.jar",
+      "id": "progreso_relleno",
+      "version": "1.1.0+26.3",
       "sha256": "ca7cbb3af5d17d80b5be88a97545d5ea5a9f1666354d972826f041d3ddef9ed5",
       "size": 22299
     },
     {
       "path": "mods/proper-pet-tp-1.2.6.jar",
+      "id": "proper-pet-tp",
+      "version": "1.2.6",
       "sha256": "72a94b8a7e896b9019e02c207ed71b9d06ab3485c259e42de12f2e22a54341af",
       "size": 39592
     },
     {
       "path": "mods/proyectos-26.3.jar",
+      "id": "obras",
+      "version": "1.5.2+26.3",
       "sha256": "1ec2f4c7392aaee4ff9dc96a19f5321ccd3b55dbf536fd858490534826dd0ed8",
       "size": 145605
     },
     {
       "path": "mods/puestos-cercanos-26.3.jar",
+      "id": "puestos_cercanos",
+      "version": "1.0.0+26.3",
       "sha256": "2787b23ae2a37692078cdc1cf6402945f50e028792854734fea2fefc5c940c79",
       "size": 6450
     },
     {
       "path": "mods/puffish_attributes-0.8.3-26.3-fabric.jar",
+      "id": "puffish_attributes",
+      "version": "0.8.3",
       "sha256": "9c37ae22f7a5160b5a8a38f0cebc6cd4fea085c46900b24435113de5b8fd712d",
       "size": 45742
     },
     {
       "path": "mods/puzzleslib-v26.3.19-mc26.3.x+fabric.jar",
+      "id": "puzzleslib",
+      "version": "26.3.19",
       "sha256": "b62a832449faeddf8025813514c746104420cd6e7fd17ac758d190866039906b",
       "size": 1097860
     },
     {
       "path": "mods/rampart-fabric-1.1.0-26.3.jar",
+      "id": "rampart",
+      "version": "1.1.0+26.3",
       "sha256": "9187931f179c42d0a0a3bd26d2fdf12561eba126c18c38c24a705514b5b4bbd8",
       "size": 98522
     },
     {
       "path": "mods/ranged_weapon_api-fabric-4.0.0+26.3.jar",
+      "id": "ranged_weapon_api",
+      "version": "4.0.0+26.3",
       "sha256": "61c7551c46ccb078f4278df21a2417c06f02b958b51a55b43160060598a976af",
       "size": 158362
     },
     {
       "path": "mods/reanimacion-mascotas-26.3.jar",
+      "id": "reanimacion_mascotas",
+      "version": "1.0.0+26.3",
       "sha256": "dc13a5a14da83d18ea6cd961b5c56553a1a1e5bb89dbf45e33f7a335a7e7f9c2",
       "size": 10635
     },
     {
       "path": "mods/reaparicion-inmediata-26.3.jar",
+      "id": "reaparicion_inmediata",
+      "version": "1.0.0+26.3",
       "sha256": "083ef317e4c96eef8600e587176154cea776776dc77f7fa7aa3233e53e9f401f",
       "size": 2093
     },
     {
       "path": "mods/reciclaje-create-26.3.jar",
+      "id": "reciclaje_create",
+      "version": "1.0.0+26.3",
       "sha256": "c84aa8cc7e9d2d8605e09849bc3486b977c5adfe65f9574d93d4f9dff1008ba4",
       "size": 17076
     },
     {
       "path": "mods/redomesticate-2.2.0+26.3-fabric.jar",
+      "id": "redomesticate",
+      "version": "2.2.0+26.3",
       "sha256": "93e1fae686d6e29824f739570f44a47f47d7a4fabb884d833b2b66ef6f85b0c7",
       "size": 1080608
     },
     {
       "path": "mods/registro-lag-26.3.jar",
+      "id": "registro_lag",
+      "version": "1.0.0+26.3",
       "sha256": "74ec07534bdb1c8a8a616d4502e579acc6e902e3c1a9fb0a92f402c7b77f5d13",
       "size": 6771
     },
     {
       "path": "mods/relleno-seguro-26.3.jar",
+      "id": "relleno_seguro",
+      "version": "1.1.1+26.3",
       "sha256": "39b3720924d0f3a2fff66e42412a58d8be85439bc9890d919cb7fd45b63fcbc6",
       "size": 11970
     },
     {
       "path": "mods/reload-sync-26.3.jar",
+      "id": "reload_sync",
+      "version": "1.0.0+26.3",
       "sha256": "0109f565ad5469744ced04ce8110c16d11a3bb0a8db0105b9f915615906496fe",
       "size": 3298
     },
     {
       "path": "mods/repurposed_structures-7.8.6+26.3-fabric.jar",
+      "id": "repurposed_structures",
+      "version": "7.8.6+26.3-fabric",
       "sha256": "d27d0c522981381d97a62d2a20859641bdbfc831b47a1d2d1fd7e5cdb42b2b0a",
       "size": 8917650
     },
     {
       "path": "mods/ResourcefulConfig-6.0.2.jar",
+      "id": "resourcefulconfig",
+      "version": "6.0.2",
       "sha256": "88ee9fe629e0dfe77306907634e6e8ada164a1a20ff1e2f03968421ea68777d1",
       "size": 444092
     },
     {
       "path": "mods/ResourcefulLib-6.0.1.jar",
+      "id": "resourcefullib",
+      "version": "6.0.1",
       "sha256": "1404364c53fdd2f5c966dc6d2c20595073eae3a97a07756cbbf97a12e99dddcd",
       "size": 460352
     },
     {
       "path": "mods/rightclickharvest-fabric-4.6.2+26.3.x.jar",
+      "id": "rightclickharvest",
+      "version": "4.6.2+26.3.x",
       "sha256": "27d20ed4c41e4eb0fae82b6d7164ba739b8330b028da078ffbc580052538e4bb",
       "size": 280022
     },
     {
       "path": "mods/rocket-fire-fix-26.3.jar",
+      "id": "rocket_fire_fix",
+      "version": "1.0.0+26.3",
       "sha256": "7bf53f04b2f31b393901542ac7bdb7667d355a366e1105602aabe076ba6366de",
       "size": 3682
     },
     {
       "path": "mods/salida-bamboo-hopper-26.3.jar",
+      "id": "salida_bamboo_hopper",
+      "version": "1.0.0+26.3",
       "sha256": "ffa580960e23e680696b028aa27218ce46caff5f78be4ef725fff80d629dd3c6",
       "size": 4898
     },
     {
       "path": "mods/ScalableLux-fabric-mc26.3-0.3.0-alpha.0.7-all.jar",
+      "id": "scalablelux",
+      "version": "0.3.0-alpha.0.7+26.3",
       "sha256": "d9f1f3d07fb6b62203e2105a33da9624776e88d50864dc6c43dcc1cac1e0f0ab",
       "size": 192490
     },
     {
       "path": "mods/server_waypoint-4.0.1-fabric-mc26.3.jar",
+      "id": "server_waypoint",
+      "version": "4.0.1",
       "sha256": "42f126f13d888596c708a91acb9f107600db35ea7ac427e18c5c34ce9af5dd77",
       "size": 2661736
     },
     {
       "path": "mods/servercore-fabric-1.5.21+26.3.jar",
+      "id": "servercore",
+      "version": "1.5.21+26.3",
       "sha256": "f5dd290ff50f69a24b5ca73e9e8b444210d171c8ae0df3eff2b2f5d0c5e73d14",
       "size": 899475
     },
     {
       "path": "mods/shogi-fabric-26.3-26.3.0.3.jar",
+      "id": "shogi",
+      "version": "26.3.0.3",
       "sha256": "83647820a2a12de7098ec44b0382d8fb847c43f20c500c66b88aab230d2099c7",
       "size": 466899
     },
     {
       "path": "mods/silly-goose-1.1.0-26.3.jar",
+      "id": "silly-goose",
+      "version": "1.1.0",
       "sha256": "37cf34d5aaa157b1617b747edcd02361568ccadc444f446bdbeab3468ecc7357",
       "size": 401547
     },
     {
       "path": "mods/simplehats-fabric-26.3-0.4.1.jar",
+      "id": "simplehats",
+      "version": "0.4.1",
       "sha256": "2a7be097200f3b606275644bd8469a4e865e018f81f972e7e966488ccde4dcb3",
       "size": 1529831
     },
     {
       "path": "mods/SkniroFurniture-1.6.4-26.3-Fabric.jar",
+      "id": "skniro_furniture",
+      "version": "1.6.4-26.3-Fabric",
       "sha256": "2f1571f5737b1ca459251bc81a9327cef9f34c99e95c4b615e714dfdb31ee888",
       "size": 9601762
     },
     {
       "path": "mods/slotkit-1.1.1+26.3.jar",
+      "id": "slotkit",
+      "version": "1.1.1+26.3",
       "sha256": "2a9feac48f005e962b1cf4594324fb8b1b1331c3c31b5b613a791a20e859c1db",
       "size": 531057
     },
     {
       "path": "mods/spark-1.10.187-fabric.jar",
+      "id": "spark",
+      "version": "1.10.187",
       "sha256": "bce92578619e88a77915158d2cbbfefa1565bf315d83c5cb5a6a0a9de0f567f5",
       "size": 3850792
     },
     {
       "path": "mods/spawners-activos-26.3.jar",
+      "id": "spawners_activos",
+      "version": "1.0.7+26.3",
       "sha256": "65340507f8cfca84abbcb32a1b23ed90a070c6176d51fb4d187b1541203c5e0c",
       "size": 7549
     },
     {
       "path": "mods/SpiderOverhaul-0.1.0-Fabric-v26.3.jar",
+      "id": "spider-overhaul",
+      "version": "0.1.0-Fabric-v26.3",
       "sha256": "742e6518214b2cff9dcdcda0f82175cadfd64b490a5011af8d33a1936c2113f1",
       "size": 565985
     },
     {
       "path": "mods/storagedelight-26.10.05-26.3-fabric.jar",
+      "id": "storagedelight",
+      "version": "26.10.05-26.3-fabric",
       "sha256": "b8bc866b64c1fae01ba4164a60307b0afaec893ec7ed80dbcbbff63084f165d4",
       "size": 1048365
     },
     {
       "path": "mods/stormiespiders-fabric-26.3-3.3.1.jar",
+      "id": "stormiespiders",
+      "version": "3.3.1",
       "sha256": "a816c07f3e6101c35edc9cd8155dbe4ec592076aed322ce1795ee14ce31be913",
       "size": 1625694
     },
     {
       "path": "mods/Structory_26.3_v1.3.18+26.3.jar",
+      "id": "structory",
+      "version": "1.3.18+26.3",
       "sha256": "27f8a13e26c241448e4a5a821db2c2b017942d0103e01d099347c040144200a3",
       "size": 1261901
     },
     {
       "path": "mods/Structory_Towers_26.3_v1.0.19+26.3.jar",
+      "id": "structory_towers",
+      "version": "1.0.19+26.3",
       "sha256": "07d31840a122b9aa5c8b0479daffb85bb76cf157a294244b538298b6268e853e",
       "size": 483525
     },
     {
       "path": "mods/structureexplorer-1.1.5+26.3-fabric.jar",
+      "id": "structureexplorer",
+      "version": "1.1.5+26.3-fabric",
       "sha256": "fc4d8a07cc904836acb1ec544b1bf4039dda45ec1c68111bb187e23e192a4a8e",
       "size": 47574
     },
     {
       "path": "mods/supermartijn642corelib-1.1.26d-fabric-mc26.3.jar",
+      "id": "supermartijn642corelib",
+      "version": "1.1.26+d",
       "sha256": "59e92829fa9f569c6ee79540916bc89460dccd028108fe63c32634fdf089f6c7",
       "size": 715275
     },
     {
       "path": "mods/syncmatica-fabric-26.3-0.3.20.jar",
+      "id": "syncmatica",
+      "version": "0.3.20",
       "sha256": "ec1f272c1f640d9d9c161f9969cfddafae94e705679b22c0f767a9ea256f20b4",
       "size": 633198
     },
     {
       "path": "mods/syrup_library-0.6.0+26.3-fabric.jar",
+      "id": "syrup_library",
+      "version": "0.6.0",
       "sha256": "387f87cf4e7cb69af2100fc714e6f85a76e117639dc819df079a53962c357a7d",
       "size": 228698
     },
     {
       "path": "mods/t_and_t-fabric-neoforge-1.13.13.jar",
+      "id": "t_and_t",
+      "version": "1.13.13",
       "sha256": "2336815d788efc2dfcd545986cfb507c4a9dc026da1c1aaf646305f58a74155c",
       "size": 3194933
     },
     {
       "path": "mods/tapa-cintas-26.3.jar",
+      "id": "tapa_cintas",
+      "version": "1.1.1+26.3",
       "sha256": "e84ea7aa807aeaacb0991abbdafbda560e0aa82ad761ab9fa2f388f46855f481",
       "size": 47174
     },
     {
       "path": "mods/TerraBlender-fabric-26.3-26.3.0.0.9.jar",
+      "id": "terrablender",
+      "version": "26.3.0.0.9",
       "sha256": "209840138dad43f7beb0c7ea199ed0fdb8bf4cf59d3ce4f479da434097d0307e",
       "size": 358202
     },
     {
       "path": "mods/Terralith_26.3_v2.6.5+26.3.jar",
+      "id": "terralith",
+      "version": "2.6.5",
       "sha256": "ad953bdd258d23b85c6e5955d14fed89a525e50c68a80ac5cd652573068d0ca4",
       "size": 2954218
     },
     {
       "path": "mods/tidal-towns-2.0.jar",
+      "id": "mr_tidal_towns",
+      "version": "2.0",
       "sha256": "349ab80789a83bca9dd9fc1d9f9244962b808ff358a27eba465fe93a081d35a4",
       "size": 586133
     },
     {
       "path": "mods/tinyskeletons-v26.3.0-mc26.3.x+fabric.jar",
+      "id": "tinyskeletons",
+      "version": "26.3.0",
       "sha256": "60d9567da23800af10917c17d9d52bdb5abee744a44ab52128b5675eb9987ddc",
       "size": 101216
     },
     {
       "path": "mods/tnt-expansion.jar",
+      "id": "tntexpansion",
+      "version": "5.5.0",
       "sha256": "bf7db018965d5cb1de1142af306254261c0e474b3dc52fe724a8be1f1193f6d6",
       "size": 3585307
     },
     {
       "path": "mods/toms-conteo-cofres-26.3.jar",
+      "id": "toms_conteo_cofres",
+      "version": "1.0.3+26.3",
       "sha256": "ece4ddec68b8dbefe8f81d8c35d6276ed5c88f9b0dd03a0d89d2135bf214ce60",
       "size": 9576
     },
     {
       "path": "mods/toms-wireless-star-26.3.jar",
+      "id": "toms_wireless_star",
+      "version": "1.0.1+26.3",
       "sha256": "4f05ea11edcc2a44df2efdff10679a537dd597ffc2ade5bdfea064b185b956ff",
       "size": 23930
     },
     {
       "path": "mods/toms_storage_fabric-26.3-2.12.2.jar",
+      "id": "toms_storage",
+      "version": "2.12.2",
       "sha256": "8aeb6a441b54b99b4f2f321c4bc0c6bf45b08ce2ca68ea06f939afdae211bc0a",
       "size": 1851568
     },
     {
       "path": "mods/tonicore.jar",
+      "id": "tonicore",
+      "version": "1.0.0",
       "sha256": "d4e56d0d03334b9eb2c5acacc7cbf27e4b1b9035a6588c9978fe5307954c1f9c",
       "size": 109786
     },
     {
       "path": "mods/tonitnt.jar",
+      "id": "tonitnt",
+      "version": "2.6.0",
       "sha256": "a8a205b7a1d970c7e1a3964356997d4162d7da64c78bf24a206e03dd8136dfaa",
       "size": 460972
     },
     {
       "path": "mods/torretas-control-26.3.jar",
+      "id": "torretas_control",
+      "version": "2.1.3+26.3",
       "sha256": "c71f9ceddda5373de78a7893f536fa028a912515947a2c7077bde26fb50576ae",
       "size": 51970
     },
     {
       "path": "mods/travelersbackpack-fabric-26.3-11.4.3.jar",
+      "id": "travelersbackpack",
+      "version": "11.4.3",
       "sha256": "e3eebdc453856d3fc46be93d156e458f190826dbdead5705549b66d53fea493c",
       "size": 1504067
     },
     {
       "path": "mods/trimagos-carga-26.3.jar",
+      "id": "trimagos_carga",
+      "version": "1.0.0+26.3",
       "sha256": "065a02b069e3b615da872b02421b19a35e399eb9a39c98f6b2351bbbff0422f8",
       "size": 2753
     },
     {
       "path": "mods/trimagos-goose-water-26.3.jar",
+      "id": "trimagos_goose_water",
+      "version": "1.0.0+26.3",
       "sha256": "c2c740ad77da095e58603caf17fc7b73ad9fc49095bc51aac7c651cfa3b4a20e",
       "size": 2723
     },
     {
       "path": "mods/trimagos-inv-history-26.3.jar",
+      "id": "trimagos_inv_history",
+      "version": "1.0.0+26.3",
       "sha256": "2e346e2107ec6bdc29512fcd427638acf7aaea872ffbe970dbe9cac9ea8cc220",
       "size": 1850
     },
     {
       "path": "mods/trimagos-ledger-fix-26.3.jar",
+      "id": "trimagos_ledger_fix",
+      "version": "1.0.0+26.3",
       "sha256": "34d85a4f6b4b221a12a73cd722229fd623737a63b123bd56ffbb195844572f17",
       "size": 3067
     },
     {
       "path": "mods/trimagos-spider-fence-26.3.jar",
+      "id": "trimagos_spider_fence",
+      "version": "1.1.0",
       "sha256": "8897b0370595703deeb4066904c236186b2e03ce82748376788e8d9d503fe870",
       "size": 5408
     },
     {
       "path": "mods/trimagos_goose_group-26.3.jar",
+      "id": "trimagos_goose_group",
+      "version": "1.0.0+26.3",
       "sha256": "b8543f5921cacd39e131c55b1bee97c7e4a5d1fbb5dc7c1c47b96058f034646d",
       "size": 2039
     },
     {
       "path": "mods/trinkets-4.2.1+26.3.jar",
+      "id": "trinkets_updated",
+      "version": "4.2.1+26.3",
       "sha256": "ded1231c616a9af0a181238ffe041727101179c8df0c52b3054d4d04403e3033",
       "size": 663821
     },
     {
       "path": "mods/trinkets-slots-fix-26.3.jar",
+      "id": "trinkets_slots_fix",
+      "version": "1.4.4+26.3",
       "sha256": "423b9b515f9c7d42f38fea068d12f75e33a875507aa44ce08275b5e3e4e397f1",
       "size": 62545
     },
     {
       "path": "mods/tunneling-26.3.jar",
+      "id": "tunneling",
+      "version": "1.3.0+26.3",
       "sha256": "1287afcd35f02a3ac3f0d9106958b1bb576ce1e0cc44b52138cecddb20ea54f6",
       "size": 30064
     },
     {
       "path": "mods/UltimateWarden-0.3.pre-b1-mod.jar",
+      "id": "ultimate_warden",
+      "version": "0.3.0-pre.b1+trimagos.1",
       "sha256": "b4938ffeea141947cb0f8584fc7ca22a46f7b6a4f538227b4bcf06fdc45a4684",
       "size": 2464353
     },
     {
       "path": "mods/unified-xaero-worldmap-2.2.0-26.3-fabric.jar",
+      "id": "unified-xaero-worldmap",
+      "version": "2.2.0",
       "sha256": "d41737134bbbdbcb59bb9f064aa217474087008f3f884838bc985982d1e3508d",
       "size": 637461
     },
     {
       "path": "mods/variantsandventures-fabric-1.0.30+mc26.3.jar",
+      "id": "variantsandventures",
+      "version": "1.0.30",
       "sha256": "d3c1def74706b9161dcddf26ef0aaa09fdc5552986fc1e2a74baa67d3732158c",
       "size": 1112994
     },
     {
       "path": "mods/vida-reconexion-26.3.jar",
+      "id": "vida_reconexion",
+      "version": "1.0.0+26.3",
       "sha256": "338fdbcf507566ca4ee397f04b3fd879fe75b28945d7d56c6efbef2ef36f330e",
       "size": 2549
     },
     {
       "path": "mods/villagersplus-fabric-mc26.3-4.1.0.jar",
+      "id": "villagersplus",
+      "version": "4.1.0+mc26.3",
       "sha256": "fd6d7592d5f35f31efb58e2fb4730c105afa4660038891fd179f07ef13dd0453",
       "size": 465480
     },
     {
       "path": "mods/villagertradingplus-fabric-mc26.3-1.1.0.jar",
+      "id": "villagertradingplus",
+      "version": "1.1.0+mc26.3",
       "sha256": "db8a6659fbf47aae34d5142b7342eb79fa98559db66126315fdbc0e52920647d",
       "size": 266767
     },
     {
       "path": "mods/vmp-fabric-mc26.3-0.2.0+beta.7.238-all.jar",
+      "id": "vmp",
+      "version": "0.2.0+beta.7.238+26.3",
       "sha256": "cd36d2943458042e7be1d1ac04e50c2275a01a713ca891bd45294e9225689a0a",
       "size": 409480
     },
     {
       "path": "mods/voidz-fabric-1.1.0+26.3.jar",
+      "id": "voidz",
+      "version": "1.1.0+26.3",
       "sha256": "bafba53266f4e6e77e2f1a5d78cb599ec3ff633a36594a94e79bd1bda9f11922",
       "size": 81423
     },
     {
       "path": "mods/walllanterns-3.5.1.jar",
+      "id": "walllanterns",
+      "version": "3.5.1",
       "sha256": "e8d16355d88a9158ef56255a01e1bfe1e49d57cf669e90ffebcc6872a0ec6d03",
       "size": 63684
     },
     {
       "path": "mods/waystones-fabric-26.3-26.3.0.4.jar",
+      "id": "waystones",
+      "version": "26.3.0.4",
       "sha256": "9febf8b545df32137f3ce7f7f5cfeb51594b50cf53ee37c2c0cb5012ca0fc030",
       "size": 1262628
     },
     {
       "path": "mods/weapons-pre-release-1.0.0.jar",
+      "id": "advancedguns",
+      "version": "pre-release-1.0.0",
       "sha256": "00ec4e44f801ef206eab7fba9c68ea21bc8663e48f6c6cea651804a620b75b1a",
       "size": 359534
     },
     {
       "path": "mods/wearable-lanterns-0.1.2+26.3-fabric.jar",
+      "id": "wearablelanterns",
+      "version": "0.1.2",
       "sha256": "9d021e27b1b5c1b810003861bac8db00365fe573b3c762579da7bb09cd25195a",
       "size": 29022
     },
     {
       "path": "mods/WilderWild-4.3.3-mc26.3-fabric.jar",
+      "id": "wilderwild",
+      "version": "4.3.3",
       "sha256": "a6e91bea6cbbd2acce53f6e32bfaa15210c83af354dfc02e34692adb3840919d",
       "size": 43300372
     },
     {
       "path": "mods/witherswrath-1.17.2+26.3.jar",
+      "id": "witherswrath",
+      "version": "1.17.2",
       "sha256": "2ce51957e4cd955f4b3a2baac848722f3820197f6dffd308cf88f42410cb16ff",
       "size": 10848253
     },
     {
       "path": "mods/WolfEnchantments-fabric-MC26.3-26.3.0.1.jar",
+      "id": "wolfenchantments",
+      "version": "26.3.0.1",
       "sha256": "54631e0412cb4f139268e8c42a3be8e49618738a445eeb4c0362a6a4fd1f7dd0",
       "size": 37955
     },
     {
       "path": "mods/worldweaver-26.303.0-fabric.jar",
+      "id": "wover",
+      "version": "26.303.0",
       "sha256": "d3d9d69f46f58b24f2ba16565c7fb3eab72ac6350732e2d5c7f7dbed202036b6",
       "size": 4696979
     },
     {
       "path": "mods/wover-jigsaw-fix-26.3.jar",
+      "id": "wover_jigsaw_fix",
+      "version": "1.0.0+26.3",
       "sha256": "f789f7a09e13028bac6bcfcd4e9e9e7f113e37dc6439144d95b8d503d85c1621",
       "size": 3823
     },
     {
       "path": "mods/wunderlib-26.303.0-fabric.jar",
+      "id": "wunderlib",
+      "version": "26.303.0",
       "sha256": "10f54d9799d1a51deff638bbebd79c6dc692659d56edd0b57b455613bef17130",
       "size": 3315555
     },
     {
       "path": "mods/xaerominimap-fabric-26.3-26.6.0.jar",
+      "id": "xaerominimap",
+      "version": "26.6.0",
       "sha256": "0cccafa29181e704bfc888c7063a19b29c82eb9883ec1a7d8f02c5ed8f931a3d",
       "size": 2230141
     },
     {
       "path": "mods/xaeroworldmap-fabric-26.3-1.47.0.jar",
+      "id": "xaeroworldmap",
+      "version": "1.47.0",
       "sha256": "2cd3cedde12121958bb3fc500b8cca3fecf6b9517287f74f00ab961531a546d8",
       "size": 1485579
     },
     {
       "path": "mods/yet_another_config_lib_v3-3.9.7+26.3-fabric.jar",
+      "id": "yet_another_config_lib_v3",
+      "version": "3.9.7+26.3-fabric",
       "sha256": "c52d41d444522d9abba994cd4c4ee2e71a065d7c31010f92a9959b80ccb4b0f5",
       "size": 1125377
     },
     {
       "path": "mods/yunque-sin-limite-26.3.jar",
+      "id": "yunque_sin_limite",
+      "version": "1.0.2+26.3",
       "sha256": "552e95c96a53a0b9e4f3c484db2c42a063fcfcc79755cb79270ad03067bbb26c",
       "size": 11292
     }
