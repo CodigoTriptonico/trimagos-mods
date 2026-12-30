@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-29T18:04:01",
+    "version":  "2026-12-29T19:08:29",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
     "fileCount":  240,
@@ -551,8 +551,8 @@
                   },
                   {
                       "path":  "mods/jei-catalogo-26.3.jar",
-                      "sha256":  "d9d4b9576a33909d69b9f57b124e5f12869b6d57ce2c000f00ded457c6cbbaab",
-                      "size":  44024
+                      "sha256":  "faab0559c6cbfdfde460cd4aa9320925f1a39f6e46ea589a5878acade9f7edbe",
+                      "size":  81157
                   },
                   {
                       "path":  "mods/jei-favoritos-servidor-26.3.jar",
@@ -1046,8 +1046,8 @@
                   },
                   {
                       "path":  "mods/trimagos-dragon-visible-26.3.jar",
-                      "sha256":  "55e46fbf737a192022b8d4b4ccfc9e3c05541dfb79d2451dbe2bb5df23f58ffa",
-                      "size":  42996
+                      "sha256":  "b3ac265dbe577509cfe2b5eff3d34ccaac5de40399cad28089e0ed55c7d063df",
+                      "size":  44340
                   },
                   {
                       "path":  "mods/trinkets-4.2.1+26.3.jar",
@@ -1201,8 +1201,8 @@
                   },
                   {
                       "path":  "resourcepacks/Trimagos-Idiomas.zip",
-                      "sha256":  "129ffb93c3916bcd36b30e7b692f5ae90565d7127126fb3f34df6f394f8a1ac5",
-                      "size":  18048098
+                      "sha256":  "3134c2e1693a00168865dd59daef2f360b621480793302b9f38cd0781a20435c",
+                      "size":  17934683
                   }
               ]
 }
