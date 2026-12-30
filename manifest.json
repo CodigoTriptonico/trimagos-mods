@@ -1,8 +1,8 @@
 {
-    "version":  "2026-12-29T20:48:03",
+    "version":  "2026-12-29T20:49:04",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
-    "fileCount":  240,
+    "fileCount":  242,
     "files":  [
                   {
                       "path":  "mods/absorption-hopper-fit-26.3.jar",
@@ -93,6 +93,11 @@
                       "path":  "mods/armas-elementales-26.3.jar",
                       "sha256":  "03110257dfacdbfb266183c63748284565ed2ecd17fd57ebc401561063df1618",
                       "size":  56643
+                  },
+                  {
+                      "path":  "mods/armas-modernas-26.3.jar",
+                      "sha256":  "c049507d24cb07c664cee1847b6928a7616fbabe916fa615508efa07adabb220",
+                      "size":  754001
                   },
                   {
                       "path":  "mods/arsenal-armaduras-26.3.jar",
@@ -556,8 +561,8 @@
                   },
                   {
                       "path":  "mods/jei-favoritos-servidor-26.3.jar",
-                      "sha256":  "89e5a1a2df0a8eb6d70f541494d8537ae1147ba365c4c263324d607d9ca278c4",
-                      "size":  90538
+                      "sha256":  "68f9a199ea6f3fdb6e39daa50881bab713589bcc8b898867da977810fa8a9fad",
+                      "size":  92756
                   },
                   {
                       "path":  "mods/jukeboxgroove-1.0.0.jar",
@@ -1093,6 +1098,11 @@
                       "path":  "mods/walllanterns-3.5.1.jar",
                       "sha256":  "e8d16355d88a9158ef56255a01e1bfe1e49d57cf669e90ffebcc6872a0ec6d03",
                       "size":  63684
+                  },
+                  {
+                      "path":  "mods/weapons-pre-release-1.0.0.jar",
+                      "sha256":  "00ec4e44f801ef206eab7fba9c68ea21bc8663e48f6c6cea651804a620b75b1a",
+                      "size":  359534
                   },
                   {
                       "path":  "mods/wearable-lanterns-0.1.2+26.3-fabric.jar",

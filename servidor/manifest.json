@@ -1,6 +1,6 @@
 {
   "minecraft": "26.3",
-  "fileCount": 276,
+  "fileCount": 279,
   "files": [
     {
       "path": "mods/a-little-furniture-mod-1.11.1.jar",
@@ -120,6 +120,13 @@
       "version": "1.2.5+26.3",
       "sha256": "03110257dfacdbfb266183c63748284565ed2ecd17fd57ebc401561063df1618",
       "size": 56643
+    },
+    {
+      "path": "mods/armas-modernas-26.3.jar",
+      "id": "armas_modernas",
+      "version": "1.0.0+26.3",
+      "sha256": "c049507d24cb07c664cee1847b6928a7616fbabe916fa615508efa07adabb220",
+      "size": 754001
     },
     {
       "path": "mods/arsenal-armaduras-26.3.jar",
@@ -873,9 +880,9 @@
     {
       "path": "mods/jei-favoritos-servidor-26.3.jar",
       "id": "jei_favoritos_servidor",
-      "version": "1.3.3+26.3",
-      "sha256": "89e5a1a2df0a8eb6d70f541494d8537ae1147ba365c4c263324d607d9ca278c4",
-      "size": 90538
+      "version": "1.3.4+26.3",
+      "sha256": "68f9a199ea6f3fdb6e39daa50881bab713589bcc8b898867da977810fa8a9fad",
+      "size": 92756
     },
     {
       "path": "mods/jukebox-multijugador-26.3.jar",
@@ -1438,6 +1445,13 @@
       "size": 2093
     },
     {
+      "path": "mods/reciclaje-create-26.3.jar",
+      "id": "reciclaje_create",
+      "version": "1.0.0+26.3",
+      "sha256": "c84aa8cc7e9d2d8605e09849bc3486b977c5adfe65f9574d93d4f9dff1008ba4",
+      "size": 17076
+    },
+    {
       "path": "mods/redomesticate-2.2.0+26.3-fabric.jar",
       "id": "redomesticate",
       "version": "2.2.0+26.3",
@@ -1856,6 +1870,13 @@
       "version": "3.5.1",
       "sha256": "e8d16355d88a9158ef56255a01e1bfe1e49d57cf669e90ffebcc6872a0ec6d03",
       "size": 63684
+    },
+    {
+      "path": "mods/weapons-pre-release-1.0.0.jar",
+      "id": "advancedguns",
+      "version": "pre-release-1.0.0",
+      "sha256": "00ec4e44f801ef206eab7fba9c68ea21bc8663e48f6c6cea651804a620b75b1a",
+      "size": 359534
     },
     {
       "path": "mods/wearable-lanterns-0.1.2+26.3-fabric.jar",
