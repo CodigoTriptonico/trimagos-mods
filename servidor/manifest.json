@@ -432,9 +432,9 @@
     {
       "path": "mods/dificultad-centro-26.3.jar",
       "id": "dificultad_centro",
-      "version": "1.3.2+26.3",
-      "sha256": "94e6c0b7a5af867b057a3f9aef31e7ad6d1198d34365a9afc210f67e3932e516",
-      "size": 312403
+      "version": "1.3.3+26.3",
+      "sha256": "4e245c9a945b7042b984cb6e1f622fcd3ed56d50b8211f5ac7165ba2aa6584de",
+      "size": 315484
     },
     {
       "path": "mods/down-but-not-out-0.5.2+26.3.jar",
@@ -881,8 +881,8 @@
       "path": "mods/jei-favoritos-servidor-26.3.jar",
       "id": "jei_favoritos_servidor",
       "version": "1.3.5+26.3",
-      "sha256": "690476f2d0ecda2f510275703f951fb1a51038a212205dc4ab6126839b5ed076",
-      "size": 99795
+      "sha256": "faddfaab628125b51ef1dd3abf606a9c238664f55a0b5aa7a7cd8e4799e275e4",
+      "size": 101410
     },
     {
       "path": "mods/jukebox-multijugador-26.3.jar",
