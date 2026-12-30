@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-29T20:50:54",
+    "version":  "2026-12-29T21:28:28",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
     "fileCount":  242,
@@ -96,8 +96,8 @@
                   },
                   {
                       "path":  "mods/armas-modernas-26.3.jar",
-                      "sha256":  "c049507d24cb07c664cee1847b6928a7616fbabe916fa615508efa07adabb220",
-                      "size":  754001
+                      "sha256":  "868c424ead0edfa8ea75f5c7211976af147153612f8975c8962708b0207f8432",
+                      "size":  776458
                   },
                   {
                       "path":  "mods/arsenal-armaduras-26.3.jar",
@@ -211,8 +211,8 @@
                   },
                   {
                       "path":  "mods/clic-mapa-26.3.jar",
-                      "sha256":  "d9c39b6276a7badc46c745a34b2b9e3699b7f86624782fbd41f703e72901114c",
-                      "size":  13703
+                      "sha256":  "208c1a066e20de3aecd7e734bff565c94e11a8681902778edf6a1e3f2d875306",
+                      "size":  13715
                   },
                   {
                       "path":  "mods/cloth-config-fabric-26.3.159.jar",
@@ -536,8 +536,8 @@
                   },
                   {
                       "path":  "mods/jeg-mejoras-26.3.jar",
-                      "sha256":  "c4f9de21a8f9ffd95f977ac2103fe52310d5e3edf319264dfb582ad4427b935c",
-                      "size":  894121
+                      "sha256":  "494b3516637eaee8f88b6b77c84dac8d35df9f4f0f56c8dfe2021430934ad01f",
+                      "size":  897315
                   },
                   {
                       "path":  "mods/jegn-1.8.4+fabric26.3.jar",
@@ -561,8 +561,8 @@
                   },
                   {
                       "path":  "mods/jei-favoritos-servidor-26.3.jar",
-                      "sha256":  "68f9a199ea6f3fdb6e39daa50881bab713589bcc8b898867da977810fa8a9fad",
-                      "size":  92756
+                      "sha256":  "df67220f12bd461db658b2b957988112aba79d39a67d1e8a240c93037b2c16ca",
+                      "size":  97488
                   },
                   {
                       "path":  "mods/jukeboxgroove-1.0.0.jar",

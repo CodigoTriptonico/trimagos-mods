@@ -124,9 +124,9 @@
     {
       "path": "mods/armas-modernas-26.3.jar",
       "id": "armas_modernas",
-      "version": "1.0.0+26.3",
-      "sha256": "c049507d24cb07c664cee1847b6928a7616fbabe916fa615508efa07adabb220",
-      "size": 754001
+      "version": "1.1.0+26.3",
+      "sha256": "868c424ead0edfa8ea75f5c7211976af147153612f8975c8962708b0207f8432",
+      "size": 776458
     },
     {
       "path": "mods/arsenal-armaduras-26.3.jar",
@@ -432,9 +432,9 @@
     {
       "path": "mods/dificultad-centro-26.3.jar",
       "id": "dificultad_centro",
-      "version": "1.3.1+26.3",
-      "sha256": "25c22933d10228e7fa39de606fdc965552c656963da70b59df400a23db753d83",
-      "size": 312407
+      "version": "1.3.2+26.3",
+      "sha256": "94e6c0b7a5af867b057a3f9aef31e7ad6d1198d34365a9afc210f67e3932e516",
+      "size": 312403
     },
     {
       "path": "mods/down-but-not-out-0.5.2+26.3.jar",
@@ -859,9 +859,9 @@
     {
       "path": "mods/jeg-mejoras-26.3.jar",
       "id": "jeg_mejoras",
-      "version": "1.6.3+26.3",
-      "sha256": "c4f9de21a8f9ffd95f977ac2103fe52310d5e3edf319264dfb582ad4427b935c",
-      "size": 894121
+      "version": "1.6.4+26.3",
+      "sha256": "494b3516637eaee8f88b6b77c84dac8d35df9f4f0f56c8dfe2021430934ad01f",
+      "size": 897315
     },
     {
       "path": "mods/jegn-1.8.4+fabric26.3.jar",
@@ -880,9 +880,9 @@
     {
       "path": "mods/jei-favoritos-servidor-26.3.jar",
       "id": "jei_favoritos_servidor",
-      "version": "1.3.4+26.3",
-      "sha256": "68f9a199ea6f3fdb6e39daa50881bab713589bcc8b898867da977810fa8a9fad",
-      "size": 92756
+      "version": "1.3.5+26.3",
+      "sha256": "df67220f12bd461db658b2b957988112aba79d39a67d1e8a240c93037b2c16ca",
+      "size": 97488
     },
     {
       "path": "mods/jukebox-multijugador-26.3.jar",
