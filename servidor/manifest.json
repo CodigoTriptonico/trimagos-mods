@@ -1,6 +1,6 @@
 {
   "minecraft": "26.3",
-  "fileCount": 274,
+  "fileCount": 276,
   "files": [
     {
       "path": "mods/a-little-furniture-mod-1.11.1.jar",
@@ -281,6 +281,13 @@
       "version": "1.0.61-fabric-26.3",
       "sha256": "21fc094cc7530df852e91a0bcf95c82fc977e450d53596bb3af8e6a7546e56d0",
       "size": 139777
+    },
+    {
+      "path": "mods/chunky-auto-pausa-26.3.jar",
+      "id": "chunky_auto_pausa",
+      "version": "1.0.0+26.3",
+      "sha256": "6804a9b432c92e5204654b84e2ae097af2291be488b2ff2dfc800f088fd5824b",
+      "size": 4346
     },
     {
       "path": "mods/Chunky-Fabric-1.5.3.jar",
@@ -1205,6 +1212,13 @@
       "version": "2.0.7",
       "sha256": "f496cdaf1d82e6855ddca5c0c1bd670d99f78da6b76d6ab3f51959efbb3d0430",
       "size": 11406776
+    },
+    {
+      "path": "mods/naturalist-whale-fix-26.3.jar",
+      "id": "naturalist_whale_fix",
+      "version": "1.0.0+26.3",
+      "sha256": "ed126f8bd75be73ae304f9e4c4bd3d8aceb83fc587496f7b3a209522339fdfcb",
+      "size": 7277
     },
     {
       "path": "mods/NaturesCompass-26.3-2.5.1-fabric.jar",
