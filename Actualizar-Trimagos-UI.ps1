@@ -99,7 +99,7 @@ $syncWorker = {
             }
         }
         function Confirm-Relative([string]$Rel) {
-            if ($Rel -notmatch '^(mods/[^/]+\.jar|config/(subtle_effects/[^/]+\.toml|jade/(jade|hide-entities)\.json|litematica\.json|xaerohud\.txt|healthbars-client\.toml)|resourcepacks/Trimagos-Idiomas\.zip|options\.txt)$' -or $Rel -match '(\.\.|[\\:*?"<>|])') { throw $t.Invalid }
+            if ($Rel -notmatch '^(mods/[^/]+\.jar|config/(subtle_effects/[^/]+\.toml|jade/(jade|hide-entities)\.json|litematica\.json|xaerohud\.txt|healthbars-client\.toml|bettercombat/client\.json5)|resourcepacks/Trimagos-Idiomas\.zip|options\.txt)$' -or $Rel -match '(\.\.|[\\:*?"<>|])') { throw $t.Invalid }
             $p = $ProfileDir
             foreach ($part in $Rel.Split('/')) {
                 $p=Join-Path $p $part

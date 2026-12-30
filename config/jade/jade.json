@@ -107,9 +107,6 @@
                    "progreso_relleno":  {
                                             "curing_progress":  true
                                         },
-                   "inspector_tuberias":  {
-                                              "pipe_info":  true
-                                          },
                    "jade_access":  {
                                        "npc_description":  true,
                                        "held_item":  true,
@@ -118,22 +115,9 @@
                                        "entity":  true,
                                        "entity_variant":  true
                                    },
-                   "luces_creepers_y_fauna":  {
-                                                  "creeper_power":  true
-                                              },
                    "guia_controles":  {
                                           "pokedex_hint":  true
                                       },
-                   "toms_storage":  {
-                                        "inventory_hopper":  true,
-                                        "inventory_config":  true,
-                                        "inventory_connector":  true
-                                    },
-                   "mobfarmingsupplies":  {
-                                              "head_pike":  true,
-                                              "present":  true,
-                                              "tank":  true
-                                          },
                    "create_limite":  {
                                          "meter":  true
                                      },
@@ -151,6 +135,25 @@
                                 "loot_table":  false,
                                 "mod_name":  "OFF"
                             },
+                   "balm":  {
+                                "jade":  true
+                            },
+                   "inspector_tuberias":  {
+                                              "pipe_info":  true
+                                          },
+                   "luces_creepers_y_fauna":  {
+                                                  "creeper_power":  true
+                                              },
+                   "toms_storage":  {
+                                        "inventory_hopper":  true,
+                                        "inventory_config":  true,
+                                        "inventory_connector":  true
+                                    },
+                   "mobfarmingsupplies":  {
+                                              "head_pike":  true,
+                                              "present":  true,
+                                              "tank":  true
+                                          },
                    "comida_jade":  {
                                        "food":  true
                                    },

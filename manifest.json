@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-29T22:25:35",
+    "version":  "2026-12-29T22:32:47",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
     "fileCount":  246,
@@ -1191,8 +1191,8 @@
                   },
                   {
                       "path":  "config/jade/jade.json",
-                      "sha256":  "94f129b7d528285259059265af18558a3fcf3dff2344d1ea6f5668032f679e71",
-                      "size":  8613
+                      "sha256":  "97494eba0aac13b4698296a6a1cf8c0ee669d3fc76a29fcc895434dcaa69c915",
+                      "size":  8723
                   },
                   {
                       "path":  "config/litematica.json",
