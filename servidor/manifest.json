@@ -1391,9 +1391,9 @@
     {
       "path": "mods/progreso-relleno-26.3.jar",
       "id": "progreso_relleno",
-      "version": "1.1.0+26.3",
-      "sha256": "ca7cbb3af5d17d80b5be88a97545d5ea5a9f1666354d972826f041d3ddef9ed5",
-      "size": 22299
+      "version": "1.1.1+26.3",
+      "sha256": "24ca7cd12cd93ceee7455a6884897de5eccd25e3b1faca6510f615d8403ae2fa",
+      "size": 24780
     },
     {
       "path": "mods/proper-pet-tp-1.2.6.jar",

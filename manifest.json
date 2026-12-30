@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-30T12:29:59",
+  "version": "2026-12-30T12:31:12",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
   "fileCount": 248,
@@ -861,8 +861,8 @@
     },
     {
       "path": "mods/progreso-relleno-26.3.jar",
-      "sha256": "ca7cbb3af5d17d80b5be88a97545d5ea5a9f1666354d972826f041d3ddef9ed5",
-      "size": 22299
+      "sha256": "24ca7cd12cd93ceee7455a6884897de5eccd25e3b1faca6510f615d8403ae2fa",
+      "size": 24780
     },
     {
       "path": "mods/proyectos-26.3.jar",
