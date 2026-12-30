@@ -71,6 +71,21 @@ $syncWorker = {
             } finally { $stream.Dispose() }
         }
         # Keep one writer per profile. A pending journal is replayed before comparing files.
+        # Match the publisher's JSON representation without sending Jade history to friends.
+        function Test-InstalledFile($Item) {
+            $path=Join-Path $ProfileDir $Item.path
+            if (![IO.File]::Exists($path)) {return $false}
+            if ((Get-PackHash $path) -eq $Item.sha256) {return $true}
+            if ($Item.path -notin @('config/jade/jade.json','config/litematica.json')) {return $false}
+            try {
+                $obj = [IO.File]::ReadAllText($path) | ConvertFrom-Json
+                if ($Item.path -eq 'config/jade/jade.json') { $obj.PSObject.Properties.Remove('history') }
+                $value=$obj | ConvertTo-Json -Depth 60
+                $sha=[Security.Cryptography.SHA256]::Create()
+                try {return ([BitConverter]::ToString($sha.ComputeHash([Text.Encoding]::UTF8.GetBytes($value))).Replace('-','') -eq $Item.sha256)}
+                finally {$sha.Dispose()}
+            } catch {return $false}
+        }
         function Assert-ProfileClosed {
             $base = [IO.Path]::GetFullPath($ProfileDir).TrimEnd('\')
             foreach ($proc in Get-CimInstance Win32_Process -Filter "Name='javaw.exe' OR Name='java.exe'") {
@@ -168,14 +183,7 @@ $syncWorker = {
                 if ($expectedPaths.ContainsKey($relPath)) {throw $t.Invalid}
                 $expectedPaths[$relPath.ToLowerInvariant()] = $true
                 $localPath = Join-Path $ProfileDir ($relPath.Replace('/', '\'))
-                $needsDownload = $true
-                if (Test-Path -LiteralPath $localPath) {
-                    $localHash = Get-PackHash $localPath
-                    if ($localHash -eq $entry.sha256) {
-                        $needsDownload = $false
-                    }
-                }
-                if ($needsDownload) { $toDownload.Add($entry) }
+                if (!(Test-InstalledFile $entry)) { $toDownload.Add($entry) }
                 $checked++
                 if (!$State.Apply) { $State.Percent = [int](100 * $checked / $manifest.fileCount) }
             }
@@ -339,7 +347,20 @@ $syncWorker = {
                 $rel = $item.path
                 $phase = "$($t.Verify) $rel"
                 if ((Get-PackHash (Join-Path $stage $rel)) -ne $item.sha256) {throw $t.BadHash}
-                $plan += @{path=$rel;existed=[IO.File]::Exists((Join-Path $ProfileDir $rel));hash=$item.sha256}
+                $liveFile=Join-Path $ProfileDir $rel
+                $hash=$item.sha256
+                if ($rel -eq 'config/jade/jade.json' -and [IO.File]::Exists($liveFile)) {
+                    $history=$null
+                    try { $history=([IO.File]::ReadAllText($liveFile) | ConvertFrom-Json).history } catch {}
+                    if ($null -ne $history) {
+                        $fresh=Join-Path $stage $rel
+                        $obj=[IO.File]::ReadAllText($fresh) | ConvertFrom-Json
+                        Add-Member -InputObject $obj -NotePropertyName history -NotePropertyValue $history -Force
+                        [IO.File]::WriteAllText($fresh,($obj | ConvertTo-Json -Depth 60),[Text.UTF8Encoding]::new($false))
+                        $hash=Get-PackHash $fresh
+                    }
+                }
+                $plan += @{path=$rel;existed=[IO.File]::Exists($liveFile);hash=$hash}
             }
             foreach ($file in $obsolete) {
                 $rel='mods/'+$file.Name
@@ -378,7 +399,7 @@ $syncWorker = {
             $State.Title=$t.Verify
             foreach ($entry in $manifest.files) {
                 $phase = "$($t.Verify) $($entry.path)"
-                if ((Get-PackHash (Join-Path $ProfileDir $entry.path)) -ne $entry.sha256) {throw $t.Incomplete}
+                if (!(Test-InstalledFile $entry)) {throw $t.Incomplete}
             }
             if ($activatePack -and (Sync-TrimagosLanguagePack $ProfileDir $false)) {throw $t.Incomplete}
             if ($started) { [IO.File]::Delete($journal); $started=$false }
