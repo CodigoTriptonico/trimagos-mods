@@ -1,6 +1,6 @@
 {
   "minecraft": "26.3",
-  "fileCount": 283,
+  "fileCount": 284,
   "files": [
     {
       "path": "mods/a-little-furniture-mod-1.11.1.jar",
@@ -407,6 +407,13 @@
       "version": "3.1.13",
       "sha256": "69e03ac9c1bf853f22d594d853baa3c10c0219aff8a90c21aed05596b57f2960",
       "size": 588323
+    },
+    {
+      "path": "mods/crusher-durabilidad-26.3.jar",
+      "id": "crusher_durabilidad",
+      "version": "1.0.0+26.3",
+      "sha256": "5ee8f76ca7749fde6aa3b645a612342db4c9a0a78b8a41967e801e6d239c90ec",
+      "size": 4838
     },
     {
       "path": "mods/cuadros-gatos-26.3.jar",
