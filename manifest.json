@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-30T12:49:56",
+  "version": "2026-12-30T12:50:19",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
   "fileCount": 248,
@@ -1241,8 +1241,8 @@
     },
     {
       "path": "resourcepacks/Trimagos-Idiomas.zip",
-      "sha256": "9bd7216eba71402c4727adee2bef534548a2329e101647523ebc256334f73d54",
-      "size": 18788287
+      "sha256": "2b48d9c51374802f76f3066bdf1752c76f9da6a4ae490b60826a822f5aa370e4",
+      "size": 18788753
     }
   ]
 }
