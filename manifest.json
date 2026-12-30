@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-29T22:12:07",
+    "version":  "2026-12-29T22:22:33",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
     "fileCount":  246,
@@ -441,8 +441,8 @@
                   },
                   {
                       "path":  "mods/hangglider-elytra-slot-26.3.jar",
-                      "sha256":  "9fbc029c20671a02940196c6f35670474ebccf3849375b3d1ff637cf899e738d",
-                      "size":  26843
+                      "sha256":  "5c12d082d22911988780fb9c0e23d01c113dd0d2ef8cd6840896b6478aa5af15",
+                      "size":  42036
                   },
                   {
                       "path":  "mods/hangglider-v26.3.0-mc26.3.x+fabric.jar",

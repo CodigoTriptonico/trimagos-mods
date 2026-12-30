@@ -439,9 +439,9 @@
     {
       "path": "mods/dificultad-centro-26.3.jar",
       "id": "dificultad_centro",
-      "version": "1.3.3+26.3",
-      "sha256": "4e245c9a945b7042b984cb6e1f622fcd3ed56d50b8211f5ac7165ba2aa6584de",
-      "size": 315484
+      "version": "1.3.4+26.3",
+      "sha256": "1135ff12dbf561a034218410487d1a35236f69fcce2809ba023b7a4a7c00b4b2",
+      "size": 319672
     },
     {
       "path": "mods/down-but-not-out-0.5.2+26.3.jar",
@@ -705,9 +705,9 @@
     {
       "path": "mods/hangglider-elytra-slot-26.3.jar",
       "id": "hangglider_elytra_slot",
-      "version": "1.1.0+26.3",
-      "sha256": "9fbc029c20671a02940196c6f35670474ebccf3849375b3d1ff637cf899e738d",
-      "size": 26843
+      "version": "1.2.0+26.3",
+      "sha256": "5c12d082d22911988780fb9c0e23d01c113dd0d2ef8cd6840896b6478aa5af15",
+      "size": 42036
     },
     {
       "path": "mods/hangglider-v26.3.0-mc26.3.x+fabric.jar",
