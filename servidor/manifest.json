@@ -1,6 +1,6 @@
 {
   "minecraft": "26.3",
-  "fileCount": 279,
+  "fileCount": 282,
   "files": [
     {
       "path": "mods/a-little-furniture-mod-1.11.1.jar",
@@ -117,9 +117,9 @@
     {
       "path": "mods/armas-elementales-26.3.jar",
       "id": "armas_elementales",
-      "version": "1.2.5+26.3",
-      "sha256": "03110257dfacdbfb266183c63748284565ed2ecd17fd57ebc401561063df1618",
-      "size": 56643
+      "version": "1.2.6+26.3",
+      "sha256": "e652034897cb0938f92815ef6033ebb42d81c2ffcf58a67d24d9523a750e0e51",
+      "size": 58483
     },
     {
       "path": "mods/armas-modernas-26.3.jar",
@@ -141,6 +141,13 @@
       "version": "1.4.5",
       "sha256": "1439c2e63d026010b190858a684d4e7e3bb429b9feb563406b2494bb0f27965b",
       "size": 7864716
+    },
+    {
+      "path": "mods/balm-fabric-26.3-26.3.0.4.jar",
+      "id": "balm",
+      "version": "26.3.0.4",
+      "sha256": "31df3121df5e25cb7382d2c677aeb3ac49f13224400a28b3b324e3367a030aa4",
+      "size": 1216682
     },
     {
       "path": "mods/bclib-26.303.0-fabric.jar",
@@ -537,9 +544,9 @@
     {
       "path": "mods/emotes-desbloqueables-26.3.jar",
       "id": "emotes_desbloqueables",
-      "version": "1.0.5+26.3",
-      "sha256": "39437afd9b40f61a6c9a3d5dbc1ef13b07e80e138e05849b56bcfaf423c33f1c",
-      "size": 67530
+      "version": "1.1.0+26.3",
+      "sha256": "733a4e83f97a3b2ed0484ea10d95ad53fb8badfa28b42e7ae159006dbca77683",
+      "size": 115488
     },
     {
       "path": "mods/enchantments-x-26.3.2.0.1.jar",
@@ -880,9 +887,9 @@
     {
       "path": "mods/jei-favoritos-servidor-26.3.jar",
       "id": "jei_favoritos_servidor",
-      "version": "1.3.5+26.3",
-      "sha256": "faddfaab628125b51ef1dd3abf606a9c238664f55a0b5aa7a7cd8e4799e275e4",
-      "size": 101410
+      "version": "1.3.6+26.3",
+      "sha256": "579e92605317709068a5ec74d56e466fab5c4013c42b785d5277b173c642fd7a",
+      "size": 139991
     },
     {
       "path": "mods/jukebox-multijugador-26.3.jar",
@@ -1543,6 +1550,13 @@
       "size": 899475
     },
     {
+      "path": "mods/shogi-fabric-26.3-26.3.0.3.jar",
+      "id": "shogi",
+      "version": "26.3.0.3",
+      "sha256": "83647820a2a12de7098ec44b0382d8fb847c43f20c500c66b88aab230d2099c7",
+      "size": 466899
+    },
+    {
       "path": "mods/silly-goose-1.1.0-26.3.jar",
       "id": "silly-goose",
       "version": "1.1.0",
@@ -1870,6 +1884,13 @@
       "version": "3.5.1",
       "sha256": "e8d16355d88a9158ef56255a01e1bfe1e49d57cf669e90ffebcc6872a0ec6d03",
       "size": 63684
+    },
+    {
+      "path": "mods/waystones-fabric-26.3-26.3.0.4.jar",
+      "id": "waystones",
+      "version": "26.3.0.4",
+      "sha256": "9febf8b545df32137f3ce7f7f5cfeb51594b50cf53ee37c2c0cb5012ca0fc030",
+      "size": 1262628
     },
     {
       "path": "mods/weapons-pre-release-1.0.0.jar",

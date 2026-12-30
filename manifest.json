@@ -1,8 +1,8 @@
 {
-    "version":  "2026-12-29T21:46:19",
+    "version":  "2026-12-29T22:12:07",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
-    "fileCount":  243,
+    "fileCount":  246,
     "files":  [
                   {
                       "path":  "mods/absorption-hopper-fit-26.3.jar",
@@ -91,8 +91,8 @@
                   },
                   {
                       "path":  "mods/armas-elementales-26.3.jar",
-                      "sha256":  "03110257dfacdbfb266183c63748284565ed2ecd17fd57ebc401561063df1618",
-                      "size":  56643
+                      "sha256":  "e652034897cb0938f92815ef6033ebb42d81c2ffcf58a67d24d9523a750e0e51",
+                      "size":  58483
                   },
                   {
                       "path":  "mods/armas-modernas-26.3.jar",
@@ -113,6 +113,11 @@
                       "path":  "mods/avisos-de-entrada-26.3.jar",
                       "sha256":  "a39f3f9553d2bd420d8c868038d6c33a17478ca6e37555b2941b36386a0211a5",
                       "size":  2903
+                  },
+                  {
+                      "path":  "mods/balm-fabric-26.3-26.3.0.4.jar",
+                      "sha256":  "31df3121df5e25cb7382d2c677aeb3ac49f13224400a28b3b324e3367a030aa4",
+                      "size":  1216682
                   },
                   {
                       "path":  "mods/bclib-26.303.0-fabric.jar",
@@ -306,8 +311,8 @@
                   },
                   {
                       "path":  "mods/emotes-desbloqueables-26.3.jar",
-                      "sha256":  "39437afd9b40f61a6c9a3d5dbc1ef13b07e80e138e05849b56bcfaf423c33f1c",
-                      "size":  67530
+                      "sha256":  "733a4e83f97a3b2ed0484ea10d95ad53fb8badfa28b42e7ae159006dbca77683",
+                      "size":  115488
                   },
                   {
                       "path":  "mods/enchantments-x-26.3.2.0.1.jar",
@@ -561,8 +566,8 @@
                   },
                   {
                       "path":  "mods/jei-favoritos-servidor-26.3.jar",
-                      "sha256":  "faddfaab628125b51ef1dd3abf606a9c238664f55a0b5aa7a7cd8e4799e275e4",
-                      "size":  101410
+                      "sha256":  "579e92605317709068a5ec74d56e466fab5c4013c42b785d5277b173c642fd7a",
+                      "size":  139991
                   },
                   {
                       "path":  "mods/jukeboxgroove-1.0.0.jar",
@@ -910,6 +915,11 @@
                       "size":  2661736
                   },
                   {
+                      "path":  "mods/shogi-fabric-26.3-26.3.0.3.jar",
+                      "sha256":  "83647820a2a12de7098ec44b0382d8fb847c43f20c500c66b88aab230d2099c7",
+                      "size":  466899
+                  },
+                  {
                       "path":  "mods/silly-goose-1.1.0-26.3.jar",
                       "sha256":  "37cf34d5aaa157b1617b747edcd02361568ccadc444f446bdbeab3468ecc7357",
                       "size":  401547
@@ -1031,8 +1041,8 @@
                   },
                   {
                       "path":  "mods/tooltips-limpios-26.3.jar",
-                      "sha256":  "2d418e3fa9554905abb4b350475e9aa525cfef8cc519e3215d31f62f4ddf46ad",
-                      "size":  22357
+                      "sha256":  "5ef6b7634d28d1adc18f06df56df9e94e1b80b28950dc72b2065cc94b4affefa",
+                      "size":  22531
                   },
                   {
                       "path":  "mods/torretas-control-26.3.jar",
@@ -1098,6 +1108,11 @@
                       "path":  "mods/walllanterns-3.5.1.jar",
                       "sha256":  "e8d16355d88a9158ef56255a01e1bfe1e49d57cf669e90ffebcc6872a0ec6d03",
                       "size":  63684
+                  },
+                  {
+                      "path":  "mods/waystones-fabric-26.3-26.3.0.4.jar",
+                      "sha256":  "9febf8b545df32137f3ce7f7f5cfeb51594b50cf53ee37c2c0cb5012ca0fc030",
+                      "size":  1262628
                   },
                   {
                       "path":  "mods/weapons-pre-release-1.0.0.jar",
