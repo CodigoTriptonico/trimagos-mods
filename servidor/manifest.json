@@ -96,9 +96,9 @@
     {
       "path": "mods/ano-viejo-26.3.jar",
       "id": "ano_viejo",
-      "version": "1.0.0+26.3",
-      "sha256": "df9b2526e7b90304ef233da5219231cf74f84ac68782c6f7c1e2b3964b885f1b",
-      "size": 37914
+      "version": "1.1.0+26.3",
+      "sha256": "c64d729758e85e1f232e1d7a8a714b31d9ba814a385b70a3c9c013067820322d",
+      "size": 46659
     },
     {
       "path": "mods/appleskin-fabric-mc26.3-3.0.10.jar",
