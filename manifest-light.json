@@ -1,11 +1,11 @@
 {
-  "version": "2026-12-30T23:28:31",
+  "version": "2026-12-30T23:35:09",
   "edition": "light",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
-  "presetHash": "c7285835c1a1a6a18c1170bc1b3d5355c9e3c6ee05e81a2dc932399566569a8b",
-  "excludedModCount": 23,
-  "fileCount": 234,
+  "presetHash": "17f57c593542cad2d3d975cccbcb882341d92ceb0f69bb12d8bbca6623c2dc7b",
+  "excludedModCount": 21,
+  "fileCount": 237,
   "files": [
     {
       "path": "mods/a-little-furniture-mod-1.11.1.jar",
@@ -533,6 +533,11 @@
       "size": 13339278
     },
     {
+      "path": "mods/litematica-fabric-26.3-0.29.2.jar",
+      "sha256": "3e7978507d33fe1ea0c7a6fe41140dae122e510e91699034f5add49451b228f2",
+      "size": 1991965
+    },
+    {
       "path": "mods/lithium-fabric-0.26.3+mc26.3.jar",
       "sha256": "103b6aab3932f119155565254a3f33b1be0da26b9bf7a5eec24851542144fc78",
       "size": 919892
@@ -541,6 +546,11 @@
       "path": "mods/lootr-fabric-26.3-1.25.42.124.jar",
       "sha256": "88383b9df64f033668f92573d8af5448955f419e5171228d2ad80c91e8e83a30",
       "size": 1567162
+    },
+    {
+      "path": "mods/malilib-fabric-26.3-0.30.3.jar",
+      "sha256": "d98ab4dc97d76b0f37124edc450db9e0f81bfec079b5567fcae4af6fe09de69c",
+      "size": 2122947
     },
     {
       "path": "mods/manic-miner-1.2.0-26.3.jar",
@@ -811,6 +821,11 @@
       "path": "mods/redomesticate-2.2.0+26.3-fabric.jar",
       "sha256": "93e1fae686d6e29824f739570f44a47f47d7a4fabb884d833b2b66ef6f85b0c7",
       "size": 1080608
+    },
+    {
+      "path": "mods/rendimiento-light-26.3.jar",
+      "sha256": "4bf61fddd1827acf6cac59c7d763eb307d906269c750ecedb99319d6621b807d",
+      "size": 7680
     },
     {
       "path": "mods/ResourcefulConfig-6.0.2.jar",
@@ -1218,16 +1233,16 @@
     "chunkSectionFadeInTime": "0.0",
     "cutoutLeaves": "false",
     "improvedTransparency": "false",
-    "graphicsPreset": "\"fast\"",
+    "graphicsPreset": "\"custom\"",
     "entityDistanceScaling": "0.5",
     "entityShadows": "false",
     "mipmapLevels": "0",
-    "maxAnisotropyBit": "0",
+    "maxAnisotropyBit": "1",
     "textureFiltering": "0",
     "particles": "2",
     "renderClouds": "\"false\"",
     "cloudRange": "2",
-    "renderDistance": "5",
+    "renderDistance": "4",
     "simulationDistance": "5",
     "vignette": "false",
     "weatherRadius": "3",
