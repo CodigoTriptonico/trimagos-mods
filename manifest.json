@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-31T01:53:22",
+    "version":  "2026-12-31T02:13:00",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
     "fileCount":  249,
@@ -866,8 +866,8 @@
                   },
                   {
                       "path":  "mods/proyectos-26.3.jar",
-                      "sha256":  "09ff18dda490e82ba86deffc87bda609214bcf4a27bda5220c731d027d198616",
-                      "size":  145446
+                      "sha256":  "b5159151ebc5aabff47f793de9bc773e125f851c676c7e964f44cb222c4a37c8",
+                      "size":  163248
                   },
                   {
                       "path":  "mods/puffish_attributes-0.8.3-26.3-fabric.jar",

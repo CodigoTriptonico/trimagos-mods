@@ -1412,9 +1412,9 @@
     {
       "path": "mods/proyectos-26.3.jar",
       "id": "obras",
-      "version": "1.5.4+26.3",
-      "sha256": "09ff18dda490e82ba86deffc87bda609214bcf4a27bda5220c731d027d198616",
-      "size": 145446
+      "version": "1.6.0+26.3",
+      "sha256": "b5159151ebc5aabff47f793de9bc773e125f851c676c7e964f44cb222c4a37c8",
+      "size": 163248
     },
     {
       "path": "mods/puestos-cercanos-26.3.jar",
