@@ -1,11 +1,11 @@
 {
-  "version": "2026-12-30T23:35:09",
+  "version": "2026-12-31T00:42:03",
   "edition": "light",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
   "presetHash": "17f57c593542cad2d3d975cccbcb882341d92ceb0f69bb12d8bbca6623c2dc7b",
   "excludedModCount": 21,
-  "fileCount": 237,
+  "fileCount": 238,
   "files": [
     {
       "path": "mods/a-little-furniture-mod-1.11.1.jar",
@@ -199,8 +199,8 @@
     },
     {
       "path": "mods/clic-mapa-26.3.jar",
-      "sha256": "5fbe68c12dae4a6334a03b835284d2059bce21feceb3c08736ed051a540b8609",
-      "size": 13726
+      "sha256": "d5796d0cfbb4b029421bec9e270f5efa824e415dbcdfd02ed1dc95733c156dc6",
+      "size": 12223
     },
     {
       "path": "mods/cloth-config-fabric-26.3.159.jar",
@@ -394,8 +394,8 @@
     },
     {
       "path": "mods/guia-controles-26.3.jar",
-      "sha256": "172e312a6aab55a8c03b2ac1dc050ac80dc74b0d7fa2524cb1e0be4b9c239b77",
-      "size": 152585
+      "sha256": "3f65eba2560569869af61686b7e89a8b06ac92f404b5ef7ac03bca616ef1aa3c",
+      "size": 153479
     },
     {
       "path": "mods/hangglider-elytra-slot-26.3.jar",
@@ -828,6 +828,11 @@
       "size": 7680
     },
     {
+      "path": "mods/rendimiento-trimagos-26.3.jar",
+      "sha256": "3edaf4b7b789edf60116d5e258a0cfd5fc4c5d929f6457c81f5b1cfe61834d0a",
+      "size": 107279
+    },
+    {
       "path": "mods/ResourcefulConfig-6.0.2.jar",
       "sha256": "88ee9fe629e0dfe77306907634e6e8ada164a1a20ff1e2f03968421ea68777d1",
       "size": 444092
@@ -1094,8 +1099,8 @@
     },
     {
       "path": "config/jade/jade.json",
-      "sha256": "97494eba0aac13b4698296a6a1cf8c0ee669d3fc76a29fcc895434dcaa69c915",
-      "size": 8723
+      "sha256": "0c7b7791547e726b172456aa6c2f9240869465f4e9c378258b9e20952a264a7d",
+      "size": 4383
     },
     {
       "path": "config/jade/hide-entities.json",

@@ -296,7 +296,7 @@ def compute_recommended_ram(total_gb: float) -> tuple[int, int]:
     if total_gb <= 6.5:
         return 3072, 1024
     if total_gb <= 9.0:
-        return 4096, 1024
+        return 4096, 768
     if total_gb <= 13.0:
         return 5120, 1536
     return 6144, 2048
@@ -312,20 +312,35 @@ def _upsert_kv_line(text: str, key: str, value: str) -> str:
     return text + newline + "\n"
 
 
-def optimize_launcher_memory(profile_dir: Path, log_fn) -> None:
+# Avoid forcing 16 MiB regions and a fixed young generation on a 4 GiB heap.
+COMPACT_G1_FLAGS = (
+    "-XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=50 "
+    "-XX:MinHeapFreeRatio=15 -XX:MaxHeapFreeRatio=35 "
+    "-XX:+DisableExplicitGC -XX:+UseStringDeduplication"
+)
+
+
+def optimize_launcher_memory(profile_dir: Path, log_fn, *, upgrade_only=False) -> None:
     total_gb = get_total_ram_gb()
     max_mb, min_mb = compute_recommended_ram(total_gb)
+    if upgrade_only and max_mb != 4096:
+        return
+    flags = COMPACT_G1_FLAGS if max_mb == 4096 else G1_FLAGS
     updated_launchers: list[str] = []
     home = Path.home()
 
     # 1. TLauncher (~/.tlauncher/tlauncher-2.0.properties)
     tl_props = home / ".tlauncher" / "tlauncher-2.0.properties"
-    if tl_props.is_file():
+    def previous_tlauncher():
+        properties = tl_props.read_text(encoding="utf-8", errors="replace").replace("\\:", ":").replace("\\=", "=")
+        return ("minecraft.javaargs=" + G1_FLAGS in properties.splitlines()
+                and "minecraft.memory.ram3=4096" in properties.splitlines())
+    if tl_props.is_file() and (not upgrade_only or previous_tlauncher()):
         bak = tl_props.with_name(tl_props.name + ".pre-light.bak")
         if not bak.exists():
             shutil.copy2(tl_props, bak)
         txt = tl_props.read_text(encoding="utf-8", errors="replace")
-        esc_args = G1_FLAGS.replace("\\", "\\\\").replace(":", "\\:").replace("=", "\\=")
+        esc_args = flags.replace("\\", "\\\\").replace(":", "\\:").replace("=", "\\=")
         txt = _upsert_kv_line(txt, "minecraft.memory.ram3", str(max_mb))
         txt = _upsert_kv_line(txt, "minecraft.javaargs", esc_args)
         tl_props.write_text(txt, encoding="utf-8")
@@ -346,7 +361,7 @@ def optimize_launcher_memory(profile_dir: Path, log_fn) -> None:
         if default_lp not in lp_candidates:
             lp_candidates.append(default_lp)
 
-    full_jvm_args = f"-Xmx{max_mb}M -Xms{min_mb}M {G1_FLAGS}"
+    full_jvm_args = f"-Xmx{max_mb}M -Xms{min_mb}M {flags}"
     for lp_path in lp_candidates:
         if not lp_path.is_file():
             continue
@@ -362,7 +377,9 @@ def optimize_launcher_memory(profile_dir: Path, log_fn) -> None:
                 gdir = pval.get("gameDir")
                 match_dir = bool(gdir) and str(Path(gdir).expanduser().resolve()).rstrip("/") == prof_norm
                 match_ver = str(pval.get("lastVersionId", "")).lower() == prof_name.lower() or str(pval.get("name", "")).lower() == prof_name.lower()
-                if match_dir or match_ver:
+                if upgrade_only and pval.get("javaArgs") != "-Xmx4096M -Xms1024M " + G1_FLAGS:
+                    continue
+                if match_dir or (not gdir and match_ver):
                     pval["javaArgs"] = full_jvm_args
                     touched = True
             if touched:
@@ -379,6 +396,11 @@ def optimize_launcher_memory(profile_dir: Path, log_fn) -> None:
     for cfg_path in (profile_dir / "instance.cfg", profile_dir.parent / "instance.cfg"):
         if not cfg_path.is_file():
             continue
+        if upgrade_only:
+            lines = cfg_path.read_text(encoding="utf-8", errors="replace").splitlines()
+            if not all(v in lines for v in ("MinMemAlloc=1024", "MaxMemAlloc=4096", "JvmArgs=" + G1_FLAGS,
+                                            "OverrideMemory=true", "OverrideJavaArgs=true")):
+                continue
         bak = cfg_path.with_name(cfg_path.name + ".pre-light.bak")
         if not bak.exists():
             shutil.copy2(cfg_path, bak)
@@ -388,7 +410,7 @@ def optimize_launcher_memory(profile_dir: Path, log_fn) -> None:
             ("MinMemAlloc", str(min_mb)),
             ("MaxMemAlloc", str(max_mb)),
             ("OverrideJavaArgs", "true"),
-            ("JvmArgs", G1_FLAGS),
+            ("JvmArgs", flags),
         ]:
             txt = _upsert_kv_line(txt, k, v)
         cfg_path.write_text(txt, encoding="utf-8")
@@ -401,12 +423,15 @@ def optimize_launcher_memory(profile_dir: Path, log_fn) -> None:
         try:
             mr_obj = json.loads(mr_profile.read_text(encoding="utf-8"))
             if isinstance(mr_obj, dict) and ("loader" in mr_obj or "game_version" in mr_obj):
+                if upgrade_only and (mr_obj.get("memory") != {"maximum": 4096}
+                                     or (mr_obj.get("java") or {}).get("extra_arguments") != G1_FLAGS.split()):
+                    return
                 bak = mr_profile.with_name(mr_profile.name + ".pre-light.bak")
                 if not bak.exists():
                     shutil.copy2(mr_profile, bak)
                 mr_obj["memory"] = {"maximum": max_mb}
                 mr_obj["java"] = mr_obj.get("java") or {}
-                mr_obj["java"]["extra_arguments"] = G1_FLAGS.split()
+                mr_obj["java"]["extra_arguments"] = flags.split()
                 mr_profile.write_text(json.dumps(mr_obj, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
                 if "Modrinth App" not in updated_launchers:
                     updated_launchers.append("Modrinth App")
@@ -415,7 +440,7 @@ def optimize_launcher_memory(profile_dir: Path, log_fn) -> None:
 
     if updated_launchers:
         log_fn("✓ " + UI["ram_applied"].format(", ".join(updated_launchers), max_mb, total_gb))
-    else:
+    elif not upgrade_only:
         log_fn("• " + UI["ram_none"].format(max_mb, total_gb))
 
 
@@ -1008,12 +1033,14 @@ def run_sync(
             journal.unlink(missing_ok=True)
             started = False
 
-        if apply_light_preset:
+        upgrade_memory = preset_already_applied and "mods/rendimiento-trimagos-26.3.jar" in downloaded_set
+        if apply_light_preset or upgrade_memory:
             try:
-                optimize_launcher_memory(profile_dir, log)
+                optimize_launcher_memory(profile_dir, log, upgrade_only=upgrade_memory)
             except Exception as exc:
                 log(f"Aviso RAM: {exc}")
-            log("✓ " + UI["light_done"])
+            if apply_light_preset:
+                log("✓ " + UI["light_done"])
 
         log(UI["verified"].format(checked))
         progress(100)
