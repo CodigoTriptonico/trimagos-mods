@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-30T23:24:55",
+  "version": "2026-12-30T23:28:31",
   "edition": "light",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
@@ -489,8 +489,8 @@
     },
     {
       "path": "mods/jeg-mejoras-26.3.jar",
-      "sha256": "0c47c5ae866167f2b95f12170aa52c0925e83e5852e363b7bacc89a448f23f7c",
-      "size": 894278
+      "sha256": "442f0ab9f23a9597564fdd6fb9c183b2e7310d8775bf738034753a73cab18a19",
+      "size": 896061
     },
     {
       "path": "mods/jeg-reserva-26.3.jar",
