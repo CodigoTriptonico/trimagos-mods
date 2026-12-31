@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-30T23:09:53",
+    "version":  "2026-12-30T23:24:53",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
     "fileCount":  248,
@@ -541,8 +541,8 @@
                   },
                   {
                       "path":  "mods/jeg-mejoras-26.3.jar",
-                      "sha256":  "9ad7010635a71e619d142427b621e250c8d480949d34abeb58d86f2a0d166c87",
-                      "size":  895765
+                      "sha256":  "0c47c5ae866167f2b95f12170aa52c0925e83e5852e363b7bacc89a448f23f7c",
+                      "size":  894278
                   },
                   {
                       "path":  "mods/jegn-1.8.4+fabric26.3.jar",
