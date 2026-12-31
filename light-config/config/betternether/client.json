@@ -1,0 +1,12 @@
+{
+  "create_version": "26.303.0",
+  "performance": {
+    "lavafall_particles": false,
+    "weeping_obsidian_particles": false
+  },
+  "cosmetic": {
+    "fog_density": 0.0,
+    "thin_armor": true
+  },
+  "modify_version": "26.303.0"
+}

@@ -1,0 +1,21 @@
+version = 1
+enableSodiumMenu = true
+dontCull = []
+signTextCulling = true
+rainCulling = true
+useBlockStateCulling = true
+useCustomItemFrameRenderer = true
+itemFrameMapCulling = true
+useItemFrameLOD = true
+itemFrameLODRange = 6
+useItemFrame3FaceCulling = true
+itemFrame3FaceCullingRange = 1.0
+paintingCulling = true
+leavesCullingMode = "FAST"
+leavesCullingAmount = 1
+includeMangroveRoots = true
+endGatewayCulling = true
+useOnModdedBlocksByDefault = true
+
+[modCompatibility]
+minecraft = true
