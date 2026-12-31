@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-31T02:38:19",
+    "version":  "2026-12-31T02:44:47",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
     "fileCount":  249,
@@ -561,8 +561,8 @@
                   },
                   {
                       "path":  "mods/jei-catalogo-26.3.jar",
-                      "sha256":  "89d4122b13e73cf1440043d8338ca32db69b9e9bf017d10b544b077a14f6040c",
-                      "size":  98820
+                      "sha256":  "25c202df19927b92fb0d797099483cdac1029f71c5df762a5bba976ef032df07",
+                      "size":  98828
                   },
                   {
                       "path":  "mods/jei-favoritos-servidor-26.3.jar",
