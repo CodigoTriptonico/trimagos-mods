@@ -50,8 +50,10 @@ Add-Text Compare 'Comparando archivos en {0} ({1})…' 'Comparing files in {0} (
 Add-Text Verified 'Archivos verificados: {0}' 'Files verified: {0}'
 Add-Text Changes 'Hay una actualización disponible ({0})' 'An update is available ({0})'
 Add-Text Languages 'Activar traducciones de Trimagos' 'Enable Trimagos translations'
-Add-Text LightPreset 'Aplicar optimización Light (partículas, niebla y gráficos al mínimo)' 'Apply Light optimization (minimum particles, fog & graphics)'
+Add-Text LightPreset 'Aplicar optimización Light (partículas, niebla, gráficos y RAM automática)' 'Apply Light optimization (particles, fog, graphics & automatic RAM)'
 Add-Text LightDone 'Modo Light aplicado y optimizado' 'Light mode applied and optimized'
+Add-Text RamApplied 'RAM y Java optimizados ({0}): {1} MB (PC de {2} GB)' 'RAM & Java optimized ({0}): {1} MB ({2} GB PC)'
+Add-Text RamTLauncherOpen 'Aviso: TLauncher está abierto; ciérralo y vuelve a ejecutar con -ForcePreset para que guarde la RAM.' 'Note: TLauncher is open; close it and re-run with -ForcePreset so RAM is saved.'
 Add-Text Counts 'Archivos por descargar: {0} · Mods por quitar: {1}' 'Files to download: {0} · Mods to remove: {1}'
 Add-Text Warning 'Confirma que este perfil usa Minecraft 26.3 con Fabric.' 'Make sure this profile uses Minecraft 26.3 with Fabric.'
 Add-Text Updating 'Actualizando…' 'Updating…'
@@ -532,7 +534,107 @@ $syncWorker = {
                 throw $t.Incomplete
             }
             if ($started) { [IO.File]::Delete($journal); $started = $false }
-            if ($applyLightPreset) { $State.Logs.Enqueue("✓ " + $t.LightDone) }
+            if ($applyLightPreset) {
+                try {
+                    $totalBytes = (Get-CimInstance Win32_ComputerSystem).TotalPhysicalMemory
+                    $totalGB = [math]::Round($totalBytes / 1GB, 1)
+                    if ($totalGB -le 4.5) { $maxMB = 2560; $minMB = 1024 }
+                    elseif ($totalGB -le 6.5) { $maxMB = 3072; $minMB = 1024 }
+                    elseif ($totalGB -le 9.0) { $maxMB = 4096; $minMB = 1024 }
+                    elseif ($totalGB -le 13.0) { $maxMB = 5120; $minMB = 1536 }
+                    else { $maxMB = 6144; $minMB = 2048 }
+                    $g1Flags = '-XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=50 -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:G1HeapRegionSize=16M -XX:+DisableExplicitGC -XX:+UseStringDeduplication'
+                    $utf8NoBom = [Text.UTF8Encoding]::new($false)
+                    $updatedLaunchers = New-Object System.Collections.Generic.List[string]
+
+                    $tlProps = Join-Path $env:APPDATA '.tlauncher\tlauncher-2.0.properties'
+                    if ([IO.File]::Exists($tlProps)) {
+                        $tlBak = "$tlProps.pre-light.bak"
+                        if (![IO.File]::Exists($tlBak)) { [IO.File]::Copy($tlProps, $tlBak) }
+                        $tlText = [IO.File]::ReadAllText($tlProps, $utf8NoBom)
+                        $escArgs = $g1Flags.Replace('\', '\\').Replace(':', '\:').Replace('=', '\=')
+                        foreach ($kv in @(@('minecraft.memory.ram3', "$maxMB"), @('minecraft.javaargs', $escArgs))) {
+                            $ek = [regex]::Escape($kv[0])
+                            $m = [regex]::Match($tlText, "(?m)^$ek=[^\r\n]*")
+                            $nl = "$($kv[0])=$($kv[1])"
+                            if ($m.Success) { $tlText = $tlText.Remove($m.Index, $m.Length).Insert($m.Index, $nl) }
+                            else {
+                                if ($tlText.Length -and !$tlText.EndsWith("`n")) { $tlText += "`r`n" }
+                                $tlText += "$nl`r`n"
+                            }
+                        }
+                        [IO.File]::WriteAllText($tlProps, $tlText, $utf8NoBom)
+                        $updatedLaunchers.Add('TLauncher')
+                        $tlRunning = @(Get-CimInstance Win32_Process -Filter "Name='TLauncher.exe' OR Name='javaw.exe' OR Name='java.exe'" -ErrorAction SilentlyContinue | Where-Object { $_.Name -ieq 'TLauncher.exe' -or ($_.CommandLine -and $_.CommandLine -match 'TLauncher') })
+                        if ($tlRunning.Count -gt 0) { $State.Logs.Enqueue($t.RamTLauncherOpen) }
+                    }
+
+                    $profName = Split-Path $ProfileDir -Leaf
+                    $profNorm = [IO.Path]::GetFullPath($ProfileDir).TrimEnd('\')
+                    $lpCandidates = New-Object System.Collections.Generic.List[string]
+                    $parent1 = Split-Path $ProfileDir -Parent
+                    if ($parent1 -and (Split-Path $parent1 -Leaf) -ieq 'versions') {
+                        $parentMc = Split-Path $parent1 -Parent
+                        if ($parentMc) { $lpCandidates.Add((Join-Path $parentMc 'launcher_profiles.json')) }
+                    }
+                    $defaultLp = Join-Path $env:APPDATA '.minecraft\launcher_profiles.json'
+                    if (!$lpCandidates.Contains($defaultLp)) { $lpCandidates.Add($defaultLp) }
+                    $fullJvmArgs = "-Xmx${maxMB}M -Xms${minMB}M $g1Flags"
+                    foreach ($lpPath in $lpCandidates) {
+                        if (![IO.File]::Exists($lpPath)) { continue }
+                        try {
+                            $lpObj = [IO.File]::ReadAllText($lpPath, $utf8NoBom) | ConvertFrom-Json
+                            if (!$lpObj -or !$lpObj.profiles) { continue }
+                            $touched = $false
+                            foreach ($pProp in $lpObj.profiles.PSObject.Properties) {
+                                $pVal = $pProp.Value
+                                $matchDir = ($pVal.gameDir -and ([IO.Path]::GetFullPath([string]$pVal.gameDir).TrimEnd('\') -ieq $profNorm))
+                                $matchVer = ($pVal.lastVersionId -ieq $profName) -or ($pVal.name -ieq $profName)
+                                if ($matchDir -or $matchVer) {
+                                    Add-Member -InputObject $pVal -NotePropertyName javaArgs -NotePropertyValue $fullJvmArgs -Force
+                                    $touched = $true
+                                }
+                            }
+                            if ($touched) {
+                                $lpBak = "$lpPath.pre-light.bak"
+                                if (![IO.File]::Exists($lpBak)) { [IO.File]::Copy($lpPath, $lpBak) }
+                                [IO.File]::WriteAllText($lpPath, (Format-PackJson ($lpObj | ConvertTo-Json -Depth 30)), $utf8NoBom)
+                                if (!$updatedLaunchers.Contains('Minecraft Launcher')) { $updatedLaunchers.Add('Minecraft Launcher') }
+                            }
+                        } catch {}
+                    }
+
+                    foreach ($cfgCand in @((Join-Path $ProfileDir 'instance.cfg'), (Join-Path (Split-Path $ProfileDir -Parent) 'instance.cfg'))) {
+                        if (![IO.File]::Exists($cfgCand)) { continue }
+                        $cfgBak = "$cfgCand.pre-light.bak"
+                        if (![IO.File]::Exists($cfgBak)) { [IO.File]::Copy($cfgCand, $cfgBak) }
+                        $cfgText = [IO.File]::ReadAllText($cfgCand, $utf8NoBom)
+                        foreach ($kv in @(
+                            @('OverrideMemory', 'true'),
+                            @('MinMemAlloc', "$minMB"),
+                            @('MaxMemAlloc', "$maxMB"),
+                            @('OverrideJavaArgs', 'true'),
+                            @('JvmArgs', $g1Flags)
+                        )) {
+                            $ek = [regex]::Escape($kv[0])
+                            $m = [regex]::Match($cfgText, "(?m)^$ek=[^\r\n]*")
+                            $nl = "$($kv[0])=$($kv[1])"
+                            if ($m.Success) { $cfgText = $cfgText.Remove($m.Index, $m.Length).Insert($m.Index, $nl) }
+                            else {
+                                if ($cfgText.Length -and !$cfgText.EndsWith("`n")) { $cfgText += "`r`n" }
+                                $cfgText += "$nl`r`n"
+                            }
+                        }
+                        [IO.File]::WriteAllText($cfgCand, $cfgText, $utf8NoBom)
+                        if (!$updatedLaunchers.Contains('Prism/MultiMC')) { $updatedLaunchers.Add('Prism/MultiMC') }
+                    }
+
+                    if ($updatedLaunchers.Count -gt 0) {
+                        $State.Logs.Enqueue("✓ " + ($t.RamApplied -f ($updatedLaunchers -join ', '), $maxMB, $totalGB))
+                    }
+                } catch {}
+                $State.Logs.Enqueue("✓ " + $t.LightDone)
+            }
             $State.Logs.Enqueue(($t.Verified -f $checked))
             $State.Success = $true
         } catch {

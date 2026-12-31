@@ -1,9 +1,9 @@
 {
-  "version": "2026-12-30T20:44:59",
+  "version": "2026-12-30T20:52:26",
   "edition": "light",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
-  "presetHash": "7af892fa6cbe3aef6ea3e30e22d25b0ba0162650925100f642ba20ac55c73452",
+  "presetHash": "c7285835c1a1a6a18c1170bc1b3d5355c9e3c6ee05e81a2dc932399566569a8b",
   "excludedModCount": 23,
   "fileCount": 234,
   "files": [
@@ -1126,8 +1126,8 @@
       "path": "config/flywheel-client.json",
       "sourcePath": "light-config/config/flywheel-client.json",
       "preset": true,
-      "sha256": "dc14ad455028f72e8557ee3be5e4ffaf5b45c8cbfda8a8fa5bc192690ad8992c",
-      "size": 937
+      "sha256": "ca245481d9109901ecb24ef4bb9fec2509feb625e3dc3baedbdc3c732176289a",
+      "size": 936
     },
     {
       "path": "config/iceandfire-client.toml",

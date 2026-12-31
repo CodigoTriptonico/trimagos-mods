@@ -16,7 +16,7 @@
       "Default: -1",
       "Range: -1 ~ 32"
     ],
-    "value": -1
+    "value": 1
   },
   "flwBackends": {
     "comment": "Config options for Flywheel's built-in backends.",
