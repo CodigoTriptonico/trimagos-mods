@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-31T00:42:03",
+  "version": "2026-12-31T01:07:05",
   "edition": "light",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
@@ -824,13 +824,13 @@
     },
     {
       "path": "mods/rendimiento-light-26.3.jar",
-      "sha256": "4bf61fddd1827acf6cac59c7d763eb307d906269c750ecedb99319d6621b807d",
-      "size": 7680
+      "sha256": "01b588e4b522fa4b380ee45c33841c96a7664446a498ac0efb50b37d95f9a9de",
+      "size": 9814
     },
     {
       "path": "mods/rendimiento-trimagos-26.3.jar",
-      "sha256": "3edaf4b7b789edf60116d5e258a0cfd5fc4c5d929f6457c81f5b1cfe61834d0a",
-      "size": 107279
+      "sha256": "07fcc782a3288a0b98d0a41d8b50b672fe22ba519950c9a6feba887571b9598a",
+      "size": 108530
     },
     {
       "path": "mods/ResourcefulConfig-6.0.2.jar",
@@ -1099,8 +1099,8 @@
     },
     {
       "path": "config/jade/jade.json",
-      "sha256": "0c7b7791547e726b172456aa6c2f9240869465f4e9c378258b9e20952a264a7d",
-      "size": 4383
+      "sha256": "97494eba0aac13b4698296a6a1cf8c0ee669d3fc76a29fcc895434dcaa69c915",
+      "size": 8723
     },
     {
       "path": "config/jade/hide-entities.json",
