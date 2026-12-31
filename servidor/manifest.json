@@ -1762,9 +1762,9 @@
     {
       "path": "mods/torretas-control-26.3.jar",
       "id": "torretas_control",
-      "version": "2.1.4+26.3",
-      "sha256": "4e1ff8de84addb5d2d6ef470815d5c2270fdc6346d6cb1a8294b424cd6c62224",
-      "size": 53389
+      "version": "2.1.5+26.3",
+      "sha256": "10929e566d54decf9c18b4a87d47fc53bf9f21686653f3f0583d3ac1fa137dd5",
+      "size": 53584
     },
     {
       "path": "mods/travelersbackpack-fabric-26.3-11.4.3.jar",

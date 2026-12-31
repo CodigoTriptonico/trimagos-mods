@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-30T21:19:33",
+    "version":  "2026-12-30T21:59:49",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
     "fileCount":  248,
@@ -566,8 +566,8 @@
                   },
                   {
                       "path":  "mods/jei-favoritos-servidor-26.3.jar",
-                      "sha256":  "6b95b57a035d7073b19368481dfdbb5dab22359db1482689b9e9b8254758803e",
-                      "size":  148839
+                      "sha256":  "d6b1fb5ecef994a0fd05e348af5768b27aa4decf1ee18099af094ed93775464d",
+                      "size":  148868
                   },
                   {
                       "path":  "mods/jukeboxgroove-1.0.0.jar",
@@ -1051,8 +1051,8 @@
                   },
                   {
                       "path":  "mods/torretas-control-26.3.jar",
-                      "sha256":  "4e1ff8de84addb5d2d6ef470815d5c2270fdc6346d6cb1a8294b424cd6c62224",
-                      "size":  53389
+                      "sha256":  "10929e566d54decf9c18b4a87d47fc53bf9f21686653f3f0583d3ac1fa137dd5",
+                      "size":  53584
                   },
                   {
                       "path":  "mods/tradeoffer-0.1.7.jar",
