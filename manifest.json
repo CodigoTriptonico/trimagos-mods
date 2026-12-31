@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-31T12:26:21",
+    "version":  "2026-12-31T12:34:20",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
     "fileCount":  249,
@@ -956,8 +956,8 @@
                   },
                   {
                       "path":  "mods/sonidos-trimagos-26.3.jar",
-                      "sha256":  "7b1cdbe50d41f7e404915137703b371d1f21cc24e6e24899107a53806e81b810",
-                      "size":  28519
+                      "sha256":  "817f123011a5288d20db8b7acdaaf97ee44be8e092355e501c40044efbd737d4",
+                      "size":  35343
                   },
                   {
                       "path":  "mods/spawners-mapa-26.3.jar",
