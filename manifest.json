@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-30T23:01:29",
+    "version":  "2026-12-30T23:09:53",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
     "fileCount":  248,
@@ -216,8 +216,8 @@
                   },
                   {
                       "path":  "mods/clic-mapa-26.3.jar",
-                      "sha256":  "208c1a066e20de3aecd7e734bff565c94e11a8681902778edf6a1e3f2d875306",
-                      "size":  13715
+                      "sha256":  "5fbe68c12dae4a6334a03b835284d2059bce21feceb3c08736ed051a540b8609",
+                      "size":  13726
                   },
                   {
                       "path":  "mods/cloth-config-fabric-26.3.159.jar",
@@ -346,8 +346,8 @@
                   },
                   {
                       "path":  "mods/exploradores-26.3.jar",
-                      "sha256":  "aac2a70ae84dd3b9842bf3fa75ad58a400e46ceb1324bf1fa01f4b75ee1f7f1a",
-                      "size":  28051
+                      "sha256":  "2eac32fa454741b268c5c09673972156e7e5f14e18e4d30ccd823b1141b8acb4",
+                      "size":  28088
                   },
                   {
                       "path":  "mods/ExplorersCompass-26.3-2.5.2-fabric.jar",
@@ -866,8 +866,8 @@
                   },
                   {
                       "path":  "mods/proyectos-26.3.jar",
-                      "sha256":  "1ec2f4c7392aaee4ff9dc96a19f5321ccd3b55dbf536fd858490534826dd0ed8",
-                      "size":  145605
+                      "sha256":  "727ce64352fd9826734a97bdd42805b92477ea1a9f606444d863484a624e953b",
+                      "size":  145639
                   },
                   {
                       "path":  "mods/puffish_attributes-0.8.3-26.3-fabric.jar",

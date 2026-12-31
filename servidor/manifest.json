@@ -579,9 +579,9 @@
     {
       "path": "mods/exploradores-26.3.jar",
       "id": "exploradores",
-      "version": "1.0.0+26.3",
-      "sha256": "aac2a70ae84dd3b9842bf3fa75ad58a400e46ceb1324bf1fa01f4b75ee1f7f1a",
-      "size": 28051
+      "version": "1.0.1+26.3",
+      "sha256": "2eac32fa454741b268c5c09673972156e7e5f14e18e4d30ccd823b1141b8acb4",
+      "size": 28088
     },
     {
       "path": "mods/ExplorersCompass-26.3-2.5.2-fabric.jar",
@@ -1412,9 +1412,9 @@
     {
       "path": "mods/proyectos-26.3.jar",
       "id": "obras",
-      "version": "1.5.2+26.3",
-      "sha256": "1ec2f4c7392aaee4ff9dc96a19f5321ccd3b55dbf536fd858490534826dd0ed8",
-      "size": 145605
+      "version": "1.5.3+26.3",
+      "sha256": "727ce64352fd9826734a97bdd42805b92477ea1a9f606444d863484a624e953b",
+      "size": 145639
     },
     {
       "path": "mods/puestos-cercanos-26.3.jar",
