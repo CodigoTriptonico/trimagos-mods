@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-31T13:31:14",
+    "version":  "2026-12-31T14:07:44",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
     "fileCount":  249,
@@ -1196,8 +1196,8 @@
                   },
                   {
                       "path":  "config/healthbars-client.toml",
-                      "sha256":  "1241eadd944de14f99536a659736e560a8c7fff037471c80bf4fa1ca5a168e3c",
-                      "size":  10467
+                      "sha256":  "02cc6fc4ca088b064737becce98a2e5ecf328009711e87643f66594ea81b843e",
+                      "size":  10468
                   },
                   {
                       "path":  "config/jade/hide-entities.json",

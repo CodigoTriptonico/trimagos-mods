@@ -47,7 +47,7 @@ any_rendering = true
 	max_render_distance = 32
 	#Show health bars from mobs obstructed by walls the player cannot see through, similar to the nameplates of other players.
 	#Default Value: true
-	behind_walls = true
+	behind_walls = false
 	#The default width multiplier for the health bar display.
 	#Default Value: 2
 	# Default: 2
