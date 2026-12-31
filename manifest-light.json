@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-31T14:02:52",
+  "version": "2026-12-31T14:18:37",
   "edition": "light",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
@@ -269,8 +269,8 @@
     },
     {
       "path": "mods/eco-disparo-26.3.jar",
-      "sha256": "4a009c8463e3c7e0c2b4719ae558aa62ea4a05f2decf5d5d1ae23879bc57000b",
-      "size": 15269
+      "sha256": "6570b880db04499ccb7ae3c11592e6f474adcd41385d190cd45896bceaff3868",
+      "size": 19883
     },
     {
       "path": "mods/effortlessbuilding-fabric-26.3-4.3.jar",

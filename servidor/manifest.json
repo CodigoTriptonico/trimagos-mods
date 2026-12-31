@@ -40,9 +40,9 @@
     {
       "path": "mods/aggro-dinamico-26.3.jar",
       "id": "aggro_dinamico",
-      "version": "2.2.1+26.3",
-      "sha256": "c65a04adfad139e582d3fe49b43790c878a7fefa04edd96ec962e6d0d06db1a0",
-      "size": 49505
+      "version": "2.3.0+26.3",
+      "sha256": "d325c35edb82dcb3537673faba8f40fe23eea3c2fff9a9824c8f9dd0de1e4e7e",
+      "size": 70961
     },
     {
       "path": "mods/alcance-gatos-26.3.jar",
