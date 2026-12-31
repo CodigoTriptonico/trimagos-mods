@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-31T01:39:53",
+    "version":  "2026-12-31T01:53:22",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
     "fileCount":  249,
@@ -901,8 +901,8 @@
                   },
                   {
                       "path":  "mods/rendimiento-trimagos-26.3.jar",
-                      "sha256":  "07fcc782a3288a0b98d0a41d8b50b672fe22ba519950c9a6feba887571b9598a",
-                      "size":  108530
+                      "sha256":  "177456b7b816bd57b9a29387ee2341366b469397e371c56a3a0f1376b2a0fa2b",
+                      "size":  117170
                   },
                   {
                       "path":  "mods/ResourcefulConfig-6.0.2.jar",
