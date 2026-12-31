@@ -1,6 +1,6 @@
 {
   "minecraft": "26.3",
-  "fileCount": 284,
+  "fileCount": 285,
   "files": [
     {
       "path": "mods/a-little-furniture-mod-1.11.1.jar",
@@ -575,6 +575,13 @@
       "version": "1.1.1+26.3",
       "sha256": "a9f0a07235a675dab0cbfb3d5c0f21a5d8d887200569570e8e6ca2c1349d68ae",
       "size": 30906
+    },
+    {
+      "path": "mods/expediciones-26.3.jar",
+      "id": "expediciones",
+      "version": "1.0.0+26.3",
+      "sha256": "4f9735865c9e8effd9dfd77ee2d828cdb2d3afe35786808b8e0c20e65ddaf5c7",
+      "size": 239854
     },
     {
       "path": "mods/exploradores-26.3.jar",
