@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-31T03:03:40",
+  "version": "2026-12-31T11:26:51",
   "edition": "light",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
@@ -824,8 +824,8 @@
     },
     {
       "path": "mods/rendimiento-light-26.3.jar",
-      "sha256": "01b588e4b522fa4b380ee45c33841c96a7664446a498ac0efb50b37d95f9a9de",
-      "size": 9814
+      "sha256": "4016d32c32e24bdd1f6177e63d86be477bdd55938990907f85c5c5fffea57d7f",
+      "size": 10128
     },
     {
       "path": "mods/rendimiento-trimagos-26.3.jar",
