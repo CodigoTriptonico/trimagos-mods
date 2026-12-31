@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-31T14:18:37",
+  "version": "2026-12-31T14:22:22",
   "edition": "light",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
@@ -969,8 +969,8 @@
     },
     {
       "path": "mods/torretas-control-26.3.jar",
-      "sha256": "10929e566d54decf9c18b4a87d47fc53bf9f21686653f3f0583d3ac1fa137dd5",
-      "size": 53584
+      "sha256": "e97c61ec7d049f9b69ea6d11045809e78367b74d5484ee8cd8790a9624f2e094",
+      "size": 162397
     },
     {
       "path": "mods/tradeoffer-0.1.7.jar",
@@ -1099,8 +1099,8 @@
     },
     {
       "path": "config/jade/jade.json",
-      "sha256": "97494eba0aac13b4698296a6a1cf8c0ee669d3fc76a29fcc895434dcaa69c915",
-      "size": 8723
+      "sha256": "0c7b7791547e726b172456aa6c2f9240869465f4e9c378258b9e20952a264a7d",
+      "size": 4383
     },
     {
       "path": "config/jade/hide-entities.json",
