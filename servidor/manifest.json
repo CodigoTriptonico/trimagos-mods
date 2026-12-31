@@ -894,9 +894,9 @@
     {
       "path": "mods/jei-favoritos-servidor-26.3.jar",
       "id": "jei_favoritos_servidor",
-      "version": "1.4.2+26.3",
-      "sha256": "d6b1fb5ecef994a0fd05e348af5768b27aa4decf1ee18099af094ed93775464d",
-      "size": 148868
+      "version": "1.4.3+26.3",
+      "sha256": "caede2880558427ced694202510d20b85beff649962a6ea9ecebaab265b12bf0",
+      "size": 152994
     },
     {
       "path": "mods/jukebox-multijugador-26.3.jar",
@@ -1412,9 +1412,9 @@
     {
       "path": "mods/proyectos-26.3.jar",
       "id": "obras",
-      "version": "1.5.3+26.3",
-      "sha256": "727ce64352fd9826734a97bdd42805b92477ea1a9f606444d863484a624e953b",
-      "size": 145639
+      "version": "1.5.4+26.3",
+      "sha256": "09ff18dda490e82ba86deffc87bda609214bcf4a27bda5220c731d027d198616",
+      "size": 145446
     },
     {
       "path": "mods/puestos-cercanos-26.3.jar",
