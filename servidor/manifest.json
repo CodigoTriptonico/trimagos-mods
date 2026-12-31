@@ -1727,9 +1727,9 @@
     {
       "path": "mods/toms-conteo-cofres-26.3.jar",
       "id": "toms_conteo_cofres",
-      "version": "1.0.3+26.3",
-      "sha256": "ece4ddec68b8dbefe8f81d8c35d6276ed5c88f9b0dd03a0d89d2135bf214ce60",
-      "size": 9576
+      "version": "1.0.4+26.3",
+      "sha256": "1eda31418e318a1b3150d38978932352c635c8519fc6ab7b4d79399330160877",
+      "size": 11379
     },
     {
       "path": "mods/toms-wireless-star-26.3.jar",
