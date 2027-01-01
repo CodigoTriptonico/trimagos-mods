@@ -1769,9 +1769,9 @@
     {
       "path": "mods/torretas-control-26.3.jar",
       "id": "torretas_control",
-      "version": "3.0.1+26.3",
-      "sha256": "46a15ca1e6627ca3eb451c83dbfe9a15e06a4373bebff843382a9c3096732429",
-      "size": 162467
+      "version": "3.0.2+26.3",
+      "sha256": "9fde5877cdd0fedf365e19320d2821aeec9e1eb96015a121993116fa61857afc",
+      "size": 162505
     },
     {
       "path": "mods/travelersbackpack-fabric-26.3-11.4.3.jar",
@@ -1832,9 +1832,9 @@
     {
       "path": "mods/trinkets-slots-fix-26.3.jar",
       "id": "trinkets_slots_fix",
-      "version": "1.4.5+26.3",
-      "sha256": "f3c8b78397d6b0e0c226efe27eeada5b25c711c20fc4be15d0cd89944f4d8b76",
-      "size": 61767
+      "version": "1.4.6+26.3",
+      "sha256": "7df860f38919f998c6a2f9ce90d41150bce46332d6ead532c821cb32cc4a2502",
+      "size": 63040
     },
     {
       "path": "mods/tunneling-26.3.jar",
