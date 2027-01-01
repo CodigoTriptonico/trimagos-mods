@@ -453,9 +453,9 @@
     {
       "path": "mods/dificultad-centro-26.3.jar",
       "id": "dificultad_centro",
-      "version": "1.5.0+26.3",
-      "sha256": "83eb718e12419351779dee5e73d4e155fe991f8c82c862466de58a1c7db1309a",
-      "size": 333334
+      "version": "1.6.0+26.3",
+      "sha256": "e420241fe8ca85302015134c4651add5d7bc01901ea1176807203c7b017411ab",
+      "size": 333355
     },
     {
       "path": "mods/down-but-not-out-0.5.2+26.3.jar",
@@ -593,9 +593,9 @@
     {
       "path": "mods/expediciones-26.3.jar",
       "id": "expediciones",
-      "version": "1.5.0+26.3",
-      "sha256": "5de150c23f7c2ee13c1ec6d63db51ec37c538540cebd9a5a82eae62eb9978da5",
-      "size": 292474
+      "version": "2.0.0+26.3",
+      "sha256": "46fa8077a5ea73313ae22132a95d03a5337ddf41ca9ca14a6425c4179e29951d",
+      "size": 331014
     },
     {
       "path": "mods/exploradores-26.3.jar",

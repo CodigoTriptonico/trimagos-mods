@@ -1,5 +1,5 @@
 {
-  "version": "2027-01-01T11:41:50",
+  "version": "2027-01-01T14:38:38",
   "edition": "light",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
@@ -199,8 +199,8 @@
     },
     {
       "path": "mods/clic-mapa-26.3.jar",
-      "sha256": "d5796d0cfbb4b029421bec9e270f5efa824e415dbcdfd02ed1dc95733c156dc6",
-      "size": 12223
+      "sha256": "ae7a8ac655f6b003e928ce31f3be3331f2da3e4ffd4323fa867af8ef380665c1",
+      "size": 13703
     },
     {
       "path": "mods/cloth-config-fabric-26.3.159.jar",
@@ -319,8 +319,8 @@
     },
     {
       "path": "mods/expediciones-26.3.jar",
-      "sha256": "5de150c23f7c2ee13c1ec6d63db51ec37c538540cebd9a5a82eae62eb9978da5",
-      "size": 292474
+      "sha256": "46fa8077a5ea73313ae22132a95d03a5337ddf41ca9ca14a6425c4179e29951d",
+      "size": 331014
     },
     {
       "path": "mods/exploradores-26.3.jar",
@@ -1114,8 +1114,8 @@
     },
     {
       "path": "config/jade/jade.json",
-      "sha256": "0c7b7791547e726b172456aa6c2f9240869465f4e9c378258b9e20952a264a7d",
-      "size": 4383
+      "sha256": "97494eba0aac13b4698296a6a1cf8c0ee669d3fc76a29fcc895434dcaa69c915",
+      "size": 8723
     },
     {
       "path": "config/jade/hide-entities.json",
