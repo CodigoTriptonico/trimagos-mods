@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-31T21:45:37",
+  "version": "2026-12-31T21:50:48",
   "edition": "light",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
@@ -944,8 +944,8 @@
     },
     {
       "path": "mods/toms-categorias-26.3.jar",
-      "sha256": "425f2f2ee354337114a1ce1f73cb6a18725445f60a532afd17dfd849d8aea0ba",
-      "size": 106716
+      "sha256": "3282e6c5d3024431806b3ab4cd0f0ae9ee3ce0a073b31bd5b6bf550481596414",
+      "size": 106719
     },
     {
       "path": "mods/toms-wireless-star-26.3.jar",
