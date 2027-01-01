@@ -1,6 +1,6 @@
 {
   "minecraft": "26.3",
-  "fileCount": 287,
+  "fileCount": 288,
   "files": [
     {
       "path": "mods/a-little-furniture-mod-1.11.1.jar",
@@ -582,6 +582,13 @@
       "version": "1.1.1+26.3",
       "sha256": "a9f0a07235a675dab0cbfb3d5c0f21a5d8d887200569570e8e6ca2c1349d68ae",
       "size": 30906
+    },
+    {
+      "path": "mods/estructuras-regionales-26.3.jar",
+      "id": "estructuras_regionales",
+      "version": "1.0.0+26.3",
+      "sha256": "5786d082620894e3d5a588b1fbc5fa153a186841cfb6347e1026776221f7520e",
+      "size": 13634
     },
     {
       "path": "mods/expediciones-26.3.jar",
