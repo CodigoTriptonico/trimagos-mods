@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-31T22:18:21",
+  "version": "2026-12-31T23:29:02",
   "edition": "light",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
@@ -314,8 +314,8 @@
     },
     {
       "path": "mods/expediciones-26.3.jar",
-      "sha256": "3a454712d52cf1063cf752447a36bc44a12bca7bf3a6a4e198a09c24df937c9e",
-      "size": 271430
+      "sha256": "2d5a633e206142a337eb274d047980a3a977d8ba0293d9902492fa8e91449e88",
+      "size": 257955
     },
     {
       "path": "mods/exploradores-26.3.jar",
@@ -1104,8 +1104,8 @@
     },
     {
       "path": "config/jade/jade.json",
-      "sha256": "97494eba0aac13b4698296a6a1cf8c0ee669d3fc76a29fcc895434dcaa69c915",
-      "size": 8723
+      "sha256": "0c7b7791547e726b172456aa6c2f9240869465f4e9c378258b9e20952a264a7d",
+      "size": 4383
     },
     {
       "path": "config/jade/hide-entities.json",
