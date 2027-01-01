@@ -1,6 +1,6 @@
 {
   "minecraft": "26.3",
-  "fileCount": 285,
+  "fileCount": 287,
   "files": [
     {
       "path": "mods/a-little-furniture-mod-1.11.1.jar",
@@ -353,6 +353,13 @@
       "size": 5715213
     },
     {
+      "path": "mods/confee-0.3.0-26.3-fabric.jar",
+      "id": "confee",
+      "version": "0.3.0",
+      "sha256": "d7e3d675f919609e529b533e0560fe0760263d71362f551e10d2b621dfd6711a",
+      "size": 967186
+    },
+    {
       "path": "mods/configurable-3.5.3+26.3-fabric.jar",
       "id": "configurable",
       "version": "3.5.3",
@@ -579,9 +586,9 @@
     {
       "path": "mods/expediciones-26.3.jar",
       "id": "expediciones",
-      "version": "1.3.0+26.3",
-      "sha256": "f780902d6750a667d60be79bb24a3558e1d40a621143d084812ca1b96c893e39",
-      "size": 265459
+      "version": "1.4.0+26.3",
+      "sha256": "9350deb28831bfa625d90233d3ab9c08a9f2bbfa32f7e77ae592aa39eabc3582",
+      "size": 273478
     },
     {
       "path": "mods/exploradores-26.3.jar",
@@ -801,6 +808,13 @@
       "size": 3601
     },
     {
+      "path": "mods/infernalmobs-1.2.0+mc26.3.jar",
+      "id": "infernalmobs",
+      "version": "1.2.0+mc26.3",
+      "sha256": "25cc5802db4f3091cc53cace77a0b48c1405f3053bbf0165a8b504d3e6ba1b0f",
+      "size": 214022
+    },
+    {
       "path": "mods/inventory-plus-3.1.0+26.3.jar",
       "id": "inventoryplus",
       "version": "3.1.0+26.3",
@@ -880,9 +894,9 @@
     {
       "path": "mods/jeg-mejoras-26.3.jar",
       "id": "jeg_mejoras",
-      "version": "1.8.0+26.3",
-      "sha256": "46ab768bf9c636f26e60bf5cfbb8d0bb05502ee2585f2ee2604cb9b533411562",
-      "size": 968972
+      "version": "1.9.0+26.3",
+      "sha256": "1a5428e05f077c9ce4619c5c1dbaac5995312a866740b131b20f70c0c1ec3394",
+      "size": 1153326
     },
     {
       "path": "mods/jegn-1.8.4+fabric26.3.jar",

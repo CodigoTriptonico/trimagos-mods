@@ -1,11 +1,11 @@
 {
-  "version": "2026-12-31T23:53:55",
+  "version": "2027-01-01T00:31:05",
   "edition": "light",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
   "presetHash": "17f57c593542cad2d3d975cccbcb882341d92ceb0f69bb12d8bbca6623c2dc7b",
   "excludedModCount": 21,
-  "fileCount": 239,
+  "fileCount": 241,
   "files": [
     {
       "path": "mods/a-little-furniture-mod-1.11.1.jar",
@@ -218,6 +218,11 @@
       "size": 10525
     },
     {
+      "path": "mods/confee-0.3.0-26.3-fabric.jar",
+      "sha256": "d7e3d675f919609e529b533e0560fe0760263d71362f551e10d2b621dfd6711a",
+      "size": 967186
+    },
+    {
       "path": "mods/create-cierre-fix-26.3.jar",
       "sha256": "b577ef45e8a5fee03b76c1ba27053ddf7d700c903385619c1cf1b9420a2069c1",
       "size": 6989
@@ -314,8 +319,8 @@
     },
     {
       "path": "mods/expediciones-26.3.jar",
-      "sha256": "f780902d6750a667d60be79bb24a3558e1d40a621143d084812ca1b96c893e39",
-      "size": 265459
+      "sha256": "9350deb28831bfa625d90233d3ab9c08a9f2bbfa32f7e77ae592aa39eabc3582",
+      "size": 273478
     },
     {
       "path": "mods/exploradores-26.3.jar",
@@ -438,6 +443,11 @@
       "size": 2465151
     },
     {
+      "path": "mods/infernalmobs-1.2.0+mc26.3.jar",
+      "sha256": "25cc5802db4f3091cc53cace77a0b48c1405f3053bbf0165a8b504d3e6ba1b0f",
+      "size": 214022
+    },
+    {
       "path": "mods/inspector-tuberias-26.3.jar",
       "sha256": "c8fb7a96809eb4ef88085e6bdd623910e9d98b585e61f6cc814119ad5218a5d7",
       "size": 24480
@@ -494,8 +504,8 @@
     },
     {
       "path": "mods/jeg-mejoras-26.3.jar",
-      "sha256": "46ab768bf9c636f26e60bf5cfbb8d0bb05502ee2585f2ee2604cb9b533411562",
-      "size": 968972
+      "sha256": "1a5428e05f077c9ce4619c5c1dbaac5995312a866740b131b20f70c0c1ec3394",
+      "size": 1153326
     },
     {
       "path": "mods/jeg-reserva-26.3.jar",
