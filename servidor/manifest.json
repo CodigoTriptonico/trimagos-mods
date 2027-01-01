@@ -453,9 +453,9 @@
     {
       "path": "mods/dificultad-centro-26.3.jar",
       "id": "dificultad_centro",
-      "version": "1.3.5+26.3",
-      "sha256": "41ee02518c9f584dcae55d9ecd48cf4f52532d5061ff181c6cc28eb37da70d8b",
-      "size": 326669
+      "version": "1.4.0+26.3",
+      "sha256": "72b3134d7916f335d3a145df4ea1c85c8f3e8051ea0590f3e1116a31a66c3733",
+      "size": 329659
     },
     {
       "path": "mods/down-but-not-out-0.5.2+26.3.jar",
@@ -481,9 +481,9 @@
     {
       "path": "mods/dragones-progresivos-26.3.jar",
       "id": "dragones_progresivos",
-      "version": "1.1.1+26.3",
-      "sha256": "08fc5e114539b7c9afe35fb3ad39ad43a869c80c21ebe4a5b023fea0e6968af5",
-      "size": 5128
+      "version": "1.2.0+26.3",
+      "sha256": "c908dcb13174e7f5d4f1c2cf2574373ebe224e19c906815696d0b3c83d33e684",
+      "size": 4800
     },
     {
       "path": "mods/dragons-revamped-2.0.2+26.3.jar",
@@ -719,9 +719,9 @@
     {
       "path": "mods/gunner-range-26.3.jar",
       "id": "gunner_range",
-      "version": "1.0.10+26.3",
-      "sha256": "12dce3f5b6ad1ce9c101d8cafb113628bbf833760e81e65ab9d8b5c0f6de98b7",
-      "size": 16363
+      "version": "1.1.0+26.3",
+      "sha256": "6c5fe846753ba84fa8413cc7ccf751bb77d9dac8b806e5bb273659302775197d",
+      "size": 16098
     },
     {
       "path": "mods/hangglider-elytra-slot-26.3.jar",
@@ -887,9 +887,9 @@
     {
       "path": "mods/jefes-progresivos-26.3.jar",
       "id": "jefes_progresivos",
-      "version": "1.2.1+26.3",
-      "sha256": "ec628ea81bcce0fffdb582fa47940c4a6cc508b915465a858a5a2888297ff0bf",
-      "size": 19574
+      "version": "1.3.0+26.3",
+      "sha256": "3f87b891bf17c9ee60d54e525381fb667ca8b46a7baafa1b763736bf25f4fa63",
+      "size": 19226
     },
     {
       "path": "mods/jeg-mejoras-26.3.jar",
