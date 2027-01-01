@@ -1,6 +1,6 @@
 {
   "minecraft": "26.3",
-  "fileCount": 285,
+  "fileCount": 286,
   "files": [
     {
       "path": "mods/a-little-furniture-mod-1.11.1.jar",
@@ -239,6 +239,13 @@
       "version": "4.0.2+mc26.1-fabric",
       "sha256": "7540d0a1f8b87c43395408077b0e92951392fb9671a288218cb68d3f93eb6148",
       "size": 339687
+    },
+    {
+      "path": "mods/c2me-fabric-mc26.3-0.4.2-alpha.0.134.jar",
+      "id": "c2me",
+      "version": "0.4.2-alpha.0.134+26.3",
+      "sha256": "ac4283aa495c548c6b487380614d852c69c51914d350dfe96f7eb1216f2f2553",
+      "size": 4949293
     },
     {
       "path": "mods/camerapture-1.10.15+mc26.3.jar",

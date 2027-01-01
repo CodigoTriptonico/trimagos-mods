@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-31T21:50:48",
+  "version": "2026-12-31T22:18:21",
   "edition": "light",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
@@ -944,8 +944,8 @@
     },
     {
       "path": "mods/toms-categorias-26.3.jar",
-      "sha256": "3282e6c5d3024431806b3ab4cd0f0ae9ee3ce0a073b31bd5b6bf550481596414",
-      "size": 106719
+      "sha256": "9d9c385de0d69341e2d13e284cd52dce546937b6810f6d76abb0008672095cb2",
+      "size": 106984
     },
     {
       "path": "mods/toms-wireless-star-26.3.jar",
@@ -1104,8 +1104,8 @@
     },
     {
       "path": "config/jade/jade.json",
-      "sha256": "0c7b7791547e726b172456aa6c2f9240869465f4e9c378258b9e20952a264a7d",
-      "size": 4383
+      "sha256": "97494eba0aac13b4698296a6a1cf8c0ee669d3fc76a29fcc895434dcaa69c915",
+      "size": 8723
     },
     {
       "path": "config/jade/hide-entities.json",
