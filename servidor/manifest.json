@@ -453,9 +453,9 @@
     {
       "path": "mods/dificultad-centro-26.3.jar",
       "id": "dificultad_centro",
-      "version": "1.4.0+26.3",
-      "sha256": "72b3134d7916f335d3a145df4ea1c85c8f3e8051ea0590f3e1116a31a66c3733",
-      "size": 329659
+      "version": "1.4.1+26.3",
+      "sha256": "922d997e2ea7a94750b0b31770ad64e5014c62bb4a402a5a867083bf0456370c",
+      "size": 329834
     },
     {
       "path": "mods/down-but-not-out-0.5.2+26.3.jar",
