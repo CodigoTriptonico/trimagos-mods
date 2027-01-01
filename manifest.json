@@ -1,5 +1,5 @@
 {
-  "version": "2027-01-01T00:31:04",
+  "version": "2027-01-01T11:41:48",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
   "fileCount": 252,
@@ -46,8 +46,8 @@
     },
     {
       "path": "mods/anillos-trimagos-26.3.jar",
-      "sha256": "f53249dfa38f65ec682254b2554485c50600d4dac7272cce5ba50d8c74962d1b",
-      "size": 68301
+      "sha256": "25caf52a3028b382835ac62ff0708bd548cd54a34ff3b4e20897f3f23308c992",
+      "size": 68459
     },
     {
       "path": "mods/animaciones-gatos-26.3.jar",
@@ -351,8 +351,8 @@
     },
     {
       "path": "mods/expediciones-26.3.jar",
-      "sha256": "9350deb28831bfa625d90233d3ab9c08a9f2bbfa32f7e77ae592aa39eabc3582",
-      "size": 273478
+      "sha256": "5de150c23f7c2ee13c1ec6d63db51ec37c538540cebd9a5a82eae62eb9978da5",
+      "size": 292474
     },
     {
       "path": "mods/exploradores-26.3.jar",
@@ -556,8 +556,8 @@
     },
     {
       "path": "mods/jeg-mejoras-26.3.jar",
-      "sha256": "1a5428e05f077c9ce4619c5c1dbaac5995312a866740b131b20f70c0c1ec3394",
-      "size": 1153326
+      "sha256": "f39460e1b5b707c97f60cfffe8470d3c67587329d0d8a6a004c3ee8d1b2ef9fa",
+      "size": 1153322
     },
     {
       "path": "mods/jeg-reserva-26.3.jar",
