@@ -880,9 +880,9 @@
     {
       "path": "mods/jeg-mejoras-26.3.jar",
       "id": "jeg_mejoras",
-      "version": "1.7.0+26.3",
-      "sha256": "ebc575b1868dd7107c77fa6615582be3da8f1d70a02fd927e65e5895303a385a",
-      "size": 905797
+      "version": "1.7.1+26.3",
+      "sha256": "d14dbc8f9bd1e9efb966a97957a7ee9675a32d0c65e711fb1de0a7fa169faec2",
+      "size": 968370
     },
     {
       "path": "mods/jegn-1.8.4+fabric26.3.jar",
