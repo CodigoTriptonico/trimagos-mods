@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-31T15:37:36",
+  "version": "2026-12-31T17:13:02",
   "edition": "light",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
@@ -314,8 +314,8 @@
     },
     {
       "path": "mods/expediciones-26.3.jar",
-      "sha256": "e63619edb27a1e13a1fc2a5ce543c1d1830b44f6b97b7470234f170f1e0ef65a",
-      "size": 257719
+      "sha256": "2e73ba38831d85234cac7f982bfac40aca97d1c6da6b4e3bf434399ac51664b5",
+      "size": 260181
     },
     {
       "path": "mods/exploradores-26.3.jar",
@@ -399,8 +399,8 @@
     },
     {
       "path": "mods/guia-controles-26.3.jar",
-      "sha256": "117eb2153f8f57b401ec7cafd8dfedb3491cc94b09005e0c2df3f3a4d7f1c6c0",
-      "size": 153598
+      "sha256": "4c61940b179c2f510cdb216ca65d8eab13f551935011af06586b5f7cd654eaa2",
+      "size": 154423
     },
     {
       "path": "mods/hangglider-elytra-slot-26.3.jar",
@@ -974,8 +974,8 @@
     },
     {
       "path": "mods/torretas-control-26.3.jar",
-      "sha256": "e97c61ec7d049f9b69ea6d11045809e78367b74d5484ee8cd8790a9624f2e094",
-      "size": 162397
+      "sha256": "46a15ca1e6627ca3eb451c83dbfe9a15e06a4373bebff843382a9c3096732429",
+      "size": 162467
     },
     {
       "path": "mods/tradeoffer-0.1.7.jar",
@@ -999,8 +999,8 @@
     },
     {
       "path": "mods/trinkets-slots-fix-26.3.jar",
-      "sha256": "423b9b515f9c7d42f38fea068d12f75e33a875507aa44ce08275b5e3e4e397f1",
-      "size": 62545
+      "sha256": "f3c8b78397d6b0e0c226efe27eeada5b25c711c20fc4be15d0cd89944f4d8b76",
+      "size": 61767
     },
     {
       "path": "mods/tunneling-26.3.jar",
