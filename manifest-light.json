@@ -1,5 +1,5 @@
 {
-  "version": "2027-01-01T19:33:14",
+  "version": "2027-01-01T19:47:22",
   "edition": "light",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
@@ -699,8 +699,8 @@
     },
     {
       "path": "mods/musica-trimagos-26.3.jar",
-      "sha256": "78c89e91c7e9301ec227a3a27d791a042080d77d18e5d6dace29b5a1e0998af2",
-      "size": 51682
+      "sha256": "42d2a4a60e475db001ca6e0f71e6b3ebf782582b5bee0a83a2195c2275fb371e",
+      "size": 53680
     },
     {
       "path": "mods/mutantmonsters-v26.3.3-mc26.3.x+fabric.jar",
