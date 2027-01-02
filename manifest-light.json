@@ -1,5 +1,5 @@
 {
-  "version": "2027-01-01T23:07:40",
+  "version": "2027-01-01T23:56:21",
   "edition": "light",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
@@ -1014,8 +1014,8 @@
     },
     {
       "path": "mods/trinkets-slots-fix-26.3.jar",
-      "sha256": "7df860f38919f998c6a2f9ce90d41150bce46332d6ead532c821cb32cc4a2502",
-      "size": 63040
+      "sha256": "e0ea89482d9d763883f11c938840a89b229eee5b33ddb6d051ffa506d53cd873",
+      "size": 63610
     },
     {
       "path": "mods/tunneling-26.3.jar",
@@ -1119,8 +1119,8 @@
     },
     {
       "path": "config/jade/jade.json",
-      "sha256": "97494eba0aac13b4698296a6a1cf8c0ee669d3fc76a29fcc895434dcaa69c915",
-      "size": 8723
+      "sha256": "0c7b7791547e726b172456aa6c2f9240869465f4e9c378258b9e20952a264a7d",
+      "size": 4383
     },
     {
       "path": "config/jade/hide-entities.json",
