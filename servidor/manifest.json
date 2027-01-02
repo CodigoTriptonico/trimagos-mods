@@ -909,8 +909,8 @@
       "path": "mods/jegn-1.8.4+fabric26.3.jar",
       "id": "jeg",
       "version": "1.8.4",
-      "sha256": "db644af9d38569cece70e98f7d126c25dbfb04d361bb1ac7fbf8ce89213774a9",
-      "size": 16858753
+      "sha256": "604bfaf6dffadb7af7eff884428e52ef0f540d258484e99240d656a6edc69335",
+      "size": 16830561
     },
     {
       "path": "mods/jei-26.3-fabric-31.17.0.93.jar",
