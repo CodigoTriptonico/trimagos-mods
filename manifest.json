@@ -1,5 +1,5 @@
 {
-    "version":  "2027-01-01T18:00:38",
+    "version":  "2027-01-01T18:11:24",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
     "fileCount":  253,
@@ -46,8 +46,8 @@
                   },
                   {
                       "path":  "mods/anillos-trimagos-26.3.jar",
-                      "sha256":  "c5ed30bf64e77f60cbe415852fdc8a2c2924b1ff7a9d2578d4b33d6d3e6eccff",
-                      "size":  73681
+                      "sha256":  "d902361d2ee234f11db521514ce9618ee57ce627706205bb6b8a830ad02814a7",
+                      "size":  75878
                   },
                   {
                       "path":  "mods/animaciones-gatos-26.3.jar",
