@@ -1,5 +1,5 @@
 {
-  "version": "2027-01-01T15:22:09",
+  "version": "2027-01-01T17:44:14",
   "edition": "light",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
@@ -49,8 +49,8 @@
     },
     {
       "path": "mods/anillos-trimagos-26.3.jar",
-      "sha256": "25caf52a3028b382835ac62ff0708bd548cd54a34ff3b4e20897f3f23308c992",
-      "size": 68459
+      "sha256": "c5ed30bf64e77f60cbe415852fdc8a2c2924b1ff7a9d2578d4b33d6d3e6eccff",
+      "size": 73681
     },
     {
       "path": "mods/animal_feeding_trough-1.2.1+26.3.jar",
