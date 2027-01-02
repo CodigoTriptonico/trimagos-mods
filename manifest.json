@@ -1,5 +1,5 @@
 {
-  "version": "2027-01-02T00:23:03",
+  "version": "2027-01-02T00:33:53",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
   "fileCount": 254,
@@ -496,8 +496,8 @@
     },
     {
       "path": "mods/inspector-tuberias-26.3.jar",
-      "sha256": "24152caf01c721a58bb4cd8d2544f85c0c060703d184c7d6d9b39f72fe455a72",
-      "size": 24625
+      "sha256": "ac18cb997d8a78ba7bb9c9e35542795097bf453aa4c42d85b6f6b2dc4f590084",
+      "size": 33592
     },
     {
       "path": "mods/inventory-plus-3.1.0+26.3.jar",
