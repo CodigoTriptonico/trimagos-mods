@@ -40,9 +40,9 @@
     {
       "path": "mods/aggro-dinamico-26.3.jar",
       "id": "aggro_dinamico",
-      "version": "2.3.1+26.3",
-      "sha256": "7dcd19716991df03cff05d22aaeb7bccda8ede9c3b7d19b556aa9ae18319357e",
-      "size": 73048
+      "version": "2.4.1+26.3",
+      "sha256": "d7287e21363a6e77ec200c38dcdc5a657b5ba81af4a9f0bc7b97e280071953a9",
+      "size": 82495
     },
     {
       "path": "mods/alcance-gatos-26.3.jar",
@@ -82,9 +82,9 @@
     {
       "path": "mods/anillos-trimagos-26.3.jar",
       "id": "anillos_trimagos",
-      "version": "1.3.1+26.3",
-      "sha256": "d902361d2ee234f11db521514ce9618ee57ce627706205bb6b8a830ad02814a7",
-      "size": 75878
+      "version": "1.3.2+26.3",
+      "sha256": "3cbd39fcb0516b9354e69eb2723b4509c9cf97176865f313d86982a16af9516e",
+      "size": 75872
     },
     {
       "path": "mods/animal_feeding_trough-1.2.1+26.3.jar",
@@ -125,8 +125,8 @@
       "path": "mods/armas-modernas-26.3.jar",
       "id": "armas_modernas",
       "version": "1.1.0+26.3",
-      "sha256": "868c424ead0edfa8ea75f5c7211976af147153612f8975c8962708b0207f8432",
-      "size": 776458
+      "sha256": "cc8e24738fc2d7efb1bd242c4ef8bc7eed876bf70889740ec1ad335c670551e7",
+      "size": 776477
     },
     {
       "path": "mods/arsenal-armaduras-26.3.jar",
@@ -593,9 +593,9 @@
     {
       "path": "mods/expediciones-26.3.jar",
       "id": "expediciones",
-      "version": "2.0.0+26.3",
-      "sha256": "46fa8077a5ea73313ae22132a95d03a5337ddf41ca9ca14a6425c4179e29951d",
-      "size": 331014
+      "version": "2.2.0+26.3",
+      "sha256": "b060c0b32d7d44fbf2ff57a444dce045d54831b6ea4c9bfd52175991a7b4daf0",
+      "size": 328254
     },
     {
       "path": "mods/exploradores-26.3.jar",
@@ -901,9 +901,9 @@
     {
       "path": "mods/jeg-mejoras-26.3.jar",
       "id": "jeg_mejoras",
-      "version": "2.0.0+26.3",
-      "sha256": "f39460e1b5b707c97f60cfffe8470d3c67587329d0d8a6a004c3ee8d1b2ef9fa",
-      "size": 1153322
+      "version": "2.2.0+26.3",
+      "sha256": "d1f1531a787e31281bdb2f67c93c2b78bf44d9d29d9f3723f682b02baeedc8d0",
+      "size": 1338883
     },
     {
       "path": "mods/jegn-1.8.4+fabric26.3.jar",
@@ -923,8 +923,8 @@
       "path": "mods/jei-favoritos-servidor-26.3.jar",
       "id": "jei_favoritos_servidor",
       "version": "1.4.5+26.3",
-      "sha256": "cd658bd3581345dbc72050ef5dccdc8b986e59b0bb227222049454dcf7082118",
-      "size": 155690
+      "sha256": "b5160904e5354af9fe0383ce6b3373cc98432634093859c2dfcad6739ef905e0",
+      "size": 156265
     },
     {
       "path": "mods/jukebox-multijugador-26.3.jar",
@@ -1251,9 +1251,9 @@
     {
       "path": "mods/musica-trimagos-26.3.jar",
       "id": "musica_trimagos",
-      "version": "1.3.0+26.3",
-      "sha256": "00f8a98cc0770c34bbe0dc8c233e8bbec8aafe66d22afcd94959fc600b58d95f",
-      "size": 17534
+      "version": "2.0.0+26.3",
+      "sha256": "78c89e91c7e9301ec227a3a27d791a042080d77d18e5d6dace29b5a1e0998af2",
+      "size": 51682
     },
     {
       "path": "mods/mutantmonsters-v26.3.3-mc26.3.x+fabric.jar",

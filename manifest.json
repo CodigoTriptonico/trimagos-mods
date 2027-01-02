@@ -1,8 +1,8 @@
 {
-    "version":  "2027-01-01T18:32:20",
+    "version":  "2027-01-01T19:33:13",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
-    "fileCount":  253,
+    "fileCount":  254,
     "files":  [
                   {
                       "path":  "mods/absorption-hopper-fit-26.3.jar",
@@ -46,8 +46,8 @@
                   },
                   {
                       "path":  "mods/anillos-trimagos-26.3.jar",
-                      "sha256":  "d902361d2ee234f11db521514ce9618ee57ce627706205bb6b8a830ad02814a7",
-                      "size":  75878
+                      "sha256":  "3cbd39fcb0516b9354e69eb2723b4509c9cf97176865f313d86982a16af9516e",
+                      "size":  75872
                   },
                   {
                       "path":  "mods/animaciones-gatos-26.3.jar",
@@ -96,8 +96,8 @@
                   },
                   {
                       "path":  "mods/armas-modernas-26.3.jar",
-                      "sha256":  "868c424ead0edfa8ea75f5c7211976af147153612f8975c8962708b0207f8432",
-                      "size":  776458
+                      "sha256":  "cc8e24738fc2d7efb1bd242c4ef8bc7eed876bf70889740ec1ad335c670551e7",
+                      "size":  776477
                   },
                   {
                       "path":  "mods/arsenal-armaduras-26.3.jar",
@@ -351,8 +351,8 @@
                   },
                   {
                       "path":  "mods/expediciones-26.3.jar",
-                      "sha256":  "46fa8077a5ea73313ae22132a95d03a5337ddf41ca9ca14a6425c4179e29951d",
-                      "size":  331014
+                      "sha256":  "b060c0b32d7d44fbf2ff57a444dce045d54831b6ea4c9bfd52175991a7b4daf0",
+                      "size":  328254
                   },
                   {
                       "path":  "mods/exploradores-26.3.jar",
@@ -556,8 +556,8 @@
                   },
                   {
                       "path":  "mods/jeg-mejoras-26.3.jar",
-                      "sha256":  "f39460e1b5b707c97f60cfffe8470d3c67587329d0d8a6a004c3ee8d1b2ef9fa",
-                      "size":  1153322
+                      "sha256":  "d1f1531a787e31281bdb2f67c93c2b78bf44d9d29d9f3723f682b02baeedc8d0",
+                      "size":  1338883
                   },
                   {
                       "path":  "mods/jegn-1.8.4+fabric26.3.jar",
@@ -581,8 +581,8 @@
                   },
                   {
                       "path":  "mods/jei-favoritos-servidor-26.3.jar",
-                      "sha256":  "cd658bd3581345dbc72050ef5dccdc8b986e59b0bb227222049454dcf7082118",
-                      "size":  155690
+                      "sha256":  "b5160904e5354af9fe0383ce6b3373cc98432634093859c2dfcad6739ef905e0",
+                      "size":  156265
                   },
                   {
                       "path":  "mods/jukeboxgroove-1.0.0.jar",
@@ -768,6 +768,11 @@
                       "path":  "mods/moreculling-fabric-26.3-1.9.0.jar",
                       "sha256":  "4739cf1bba326d538247b565a0200f926b2c56bf0e1106495335eec4d8528b0c",
                       "size":  294320
+                  },
+                  {
+                      "path":  "mods/musica-trimagos-26.3.jar",
+                      "sha256":  "78c89e91c7e9301ec227a3a27d791a042080d77d18e5d6dace29b5a1e0998af2",
+                      "size":  51682
                   },
                   {
                       "path":  "mods/mutantmonsters-v26.3.3-mc26.3.x+fabric.jar",
@@ -1046,8 +1051,8 @@
                   },
                   {
                       "path":  "mods/toms-categorias-26.3.jar",
-                      "sha256":  "9d9c385de0d69341e2d13e284cd52dce546937b6810f6d76abb0008672095cb2",
-                      "size":  106984
+                      "sha256":  "d9b4c76fd0bf1f20f72ff3ce44a582e181db019b997739aa19c60ca896f2174c",
+                      "size":  107107
                   },
                   {
                       "path":  "mods/toms-wireless-star-26.3.jar",
@@ -1066,8 +1071,8 @@
                   },
                   {
                       "path":  "mods/tooltips-limpios-26.3.jar",
-                      "sha256":  "5ef6b7634d28d1adc18f06df56df9e94e1b80b28950dc72b2065cc94b4affefa",
-                      "size":  22531
+                      "sha256":  "431004aa8906ff2be94af674cbab5b0c6d8306fa189b5d5c67d452b2854c1270",
+                      "size":  24003
                   },
                   {
                       "path":  "mods/torretas-control-26.3.jar",
