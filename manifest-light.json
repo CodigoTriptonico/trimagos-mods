@@ -1,5 +1,5 @@
 {
-  "version": "2027-01-01T19:47:22",
+  "version": "2027-01-01T20:14:20",
   "edition": "light",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
@@ -319,8 +319,8 @@
     },
     {
       "path": "mods/expediciones-26.3.jar",
-      "sha256": "b060c0b32d7d44fbf2ff57a444dce045d54831b6ea4c9bfd52175991a7b4daf0",
-      "size": 328254
+      "sha256": "8eacf67271121cbc77f2fd6c7275e5a9ce7f6c10aec88235be45f82902cf0a5e",
+      "size": 328714
     },
     {
       "path": "mods/exploradores-26.3.jar",
@@ -504,7 +504,7 @@
     },
     {
       "path": "mods/jeg-mejoras-26.3.jar",
-      "sha256": "d1f1531a787e31281bdb2f67c93c2b78bf44d9d29d9f3723f682b02baeedc8d0",
+      "sha256": "446d0f9fcc058e7dfd1c5e125d2aaaf117422770c8673d26c6a579d0a0a591de",
       "size": 1338883
     },
     {
