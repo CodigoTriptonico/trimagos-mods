@@ -1,5 +1,5 @@
 {
-  "version": "2027-01-02T00:09:40",
+  "version": "2027-01-02T00:23:04",
   "edition": "light",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
@@ -224,8 +224,8 @@
     },
     {
       "path": "mods/create-cierre-fix-26.3.jar",
-      "sha256": "b577ef45e8a5fee03b76c1ba27053ddf7d700c903385619c1cf1b9420a2069c1",
-      "size": 6989
+      "sha256": "76603963b32c15a1fe88751b2c1d6799e7d8e2aa4cb49f45d7660cf1b79ac10c",
+      "size": 8271
     },
     {
       "path": "mods/create-fly-26.3-6.0.9-2.jar",
