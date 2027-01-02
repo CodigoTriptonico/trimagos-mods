@@ -1,5 +1,5 @@
 {
-  "version": "2027-01-01T21:23:28",
+  "version": "2027-01-01T22:25:56",
   "edition": "light",
   "mcVersion": "26.3",
   "profileName": "Modsitos",
@@ -319,8 +319,8 @@
     },
     {
       "path": "mods/expediciones-26.3.jar",
-      "sha256": "68053491aa6b80bb09153484042a841c498f832360d9289402c82e4470f80f76",
-      "size": 349442
+      "sha256": "11fb452c737f86e1969d5c6b467aa5dab470aba5216679d61bfc97f8d68ae19b",
+      "size": 349554
     },
     {
       "path": "mods/exploradores-26.3.jar",
