@@ -138,7 +138,7 @@ $syncWorker = {
             }
         }
         function Confirm-Relative([string]$Rel) {
-            $allowedPattern = '^(mods/[^/]+\.jar|config/(subtle_effects/[^/]+\.toml|jade/(jade|hide-entities)\.json|litematica\.json|xaerohud\.txt|healthbars-client\.toml|bettercombat/client\.json5|sodium-options\.json|entityculling\.json|moreculling\.toml|immediatelyfast\.json|flywheel-client\.json|create/client\.json|wilderwild/(misc|block)\.json5|betterend/client\.json|betternether/client\.json|iceandfire-client\.toml|lootr-client\.jsonc|jeg-client\.toml|travelersbackpack-client\.toml|xaero/(minimap|world-map)/profiles/default\.cfg)|resourcepacks/Trimagos-Idiomas\.zip|options\.txt|\.trimagos-light-preset\.json)$'
+            $allowedPattern = '^(mods/[^/]+\.jar|config/(subtle_effects/[^/]+\.toml|jade/(jade|hide-entities)\.json|litematica\.json|xaerohud\.txt|healthbars-client\.toml|bettercombat/client\.json5|confee\.toml|sodium-options\.json|entityculling\.json|moreculling\.toml|immediatelyfast\.json|flywheel-client\.json|create/client\.json|wilderwild/(misc|block)\.json5|betterend/client\.json|betternether/client\.json|iceandfire-client\.toml|lootr-client\.jsonc|jeg-client\.toml|travelersbackpack-client\.toml|xaero/(minimap|world-map)/profiles/default\.cfg)|resourcepacks/Trimagos-Idiomas\.zip|options\.txt|\.trimagos-light-preset\.json)$'
             if ($Rel -notmatch $allowedPattern -or $Rel -match '(\.\.|[\\:*?"<>|])') { throw $t.Invalid }
             $p = $ProfileDir
             foreach ($part in $Rel.Split('/')) {

@@ -1,0 +1,19 @@
+[general]
+#: Add a Config button to mods that have none (universal editor)
+injectConfigButtons = false
+
+#: Keep a copy of the original file before Confee changes it for the first time
+backupExternalFiles = true
+
+#: Last picker style (GRID, LIST, DETAILED) chosen for each kind of ID, "registry=STYLE"
+pickerStyles = []
+
+[external]
+#: Manual mod -> file mappings, one per entry: "modid=path" (path relative to config/)
+fileMappings = []
+
+#: Mods ignored by the universal editor
+ignoredMods = []
+
+#: Mods whose own config screen is replaced by the Confee editor (their config files must be found)
+forceConfeeEditor = []

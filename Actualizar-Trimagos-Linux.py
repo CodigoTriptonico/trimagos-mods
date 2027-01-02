@@ -44,6 +44,7 @@ ALLOWED_REL_RE = re.compile(
     r"xaerohud\.txt|"
     r"healthbars-client\.toml|"
     r"bettercombat/client\.json5|"
+    r"confee\.toml|"
     r"sodium-options\.json|"
     r"entityculling\.json|"
     r"moreculling\.toml|"

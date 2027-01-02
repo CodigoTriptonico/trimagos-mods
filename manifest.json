@@ -1,8 +1,8 @@
 {
-    "version":  "2027-01-01T17:44:12",
+    "version":  "2027-01-01T18:00:38",
     "mcVersion":  "26.3",
     "profileName":  "Modsitos",
-    "fileCount":  252,
+    "fileCount":  253,
     "files":  [
                   {
                       "path":  "mods/absorption-hopper-fit-26.3.jar",
@@ -1208,6 +1208,11 @@
                       "path":  "config/bettercombat/client.json5",
                       "sha256":  "355ce1347b6115a68aaf0e858e7f9715930397b1c51b838774ade46df37d42e2",
                       "size":  751
+                  },
+                  {
+                      "path":  "config/confee.toml",
+                      "sha256":  "2dd3e2e9d4d4b4fe2c14800eff4fa2d1632372e10f7e12ba4bf128568d99db98",
+                      "size":  618
                   },
                   {
                       "path":  "config/healthbars-client.toml",
