@@ -593,9 +593,9 @@
     {
       "path": "mods/expediciones-26.3.jar",
       "id": "expediciones",
-      "version": "2.2.1+26.3",
-      "sha256": "8eacf67271121cbc77f2fd6c7275e5a9ce7f6c10aec88235be45f82902cf0a5e",
-      "size": 328714
+      "version": "2.2.2+26.3",
+      "sha256": "c7e73482ad87b0d35b69b091f74e416d463c87cbbef078ceadcd1f0057c646e7",
+      "size": 328654
     },
     {
       "path": "mods/exploradores-26.3.jar",
